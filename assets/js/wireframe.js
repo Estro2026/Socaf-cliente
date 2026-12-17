@@ -881,7 +881,12 @@
       h2Sub: 'Tipi di lavasciuga pavimenti',
       h2Approf: 'Qual è la miglior lavapavimenti?',
       ordine: [0, 5, 1, 2, 3, 4],   /* Cinque tipologie, Verticali, Piccole, Uomo a terra, Uomo a bordo, Combinate: come le card */
-      alt: { 'lavapavimenti/lavapavimenti-combinate': 'Lavapavimenti combinate', 'lavapavimenti/lavapavimenti-verticali': 'Lavasciuga i-mop Socaf' },
+      /* 17/12/2026: testi alternativi delle foto nuove (cartella « 02 Lavapavimenti ») */
+      alt: { 'lavapavimenti/lavapavimenti-piccole': 'Lavapavimenti piccola VIVA in una sala da pranzo',
+        'lavapavimenti/lavapavimenti-uomo-terra': "Lavapavimenti uomo a terra LA 500-30 in un'officina",
+        'lavapavimenti/lavapavimenti-uomo-bordo': 'Lavapavimenti uomo a bordo LA 751 in un magazzino',
+        'lavapavimenti/lavapavimenti-combinate': 'Lavapavimenti combinata GMG in un magazzino',
+        'lavapavimenti/lavapavimenti-verticali': 'Lavasciuga verticale i-mop in una sala da pranzo' },
       schede: [
         { h: 'Cinque tipologie', b: ['La lavapavimenti giusta dipende dalla superficie e dall\'ambiente da pulire. Socaf propone cinque tipologie: piccole e verticali per gli spazi ristretti, uomo a terra e uomo a bordo per le grandi superfici, combinate per spazzare e lavare nello stesso passaggio.'] },
         { h: null, b: ['Le lavapavimenti piccole servono per la pulizia quotidiana di superfici ridotte, dove lavare a mano è faticoso. Lavano pavimenti di cucine, bagni, corridoi e aree di passaggio in uffici, negozi, ristoranti, hotel e ospedali. Compatte e leggere, si manovrano negli spazi stretti e raggiungono angoli e zone difficili da pulire con altri strumenti, così gli ambienti restano puliti e accoglienti per visitatori e clienti.'] },
@@ -1053,7 +1058,7 @@
       var s = CAT.SOTTO[sk], n = (CAT.MACCHINE[sk] || []).length;
       /* 10/12/2026 (punto 7): immagine rappresentativa delle lavatappezzerie = modello SABRINA */
       var fotoSabrina = sk === 'altri-macchinari/lavatappezzeria' ? '<div class="card-media foto" data-modifica="7.4"><img src="https://www.datocms-assets.com/60899/1770047059-sabrina.png?auto=format&w=788" alt="Lavatappezzeria SABRINA" loading="lazy" style="width:100%;height:100%;object-fit:contain"></div>' /* foto da socaf.it (collegata, non scaricata) */ : '';
-      return '<article class="card"' + (s.nuovo ? ' data-modifica="' + s.nuovo + '"' : '') + '>' + (fotoSabrina ? fotoSabrina : FOTO_SOTTO[sk] ? '<div class="card-media foto"><img src="' + BASE + 'assets/images/categorie/sub-' + sk.split("/")[1] + '.jpg" alt="' + esc((C.alt && C.alt[sk]) || s.h1) + '" loading="lazy"></div>' : '<div class="card-media ph ph-wide">Immagine sottocategoria</div>') +
+      return '<article class="card"' + (s.nuovo ? ' data-modifica="' + s.nuovo + '"' : '') + '>' + (fotoSabrina ? fotoSabrina : FOTO_SOTTO[sk] ? '<div class="card-media foto"><img src="' + BASE + 'assets/images/' + (typeof FOTO_SOTTO[sk] === 'string' ? FOTO_SOTTO[sk] : 'categorie/sub-' + sk.split("/")[1] + '.jpg') + '" alt="' + esc((C.alt && C.alt[sk]) || s.h1) + '" loading="lazy"></div>' : '<div class="card-media ph ph-wide">Immagine sottocategoria</div>') +
         '<div class="card-body"><span class="card-name">' + esc(s.h1) + '</span>' +
         '<span class="card-meta">' + (n ? n + (n === 1 ? ' macchina' : ' macchine') : 'Prodotti da definire') + '</span>' +
         '<a class="card-link" href="' + route('/' + sk + '/') + '" data-url="/' + sk + '/">Vedi tutte</a></div></article>';
@@ -1203,8 +1208,13 @@
      titolo nel colore della formula, testo e CTA. Il contenitore prende la classe
      .formule, così valgono le stesse regole e la stessa gelatina della home. */
   /* sottocategorie con una fotografia reale (assets/STATICHE → assets/images/categorie) */
-  var FOTO_SOTTO = { 'lavapavimenti/lavapavimenti-piccole': 1, 'lavapavimenti/lavapavimenti-uomo-terra': 1,
-    'lavapavimenti/lavapavimenti-uomo-bordo': 1, 'lavapavimenti/lavapavimenti-combinate': 1, 'lavapavimenti/lavapavimenti-verticali': 1,
+  /* 17/12/2026 (Sara, cartella « 02 Lavapavimenti »): foto corrette delle tipologie lavapavimenti in assets/images/lavapavimenti/ (solo webp).
+     Un percorso al posto di 1 = foto dedicata; 1 = foto di assets/images/categorie/sub-<tipologia>.jpg */
+  var FOTO_SOTTO = { 'lavapavimenti/lavapavimenti-piccole': 'lavapavimenti/sub-lavapavimenti-piccole-viva.webp',
+    'lavapavimenti/lavapavimenti-uomo-terra': 'lavapavimenti/sub-lavapavimenti-uomo-terra-la500-30.webp',
+    'lavapavimenti/lavapavimenti-uomo-bordo': 'lavapavimenti/sub-lavapavimenti-uomo-bordo-la751.webp',
+    'lavapavimenti/lavapavimenti-combinate': 'lavapavimenti/sub-lavapavimenti-combinate-gmg.webp',
+    'lavapavimenti/lavapavimenti-verticali': 'lavapavimenti/sub-lavapavimenti-verticali-i-mop.webp',
     'spazzatrici/spazzatrici-uomo-terra': 1, 'spazzatrici/spazzatrici-uomo-bordo': 1,
     'idropulitrici/idropulitrici-ad-acqua-fredda': 1,
     /* Famiglie nuove: foto Socaf generiche (scaffali prodotti), SEGNAPOSTO in attesa di foto delle macchine */
@@ -1434,6 +1444,10 @@
         /* sezione che è ancora solo il segnaposto, in giallo: resta il riquadro « Servono informazioni », giallo */
         if (s.b.length === 1 && segnapostoGiallo(s.b[0])) el.outerHTML = serveInfoGiallo(s.b[0].giallo);
         else el.outerHTML = '<div class="testo">' + testoHtml(s.b) + '</div>';
+      } else if (mie && s === undefined && (document.body.dataset.tpl === 'famiglia' || document.body.dataset.istanza === 'usato')) {
+        /* 17/12/2026: pagina famiglia o usato con meno sezioni scritte (Lavatrici: tolte « Tipi a confronto » e « Manutenzione »; Spazzatrici usate: tolta « Usato o noleggio »; richieste CLIENTE):
+           le linguette in più si tolgono, non restano come segnaposto */
+        if (h) h.remove(); el.remove();
       } else {
         el.outerHTML = serveInfo(h ? 'Su socaf.it non c\'è un testo per « ' + h.textContent.trim() + ' ».'
                                    : 'Su socaf.it non c\'è un testo per questo blocco.');
@@ -1555,7 +1569,8 @@
   function tpControlla() {
     if (!TP) return;
     /* testi letti da altre pagine: la descrizione nell'elenco della pagina madre, i titoli delle schede della sottocategoria */
-    var DA_ALTRE = { descrizione: 1, altriModelli: 1, briciolaScheda: 1 };
+    /* catalogoPdf: 17/12/2026, il catalogo PDF non c'è e il link è tolto (CLIENTE); il testo resta pronto per quando arriverà */
+    var DA_ALTRE = { descrizione: 1, altriModelli: 1, briciolaScheda: 1, catalogoPdf: 1 };
     Object.keys(TP).forEach(function (n) {
       if (!TP_USATI[n] && !DA_ALTRE[n]) console.warn('[testi-pagine] ' + TP_IND + ' · « ' + n + ' »: nessun elemento della pagina usa questo testo');
     });
@@ -1862,7 +1877,16 @@
       e.dataset.url = tpl(e.dataset.urlT, v);
     });
     document.querySelectorAll('[data-solo]').forEach(function (e) {
-      if (e.dataset.solo !== key) e.outerHTML = riquadro(e.dataset.soloInfo || 'Contenuto da fornire.', e.dataset.soloTesto);
+      if (e.dataset.solo === key) return;
+      /* 17/12/2026 (CLIENTE, via Sara): « Cosa comprende » come elenco puntato con le barrette azzurre, come Detergenti per pavimenti.
+         Il testo « La categoria comprende: a; b; c. » di testi-pagine.js diventa una voce per ogni punto e virgola. */
+      var vc = e.dataset.soloTesto === 'comprende' && e.tagName === 'UL' ? tp('comprende') : undefined;
+      if (typeof vc === 'string' && vc.indexOf(':') > 0) {
+        var voci = vc.slice(vc.indexOf(':') + 1).split(';').map(function (s) { return s.trim().replace(/\.$/, ''); }).filter(Boolean);
+        e.innerHTML = voci.map(function (s) { return '<li>' + esc(s.charAt(0).toUpperCase() + s.slice(1)) + '</li>'; }).join('');
+        return;
+      }
+      e.outerHTML = riquadro(e.dataset.soloInfo || 'Contenuto da fornire.', e.dataset.soloTesto);
     });
     /* COPY UX del noleggio per famiglia (documenti « D5 … copy per UX »).
        Paragrafi = elementi dell'array; « [DA DEFINIRE …] » = segnaposto evidenziato. Famiglie senza documento: « Servono informazioni ». */
@@ -2074,7 +2098,7 @@
     '/servizi/pronto-intervento/': { fonte: '/servizi/pronto-intervento/', sez: 'Servizi', macchine: true, sedi: true, form: 'Richiedi un intervento' },
     '/servizi/consulenza-tecnica/': { fonte: '/servizi/consulenza-tecnica/', sez: 'Servizi', macchine: true, sedi: true, form: 'Richiedi una consulenza' },
     '/servizi/soluzioni-finanziarie/': { fonte: '/servizi/soluzioni-finanziarie/', sez: 'Servizi', form: 'Richiedi maggiori informazioni' },
-    '/servizi/supervalutazione-dell-usato/': { h1: "Supervalutazione dell'usato", fonte: '/servizi/supervalutazione-dell-usato/', sez: 'Servizi', form: 'Richiedi la supervalutazione del tuo usato' },
+    '/servizi/supervalutazione-dell-usato/': { h1: "Supervalutazione dell'usato", fonte: '/servizi/supervalutazione-dell-usato/', sez: 'Servizi', sedi: true, form: 'Richiedi la supervalutazione del tuo usato' },
     '/azienda/': { h1: 'Azienda', sez: 'Azienda', corpo: false, lede: 'Dal 1982 Socaf distribuisce soluzioni per la pulizia professionale. Dal 1° gennaio 2027 è un\'unica azienda con Bottoni e Tecno Clean: 5 sedi tra Lombardia, Veneto e Friuli e 50.000 clienti attivi.',
       figli: ['/azienda/chi-siamo/', '/azienda/innovazione-tecnologica/', '/azienda/il-nostro-impegno/', '/azienda/certificazioni/', '/azienda/lavora-con-noi/'] },
     '/azienda/chi-siamo/': { h1: 'Chi siamo', fonte: ['/socaf/', { fonte: '/aziende/', h: 'Socaf, Bottoni e Tecno Clean' }], sez: 'Azienda', sedi: true, form: 'Richiedi maggiori informazioni', integrazione: true },
@@ -2151,6 +2175,7 @@
     } else drop('elenco');
 
     if (!P.macchine) drop('macchine');
+    if (!tpDi(url, 'faq')) drop('faq');   /* 17/12/2026: domande frequenti solo se testi-pagine.js le ha */
     /* 10/12/2026 (punto 11.4): blocco Grenke, segnaposto giallo finché Socaf non manda le informazioni */
     if (url === '/servizi/soluzioni-finanziarie/') {
       var rM = document.querySelector('[data-p-if="sedi"]') || document.querySelector('.wrap > .row:last-child');

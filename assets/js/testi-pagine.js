@@ -827,12 +827,17 @@ window.SOCAF_TESTI_PAGINE = {
     intro: "Le lavapavimenti Socaf aspirano i liquidi e lasciano il pavimento asciutto e pulito in una sola passata. Sono macchine professionali progettate per grandi superfici, come magazzini, fabbriche, centri commerciali e altri ambienti industriali: silenziose, efficaci e veloci. Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti giusta per la tua attività e per le tue esigenze.",
     piuRichieste: { giallo: "Le lavapavimenti più richieste" },
     usatoTesto: "Prima di far parte del parco usato, le lavapavimenti vengono ricondizionate in tutte le loro parti.",
+    /* 17/12/2026 (CLIENTE, file « Risposte domande frequenti », sezione LAVAPAVIMENTI): prime cinque domande e risposte IDENTICHE al file (Sara).
+       Corretti solo errori di battitura: « quetsa » → « questa », « quan to » → « quanto », « un automobile » → « un'automobile », « realta » → « realtà »;
+       aggiunti il punto di domanda e la maiuscola iniziale. Tenute « Batteria o cavo » e « Prodotti chimici », che nel file non ci sono. */
     faq: [
+      ["Come si sceglie la dimensione giusta?", "Valutare la superficie da lavare realmente (non superficie del capannone, ma superficie realmente da lavare), il numero di volte settimanali e confrontarlo con la produttività oraria dei vari modelli"],
+      ["Si possono usare anche all'esterno?", "Tendenzialmente no. Non si possono usare sull'asfalto. In realtà la regola non la fa lo spazio aperto o chiuso ma il tipo di pavimento"],
+      ["Quanto costa una macchina professionale?", "Da 2.000€ a 50.000€. Rispondere a questa domanda è molto difficile, sarebbe come chiedere quanto costa un'automobile. Il prezzo varia in base alle esigenze, per questo facciamo consulenza"],
+      ["Che assistenza è compresa?", "Vendita ha garanzia 12 mesi. Nel contratto di full rent è compreso tutto"],
+      ["Conviene comprarla, noleggio o prenderla usata?", "Indipendentemente che sia nuova o usata. La domanda è se noleggiarla o comprarla"],
       ["Batteria o cavo elettrico?", "Dipende da dove lavori. A batteria la lavapavimenti lavora per diverse ore senza cavo né prese ed è adatta agli spazi estesi. A cavo è collegata alla rete elettrica e ha un'alimentazione continua per i lavori prolungati vicino a una presa."],
-      ["Si usano anche all'esterno?", "Sì. Le uomo a terra puliscono interni ed esterni di hotel, ristoranti e scuole; le combinate lavorano dai piccoli spazi interni alle ampie aree esterne. Alcune uomo a bordo montano sistemi di spazzamento e raccolta dei rifiuti per le aree esterne."],
-      ["Quali prodotti chimici si usano?", "Si usano detergenti specifici per lavapavimenti, tra cui alcalini e acidi, sgrassanti e disinfettanti, secondo le istruzioni del produttore e le normative di sicurezza. Nel catalogo Socaf ci sono sgrassanti alcalini e disincrostanti acidi adatti alla lavasciuga."],
-      ["Conviene usata o nuova?", "Dipende dal budget. L'usato garantito Socaf è per chi cerca macchine più economiche senza rinunciare alla qualità: le lavapavimenti usate sono ricondizionate in tutte le loro parti, lavano come al primo utilizzo e sono garantite da 3 a 12 mesi."],
-      ["Che assistenza è compresa?", "Nel noleggio, a breve e a lungo termine, sono comprese la formazione all'uso e l'assistenza tecnica. Il lungo termine, da 24 a 60 mesi, comprende anche consegna e manutenzione. Il pronto intervento, entro 48 ore, copre tutte le lavapavimenti Socaf."]
+      ["Quali prodotti chimici si usano?", "Si usano detergenti specifici per lavapavimenti, tra cui alcalini e acidi, sgrassanti e disinfettanti, secondo le istruzioni del produttore e le normative di sicurezza. Nel catalogo Socaf ci sono sgrassanti alcalini e disincrostanti acidi adatti alla lavasciuga."]
     ],
   },
   "/lavapavimenti/lavapavimenti-verticali/": {
@@ -1249,7 +1254,6 @@ window.SOCAF_TESTI_PAGINE = {
   "/lavatrici/": {
     /* toppe del copywriter: cercano questo testo esatto nella pagina; se non lo trovano la console avvisa */
     ritocchi: [
-      ["SPAN","Essiccatoi Small Pro",0,0,1],
       ["SPAN","Retail",0,["Ho.Re.Ca."],0]
     ],
     intro: "Socaf è partner tecnico delle lavanderie industriali: fornisce lavatrici, lavacentrifughe ed essiccatoi professionali, in vendita e a noleggio, con attrezzature e prodotti, installa gli impianti e fa assistenza sulle macchine presso i clienti.",
@@ -1257,10 +1261,8 @@ window.SOCAF_TESTI_PAGINE = {
     sezioni: [
       { h: "Cosa sono", b: ["Le lavatrici professionali lavano i tessuti in profondità, con un'azione delicata, e rimuovono le macchie più ostinate. Gli essiccatoi uniscono efficienza energetica e prestazioni: riducono i tempi di asciugatura e le pieghe sui capi."] },
       { h: "Consulenza", b: ["Con Socaf non scegli mai da solo: un consulente valuta con te la lavatrice giusta per la tua attività e per le tue esigenze."] },
-      { h: "Tipi a confronto", b: ["Le lavatrici professionali lavano i tessuti con cicli programmabili e centrifughe ad alta velocità, fino a 1.200 giri/min. Le lavacentrifughe industriali sono free-standing, senza fissaggio a pavimento, e su alcuni modelli un fattore di oltre 350-400 G riduce i tempi di asciugatura. Gli essiccatoi asciugano i capi con un flusso d'aria calda e il controllo dell'umidità; i modelli a pompa di calore riducono i consumi di energia fino al 60% rispetto ai modelli tradizionali."] },
       { h: "Per quali ambienti", b: ["Lavatrici ed essiccatoi professionali si usano nelle lavanderie industriali, nel settore Ho.Re.Ca. (hotel, ristoranti e catering) e negli ambienti sanitari."] },
-      { h: "Consumi e costi", b: ["Per il settore Ho.Re.Ca. Socaf offre una consulenza continua per ottimizzare i processi di lavaggio, ridurre i costi operativi e migliorare l'efficienza energetica."] },
-      { h: "Manutenzione", b: ["Per il settore Ho.Re.Ca., Socaf offre piani di manutenzione programmata su lavatrici industriali, per prevenire guasti, migliorare le prestazioni e ridurre i consumi energetici. Gli interventi si fanno con ricambi originali e strumenti diagnostici."] }
+      { h: "Consumi e costi", b: ["Per il settore Ho.Re.Ca. Socaf offre una consulenza continua per ottimizzare i processi di lavaggio, ridurre i costi operativi e migliorare l'efficienza energetica."] }
     ],
     faq: [
       ["Come si sceglie la dimensione giusta?", "Dipende dai volumi di lavaggio. Con Socaf non scegli mai da solo: un consulente valuta con te la lavatrice giusta per la tua attività e per le tue esigenze."],
@@ -1365,35 +1367,7 @@ window.SOCAF_TESTI_PAGINE = {
       null
     ],
   },
-  "/lavatrici/small-pro/": {
-    h1: { giallo: "Essiccatoi Small Pro" },
-    intro: { giallo: "Lavatrici, lavacentrifughe ed essiccatoi professionali, anche della linea Small Pro. [DA FORNIRE: testo introduttivo]" },
-    approfondimento: { giallo: "Come si sceglie un essiccatoio Small Pro" },
-    sezioni: [
-      { h: "Cosa sono", b: [{ giallo: "Su socaf.it non c'è un testo per « Cosa sono »." }] },
-      { h: "Come si scelgono", b: ["Con Socaf non scegli mai da solo: un consulente valuta con te l'essiccatoio giusto per la tua attività e per le tue esigenze."] },
-      { h: "Dove si usano", b: [{ giallo: "Su socaf.it non c'è un testo per « Dove si usano »." }] }
-    ],
-    faq: [
-      ["Quanto dura la batteria?", null],
-      ["Che superficie riesce a pulire in un'ora?", null],
-      ["Serve un'abilitazione per usarla?", null],
-      ["C'è un piano di manutenzione programmata?", "Sì: per le lavatrici industriali e gli altri macchinari dell'Ho.Re.Ca. ci sono piani di manutenzione programmata, per prevenire i guasti, migliorare le prestazioni e ridurre i consumi energetici."],
-      ["Conviene comprarlo o noleggiarlo?", "Dipende da quanto usi la macchina. Socaf vende e noleggia lavatrici ed essiccatoi: a breve termine, da 1 giorno a 6 mesi, o a lungo termine, da 24 a 60 mesi."]
-    ],
-  },
-  "/lavatrici/small-pro/gdc201/": {
-    correlateTitolo: "Altri modelli Small Pro",
-    sezioni: [
-      null
-    ],
-  },
-  "/lavatrici/small-pro/gh10/": {
-    correlateTitolo: "Altri modelli Small Pro",
-    sezioni: [
-      null
-    ],
-  },
+  /* 17/12/2026 (CLIENTE): tolti i testi di « Essiccatoi Small Pro » e dei modelli GDC201 e GH10: la sottocategoria è eliminata. */
   /* 10/12/2026: la famiglia è diventata sottocategoria di Altri macchinari. Intro e titoli sono quelli che il copywriter
      aveva scritto per la pagina famiglia (catalogo.js, 07/12/2026); « h2 » è nuovo (titolo dell'elenco prodotti), da rivedere. */
   "/altri-macchinari/macchine-del-ghiaccio/": {
@@ -1774,6 +1748,12 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/servizi/supervalutazione-dell-usato/": {
     descrizione: "Quando acquisti una macchina nuova, Socaf valuta la tua macchina usata, la ritira e si occupa dell'eventuale rottamazione.",
+    /* 17/12/2026 (CLIENTE, via Sara: pagina « un po' spoglia »): domande frequenti con testi già presenti nel sito */
+    faq: [
+      ["Quanto vale la mia macchina usata?", "Dipende dalla macchina: la valutano di persona i tecnici Socaf. Con la supervalutazione dell'usato, quando acquisti una macchina nuova Socaf ritira la vecchia, ne riconosce il valore di mercato e, se serve, si occupa della rottamazione."],
+      ["Quali macchine posso dare in permuta?", "Lavapavimenti, lavasciuga e motoscope, elettriche o manuali, uomo a terra, uomo a bordo o combinate, e anche spazzatrici e aspiratori."],
+      ["Posso abbinare la supervalutazione a un finanziamento?", "Sì: la valutazione della macchina usata riduce il prezzo finale di quella nuova e, per l'acquisto, Socaf propone anche soluzioni finanziarie personalizzate."]
+    ],
   },
   "/settori/assistenza-sociosanitaria/": {
     faq: [
@@ -2114,7 +2094,7 @@ window.SOCAF_TESTI_PAGINE = {
       ["P","La stessa delle macchine nuove.",0,0,1],
     ],
     sezioni: [
-      { h: "Le tipologie dell'usato", b: ["Oltre a lavapavimenti, spazzatrici, idropulitrici e aspiratori, l'usato Socaf comprende generatori di vapore, lavatappezzeria e macchine per la pulizia di pannelli solari e vetrate.", "Sono disponibili anche monospazzole usate: compila la richiesta e un consulente ti dà tutte le informazioni."] },
+      { h: "Le tipologie dell'usato", b: ["Sono macchine ritirate, quindi le tipologie disponibili cambiano nel tempo. Oltre a lavapavimenti, spazzatrici, idropulitrici e aspiratori, l'usato Socaf può comprendere generatori di vapore, lavatappezzeria e macchine per la pulizia di pannelli solari e vetrate.", "Possono essere disponibili anche monospazzole usate: compila la richiesta e un consulente ti dà tutte le informazioni."] },
       { h: "Cosa verificare in un macchinario usato", b: ["[DA DEFINIRE CON SOCAF: controlli da fare prima di acquistare un macchinario usato, tipologia per tipologia]"] },
       { h: "Usato o nuovo", b: ["Socaf propone questi macchinari nuovi, a noleggio e come usato garantito.", "L'usato conviene quando vuoi contenere l'investimento senza rinunciare alla qualità: il macchinario è ricondizionato in tutte le parti e garantito da 3 a 12 mesi. Con Socaf non scegli mai da solo: un consulente valuta con te il macchinario giusto per la tua attività e per le tue esigenze."] }
     ],
@@ -2133,7 +2113,7 @@ window.SOCAF_TESTI_PAGINE = {
       ["P","La stessa delle macchine nuove.",0,0,1],
     ],
     sezioni: [
-      { h: "Tipologie", b: ["L'usato Socaf comprende aspiratori professionali, industriali, TECNOIL e ATEX, oltre ai battitappeti.", "Gli aspiratori professionali sono compatti, silenziosi e mobili. Gli industriali aspirano polveri, solidi e liquidi. I TECNOIL, a uso continuo, aspirano oli, refrigeranti, emulsioni e trucioli e rimettono i liquidi filtrati nella macchina utensile.", "Gli aspiratori ATEX sono certificati per le aree a rischio di esplosione."] },
+      { h: "Tipologie", b: ["Sono macchine ritirate e ricondizionate, quindi le tipologie disponibili cambiano nel tempo.", "L'usato Socaf può comprendere aspiratori professionali, industriali, TECNOIL e ATEX, oltre ai battitappeti.", "Gli aspiratori professionali sono compatti, silenziosi e mobili. Gli industriali aspirano polveri, solidi e liquidi. I TECNOIL, a uso continuo, aspirano oli, refrigeranti, emulsioni e trucioli e rimettono i liquidi filtrati nella macchina utensile.", "Gli aspiratori ATEX sono certificati per le aree a rischio di esplosione."] },
       { h: "Come sceglierlo", b: ["Prima dell'acquisto valuta queste caratteristiche.", ["Uso continuo: per quante ore la macchina lavora senza interruzioni.", "Alimentazione: quale tipo serve nel tuo ambiente di lavoro.", "Sporco da aspirare: polveri, solidi o liquidi orientano la scelta della tipologia.", "Portata d'aria, potenza del motore e depressione: dalla loro giusta combinazione dipende la resa della macchina.", "Materiale: il polipropilene resiste agli agenti chimici, l'acciaio inox a graffi e urti.", "Fusto: quello fisso è più adatto ai liquidi, quello basculante è più comodo per scaricare polveri e solidi."], ""] },
       { h: "Usato o nuovo", b: ["Socaf propone gli aspiratori nuovi, a noleggio e nella formula dell'usato garantito.", "Un aspiratore usato conviene quando vuoi contenere i costi di acquisto e di gestione senza rinunciare alla qualità: è ricondizionato e garantito da 3 a 12 mesi. Con Socaf non scegli mai da solo: un consulente valuta con te l'aspiratore giusto per la tua attività e per le tue esigenze."] }
     ],
@@ -2185,9 +2165,10 @@ window.SOCAF_TESTI_PAGINE = {
       ["P","La stessa delle macchine nuove.",0,0,1],
     ],
     sezioni: [
-      { h: "Quando conviene", b: ["La spazzatrice usata conviene quando lo spazio da pulire è ampio, nel parco macchine manca il modello giusto e vuoi contenere l'investimento iniziale.", "È adatta a un impiego regolare e non intensivo."] },
-      { h: "Come sceglierla", b: ["Tipologia: uomo a terra per la pulizia giornaliera di superfici medio-piccole, uomo a bordo per aree interne ed esterne, stradali per strade e spazi pubblici.", ["Pavimento e area: la spazzatrice deve essere adatta al tipo di pavimento (cemento, piastrelle, asfalto o altro). Le dimensioni dell'area da pulire influenzano la larghezza di lavoro.", "Raccolta: su aree molto grandi o molto sporche, una capacità di raccolta maggiore riduce la frequenza di svuotamento.", "Alimentazione: nei modelli a batteria l'autonomia deve coprire l'intera area senza ricariche frequenti. Esistono anche modelli elettrici, a benzina o diesel.", "Spazzole e filtri: le spazzole devono essere adatte al tipo di pavimento; i filtri trattengono le particelle di polvere.", "Guida: la spazzatrice deve essere facile da guidare, con regolazioni di altezza, sterzata agevole e comandi intuitivi.", ""], ""] },
-      { h: "Usato o noleggio", b: ["Socaf propone le spazzatrici nuove, a noleggio e nella formula dell'usato garantito.", "Il noleggio conviene quando la spazzatrice serve per un periodo definito: a breve termine, da 1 giorno a 6 mesi, o a lungo termine, da 24 a 60 mesi. Formazione all'uso e assistenza tecnica sono incluse in entrambe le formule. L'usato conviene quando vuoi la macchina in proprietà con un investimento contenuto."] }
+      /* 17/12/2026 (CLIENTE, file « Risposte domande frequenti », riga 19) */
+      { h: "Quando conviene", b: ["La spazzatrice usata conviene soprattutto per il risparmio: una macchina ricondizionata è garantita e costa meno di una nuova.", "È adatta anche a chi non ha mai avuto una spazzatrice e vuole acquistarne una spendendo meno."] },
+      /* 17/12/2026 (CLIENTE, riga 21): tolta la linguetta « Usato o noleggio » (criteri per scegliere tra usato, noleggio e nuovo) */
+      { h: "Come sceglierla", b: ["Tipologia: uomo a terra per la pulizia giornaliera di superfici medio-piccole, uomo a bordo per aree interne ed esterne, stradali per strade e spazi pubblici.", ["Pavimento e area: la spazzatrice deve essere adatta al tipo di pavimento (cemento, piastrelle, asfalto o altro). Le dimensioni dell'area da pulire influenzano la larghezza di lavoro.", "Raccolta: su aree molto grandi o molto sporche, una capacità di raccolta maggiore riduce la frequenza di svuotamento.", "Alimentazione: nei modelli a batteria l'autonomia deve coprire l'intera area senza ricariche frequenti. Esistono anche modelli elettrici, a benzina o diesel.", "Spazzole e filtri: le spazzole devono essere adatte al tipo di pavimento; i filtri trattengono le particelle di polvere.", "Guida: la spazzatrice deve essere facile da guidare, con regolazioni di altezza, sterzata agevole e comandi intuitivi.", ""], ""] }
     ],
     faq: [
       ["Come trovo la spazzatrice usata adatta alla mia attività?", "Con Socaf non scegli mai da solo: un consulente valuta con te la spazzatrice usata giusta per la tua attività e per le tue esigenze."],

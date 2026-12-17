@@ -10705,3 +10705,13 @@ body .sedi:has(> .sede:nth-child(5):last-child) > .sede:nth-child(5){grid-column
 body.modo-cliente :is(.devbar,.devnote,.dn-drawer,.dn-pin,.rev-tag,#rev-panel){display:none !important}
 body.modo-cliente [data-modifica]{outline:none !important}
 body.modo-cliente .rev-tolto{display:none !important}
+
+/* 17/12/2026: ancora del modulo (#richiesta) sotto l'header fisso: titolo e primi campi restano visibili dopo il clic su « Richiedi … » */
+#richiesta{scroll-margin-top:calc(var(--devbar-h,0px) + var(--header-h,110px) + 24px)}
+
+/* 17/12/2026: « testa-cta » con un sottotitolo accanto al pulsante (pagina Detergenti, « Le categorie di prodotti »): sottotitolo e pulsante sulla stessa riga, centrati */
+:is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .testa-cta .testa-cta-azioni:has(> .lede){align-items:center;flex-wrap:wrap;gap:12px 20px}
+:is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .testa-cta .testa-cta-azioni > .lede{margin:0 !important;max-width:none}
+/* il titolo non si stringe: se non c'è posto, sottotitolo e pulsante vanno sotto il titolo (non a una larghezza fissa) */
+:is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .testa-cta:has(> .testa-cta-azioni > .lede){flex-wrap:wrap;row-gap:16px}
+:is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .testa-cta:has(> .testa-cta-azioni > .lede) > .testa-cta-testo{flex:1 0 auto}

@@ -8,7 +8,7 @@
 <!-- SEO (copy UX D10) -->
 <meta name="title" content="Prodotti per la pulizia professionale e BClean | Socaf">
 <meta name="description" content="Prodotti per la pulizia professionale: detergenti, attrezzature e consumabili in 13 categorie e il marchio BClean. Consulenza per la scelta.">
-<link rel="stylesheet" href="../assets/css/wireframe.css?v=628">
+<link rel="stylesheet" href="../assets/css/wireframe.css?v=631">
 </head>
 <body data-fonte="/prodotti-per-la-pulizia/">
 
@@ -106,7 +106,12 @@
   <div class="row">
     <section class="block">
       <span class="block-id">BLOCCO 4 · Le tredici categorie (Ecolabel prima, Ho.Re.Ca. al posto degli enzimatici)</span>
-      <h2>Le categorie di prodotti</h2>
+      <!-- 17/12/2026 (Sara): sottotitolo « Il catalogo dei prodotti » e CTA sulla stessa riga del titolo, a destra (prima erano in fondo alla sezione).
+           Componente condiviso « testa-cta » (titolo a sinistra, azioni a destra); sotto i 760 px va in colonna. -->
+      <div class="testa-cta">
+        <div class="testa-cta-testo"><h2>Le categorie di prodotti</h2></div>
+        <div class="testa-cta-azioni"><p class="lede">Il catalogo dei prodotti</p><a class="btn btn-primary" href="#richiesta">Richiedi al tuo consulente</a></div>
+      </div>
       <!-- 10/12/2026 (punto 10): Ecolabel per prima, via « Detergenti enzimatici », nuova categoria Ho.Re.Ca. -->
       <div class="grid grid-4">
         <div class="card" data-modifica="10.1"><div class="card-media ph ph-wide">Immagine categoria</div><div class="card-body"><span class="tag tag-eco">Ecolabel UE</span><span class="card-name">Ecolabel</span><a class="card-link" href="11-categoria-prodotto.html" data-url="/prodotti-per-la-pulizia/ecolabel/">Vedi</a></div></div>
@@ -126,17 +131,19 @@
       <p class="small" style="margin-top:14px">13 categorie: 5 nascono dalla divisione dei detergenti,
         più igiene mani e carrelli per pulizie; carta e dispenser unisce due pagine esistenti.
         <b>Nessuna scheda di singolo prodotto sotto queste pagine.</b></p>
-      <div class="cataloghi-in-categorie" style="margin-top:clamp(32px,4vw,56px)">
+      <!-- 17/12/2026 (CLIENTE, via Sara): il catalogo non c'è ancora: tolto « Cataloghi da scaricare », al suo posto « Richiedi al tuo consulente » (spostato sotto il titolo della sezione).
+           Da rimettere dentro <div class="cataloghi-in-categorie" style="margin-top:clamp(32px,4vw,56px)">.
+           Blocco precedente qui sotto, commentato, da rimettere quando arriva il PDF.
       <h3 class="cataloghi-h">Cataloghi da scaricare</h3>
-      <!-- 10/12/2026 (punto 10.4): spazio per il nuovo catalogo in PDF, in attesa del file da Socaf -->
+      <!- - 10/12/2026 (punto 10.4): spazio per il nuovo catalogo in PDF, in attesa del file da Socaf - ->
       <a class="download download-nuovo" href="#" data-modifica="10.4" aria-disabled="true"><span class="ext">PDF</span> <span><b>Nuovo catalogo Socaf</b> <small style="background:#fff176;outline:2px solid #f9a825" title="DA SOCAF">File in arrivo da Socaf: nome, anno e peso da inserire</small></span><span class="download-go">Scarica</span></a>
       <div class="grid grid-3">
         <div class="download"><span class="ext">PDF</span> Catalogo Detergenti 2023</div>
-        <div class="download" style="border-style:dashed;color:var(--grey)"><span class="ext">PDF</span> Catalogo Attrezzature 2023</div>
-        <div class="download" style="border-style:dashed;color:var(--grey)"><span class="ext">PDF</span> Catalogo Carta 2023</div>
+        <div class="download" style="border-style:dashed;color:var(- -grey)"><span class="ext">PDF</span> Catalogo Attrezzature 2023</div>
+        <div class="download" style="border-style:dashed;color:var(- -grey)"><span class="ext">PDF</span> Catalogo Carta 2023</div>
       </div>
+      -->
       <!-- 10/12/2026 (Sara): tolta la nota « L'unico catalogo… » (OP-08), già approvato: niente segno -->
-      </div>
     </section>
     <div class="devnote">
       <div class="dn-h">DEV NOTE 82 — Le 13 categorie</div>
@@ -194,7 +201,7 @@
   <div class="row">
     <section class="block">
       <span class="block-id">BLOCCO 8 · Richiesta informazioni</span>
-      <form class="form" data-demo-form>
+      <form class="form" id="richiesta" data-demo-form>
         <h3>Richiedi maggiori informazioni</h3>
         <p class="form-sub">Verrai contattato da un nostro consulente.</p>
         <div class="fields">
@@ -224,11 +231,11 @@
 
 <footer data-footer></footer>
 <script src="../assets/js/config-cliente.js?v=2"></script>
-<script src="../assets/js/catalogo.js?v=153"></script>
+<script src="../assets/js/catalogo.js?v=155"></script>
 <script src="../assets/js/testi.js?v=128"></script>
 <script src="../assets/js/bclean.js?v=4"></script>
-<script src="../assets/js/testi-pagine.js?v=24"></script>
-<script src="../assets/js/wireframe.js?v=468"></script>
+<script src="../assets/js/testi-pagine.js?v=28"></script>
+<script src="../assets/js/wireframe.js?v=475"></script>
 <script src="../assets/js/revisione.js?v=28"></script>
 </body>
 </html>
