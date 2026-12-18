@@ -909,6 +909,10 @@
         { h: null, b: ['Lo sporco finisce in un serbatoio di raccolta o in una cassetta, di capacità diversa a seconda del modello.', 'Su aree molto grandi o molto sporche serve una capacità maggiore, che riduce la frequenza di svuotamento. Nelle spazzatrici a batteria conta anche l\'autonomia, che deve coprire l\'intera area senza ricariche frequenti.'] },
         { h: null, b: ['Il sistema di filtrazione trattiene le particelle di polvere e impedisce che tornino nell\'ambiente.', 'In base all\'applicazione, i filtri sono a cartuccia, a sacco o HEPA. La TK 706, per esempio, ha un filtro a pannello da 2,9 m² con scuotifiltro elettrico.', 'Un\'adeguata filtrazione migliora la qualità dell\'aria nell\'ambiente di lavoro e tutela la salute degli operatori.'] }
       ],
+      /* 18/12/2026: testi alternativi delle foto della consegna « DEFINITIVE APPROVATE SITO » */
+      alt: { 'spazzatrici/spazzatrici-uomo-terra': 'Spazzatrice uomo a terra TK 506 in un capannone',
+        'spazzatrici/spazzatrici-uomo-bordo': "Spazzatrice uomo a bordo SP 1500 in un'officina",
+        'spazzatrici/spazzatrici-stradali': 'Spazzatrice stradale Electra 2.0 davanti a un edificio' },
       promo: { nolAlt: 'Consegna di una spazzatrice Socaf a noleggio', usaAlt: 'Spazzatrici in showroom Socaf' }
     },
     idropulitrici: {
@@ -932,6 +936,10 @@
           'L\'idropulitrice con motore trifase, come le SPL, è progettata per lavori intensivi in ambito industriale: offre una potenza significativa ed è indicata per l\'uso prolungato in ambienti di grande scala.'] },
         { h: null, b: ['Le idropulitrici Socaf sono tutte di fascia alta: con una manutenzione adeguata, alcuni modelli arrivano a 10 anni e oltre. Costo e durata dipendono dal modello, dalla frequenza e dall\'intensità d\'uso e dalla manutenzione regolare.', 'Per allungarne la vita servono il risciacquo regolare del sistema, la pulizia dei filtri e controlli periodici.'] }
       ],
+      alt: { 'idropulitrici/idropulitrici-ad-acqua-fredda': "Pulizia di una struttura all'aperto con un'idropulitrice ad acqua fredda",
+        'idropulitrici/idropulitrici-ad-acqua-calda': "Pulizia delle tribune di uno stadio con un'idropulitrice ad acqua calda",
+        'idropulitrici/idropulitrici-impianti-fissi': 'Lavaggio di un camion con la lancia di un impianto fisso',
+        'idropulitrici/idropulitrici-alte-prestazioni': "Pulizia di una struttura metallica arrugginita con un'idropulitrice ad alte prestazioni" },
       /* alt delle immagini noleggio/usato invariati */
       promo: {}
     },
@@ -954,6 +962,12 @@
           'La manutenzione regolare comprende la pulizia dei filtri, il controllo delle cinghie e la sostituzione delle parti usurate: interventi preventivi e tempestivi allungano la vita della macchina.'] },
         { h: null, b: ['Gli aspiratori industriali sono costruiti con materiali resistenti e durevoli per l\'uso intensivo; i motori sopportano un uso prolungato senza surriscaldarsi.', 'I filtri catturano particelle estremamente piccole, compresi allergeni e batteri, e migliorano la qualità dell\'aria nell\'ambiente di lavoro.'] }
       ],
+      alt: { 'aspiratori/aspiratori-professionali': 'Aspiratore professionale AS 130 in acciaio inox',
+        'aspiratori/aspiratori-industriali': 'Aspiratore industriale 452 DS in un laboratorio',
+        'aspiratori/aspiratori-per-olio-e-trucioli': "Aspiratore per olio e trucioli TC 400 T43 in un'officina meccanica",
+        'aspiratori/aspiratori-certificati-atex': 'Aspiratore certificato ATEX DM AIREX 1/2D in un locale tecnico',
+        'aspiratori/elettroventilatori': 'Elettroventilatore ZEFIRO EV 420 in un capannone',
+        'aspiratori/battitappeti': 'Battitappeto SEBO BS 360' },
       /* solo il blocco usato (niente noleggio per gli aspiratori); alt invariato */
       promo: {}
     },
@@ -999,6 +1013,10 @@
         { h: null, b: ['Le vasche Socaf lavano pezzi di settori merceologici diversi.', 'La consulenza Socaf aiuta a individuare la vasca adatta alle esigenze di ogni cliente.'] }
       ],
       /* solo il blocco usato; alt invariato, CTA corretta al maschile */
+      alt: { 'altri-macchinari/monospazzole': 'Monospazzola al lavoro sul pavimento di un ufficio',
+        'altri-macchinari/vasche-lavapezzi': "Vasca lavapezzi Top Cleaner 1200 in un'officina",
+        'altri-macchinari/lavatappezzeria': 'Lavatappezzeria SABRINA su una moquette',
+        'altri-macchinari/pulizia-pannelli-solari': 'Impianto di pannelli solari' },
       promo: { usaCta: 'Altri macchinari usati' }
     }
   };
@@ -1057,8 +1075,8 @@
     set('[data-fam-subs]', subs.map(function (sk) {
       var s = CAT.SOTTO[sk], n = (CAT.MACCHINE[sk] || []).length;
       /* 10/12/2026 (punto 7): immagine rappresentativa delle lavatappezzerie = modello SABRINA */
-      var fotoSabrina = sk === 'altri-macchinari/lavatappezzeria' ? '<div class="card-media foto" data-modifica="7.4"><img src="https://www.datocms-assets.com/60899/1770047059-sabrina.png?auto=format&w=788" alt="Lavatappezzeria SABRINA" loading="lazy" style="width:100%;height:100%;object-fit:contain"></div>' /* foto da socaf.it (collegata, non scaricata) */ : '';
-      return '<article class="card"' + (s.nuovo ? ' data-modifica="' + s.nuovo + '"' : '') + '>' + (fotoSabrina ? fotoSabrina : FOTO_SOTTO[sk] ? '<div class="card-media foto"><img src="' + BASE + 'assets/images/' + (typeof FOTO_SOTTO[sk] === 'string' ? FOTO_SOTTO[sk] : 'categorie/sub-' + sk.split("/")[1] + '.jpg') + '" alt="' + esc((C.alt && C.alt[sk]) || s.h1) + '" loading="lazy"></div>' : '<div class="card-media ph ph-wide">Immagine sottocategoria</div>') +
+      /* 18/12/2026: la foto SABRINA collegata da socaf.it è sostituita dal file consegnato (FOTO_SOTTO) */
+      return '<article class="card"' + (s.nuovo ? ' data-modifica="' + s.nuovo + '"' : '') + '>' + (FOTO_SOTTO[sk] ? '<div class="card-media foto' + (FOTO_INTERA[sk] ? ' foto-intera' : '') + '"><img src="' + BASE + 'assets/images/' + (typeof FOTO_SOTTO[sk] === 'string' ? FOTO_SOTTO[sk] : 'categorie/sub-' + sk.split("/")[1] + '.jpg') + '" alt="' + esc((C.alt && C.alt[sk]) || s.h1) + '" loading="lazy"></div>' : '<div class="card-media ph ph-wide">Immagine sottocategoria</div>') +
         '<div class="card-body"><span class="card-name">' + esc(s.h1) + '</span>' +
         '<span class="card-meta">' + (n ? n + (n === 1 ? ' macchina' : ' macchine') : 'Prodotti da definire') + '</span>' +
         '<a class="card-link" href="' + route('/' + sk + '/') + '" data-url="/' + sk + '/">Vedi tutte</a></div></article>';
@@ -1215,12 +1233,30 @@
     'lavapavimenti/lavapavimenti-uomo-bordo': 'lavapavimenti/sub-lavapavimenti-uomo-bordo-la751.webp',
     'lavapavimenti/lavapavimenti-combinate': 'lavapavimenti/sub-lavapavimenti-combinate-gmg.webp',
     'lavapavimenti/lavapavimenti-verticali': 'lavapavimenti/sub-lavapavimenti-verticali-i-mop.webp',
-    'spazzatrici/spazzatrici-uomo-terra': 1, 'spazzatrici/spazzatrici-uomo-bordo': 1,
-    'idropulitrici/idropulitrici-ad-acqua-fredda': 1,
+    /* 18/12/2026: foto della consegna « DEFINITIVE APPROVATE SITO » (distinta montaggio). Una cartella per famiglia, come lavapavimenti */
+    'spazzatrici/spazzatrici-uomo-terra': 'spazzatrici/sub-spazzatrici-uomo-terra-tk506.webp',
+    'spazzatrici/spazzatrici-uomo-bordo': 'spazzatrici/sub-spazzatrici-uomo-bordo-sp1500.webp',
+    'spazzatrici/spazzatrici-stradali': 'spazzatrici/sub-spazzatrici-stradali-electra-2-0.webp',
+    /* idropulitrici: in revisione da Marvel, montate come prova d'impaginazione; « Speciali » = Alte prestazioni (da confermare) */
+    'idropulitrici/idropulitrici-ad-acqua-fredda': 'idropulitrici/sub-idropulitrici-ad-acqua-fredda.webp',
+    'idropulitrici/idropulitrici-ad-acqua-calda': 'idropulitrici/sub-idropulitrici-ad-acqua-calda.webp',
+    'idropulitrici/idropulitrici-impianti-fissi': 'idropulitrici/sub-idropulitrici-impianti-fissi.webp',
+    'idropulitrici/idropulitrici-alte-prestazioni': 'idropulitrici/sub-idropulitrici-alte-prestazioni.webp',
+    'aspiratori/aspiratori-professionali': 'aspiratori/sub-aspiratori-professionali-as130-inox.webp',
+    'aspiratori/aspiratori-industriali': 'aspiratori/sub-aspiratori-industriali-452-ds.webp',
+    'aspiratori/aspiratori-per-olio-e-trucioli': 'aspiratori/sub-aspiratori-olio-e-trucioli-tc400-t43.webp',
+    'aspiratori/aspiratori-certificati-atex': 'aspiratori/sub-aspiratori-atex-dm-airex-1-2d.webp',
+    'aspiratori/elettroventilatori': 'aspiratori/sub-elettroventilatori-zefiro-ev420.webp',
+    'aspiratori/battitappeti': 'aspiratori/sub-battitappeti-sebo-bs360.webp',
+    'altri-macchinari/monospazzole': 'altri-macchinari/sub-monospazzole.webp',
+    'altri-macchinari/vasche-lavapezzi': 'altri-macchinari/sub-vasche-lavapezzi-top-cleaner-1200.webp',
+    'altri-macchinari/lavatappezzeria': 'altri-macchinari/sub-lavatappezzeria-sabrina.webp',
+    'altri-macchinari/pulizia-pannelli-solari': 'altri-macchinari/sub-pulizia-pannelli-solari.webp',
     /* Famiglie nuove: foto Socaf generiche (scaffali prodotti), SEGNAPOSTO in attesa di foto delle macchine */
     'lavastoviglie/lavabicchieri': 1, 'lavastoviglie/lavapiatti': 1, 'lavastoviglie/lavaoggetti': 1, 'lavastoviglie/lavastoviglie-a-traino': 1,
     'lavastoviglie/trattamento-acqua': 1, 'lavatrici/fx': 1, 'lavatrici/lavacentrifughe': 1,
     'lavatrici/essiccatoi': 1, 'lavatrici/small-pro': 1 };
+  var FOTO_INTERA = { 'aspiratori/battitappeti': 1 };   /* foto di prodotto su fondo bianco: intera, non ritagliata */
   /* i testi del riquadro « Anche usata » scritti per la pagina (testi-pagine.js: usatoTitolo, usatoTesto, usato) hanno la precedenza */
   function promo(f, sel, C) {
     var el = document.querySelector(sel); if (!el) return;
@@ -4783,7 +4819,7 @@
         foto('categorie/sede-3.jpg', '', '<figcaption class="rd-badge"><b>48</b><span>ore dalla chiamata<br>all\'intervento</span></figcaption>'));
       out += riga('rd-flusso', '11.1', '<h2>Assistenza sul posto</h2>' +
         tappe([['telefono', 'La chiamata del cliente'], ['centrale', 'La centrale operativa'], ['furgone', 'L\'officina mobile, con i ricambi originali'], ['chiave', 'L\'intervento sul posto']]) +
-        '<div class="rd-split-in">' + foto('categorie/formula-noleggio.jpg', 'rd-foto-basso') + '<div class="rd-testo">' + html(pA[0]) + html(pA[1]) + '</div></div>');
+        '<div class="rd-split-in">' + foto('servizi/pronto-intervento-supporto.webp', 'rd-foto-basso') + '<div class="rd-testo">' + html(pA[0]) + html(pA[1]) + '</div></div>');
       /* 10/12/2026 (Sara): stessa striscia a icone di « Le altre macchine Socaf » (componente condiviso, icone generate al montaggio) */
       var MAC = [['Lavapavimenti', '/lavapavimenti/'], ['Spazzatrici', '/spazzatrici/'], ['Idropulitrici', '/idropulitrici/'], ['Aspiratori', '/aspiratori/'], ['Robot', '/robot/'],
         ['Lavastoviglie', '/lavastoviglie/'], ['Lavabicchieri', '/lavastoviglie/lavabicchieri/'], ['Lavapentole', '/lavastoviglie/lavaoggetti/'], ['Lavatrici industriali', '/lavatrici/'], ['Altri macchinari', '/altri-macchinari/']];
@@ -4800,7 +4836,7 @@
       out += riga('rd-split', '11.3', '<div class="rd-testo"><h2>Consulenza su misura</h2>' + pS.map(html).join('') +
           '<p class="rd-etichetta">Il percorso</p><ol class="rd-percorso2">' + ['Intervista telefonica', 'Sopralluogo', 'Analisi', 'Test in loco', 'Piano di lavoro'].map(function (t, i) {
             return '<li><span class="rd-p-n">0' + (i + 1) + '</span><span>' + t + '</span></li>'; }).join('') + '</ol></div>' +
-        foto('persone/p3.jpg', 'rd-foto-alta'));
+        foto('servizi/consulenza-tecnica-principale.webp', 'rd-foto-alta'));
       /* 10/12/2026 (Sara, scelta fra tre direzioni): « Analisi e scelta » a schede. I quattro passaggi sono linguette numerate:
          se ne legge uno alla volta (testo + immagine segnaposto). Sotto, il piano di lavoro in una card bianca con icone rosse */
       var PASSI = [['area', 'L\'area da lavare', 'Area', vN[0]], ['sporco', 'Lo sporco e l\'ambiente', 'Sporco e ambiente', vN[1]],
@@ -4824,7 +4860,7 @@
         (pN[1] ? '<div class="rd-an-piano"><div class="rd-an-piano-t"><p class="rd-etichetta">Il piano di lavoro</p>' + html(pN[1]) + '</div>' +
           '<ul class="rd-an-voci">' + [['piano', 'Prodotti per ogni ambiente'], ['dosaggio', 'Dosaggi'], ['calendario', 'Frequenza di utilizzo'], ['dpi', 'DPI richiesti']].map(function (v) {
             return '<li>' + icoRd(v[0]) + '<span>' + v[1] + '</span></li>'; }).join('') + '</ul></div>' : ''));
-      out += riga('rd-split rd-split-inv', '11.3', foto('categorie/formula-usato.jpg', '') + '<div class="rd-testo"><h2>Test in loco</h2>' + pL.map(html).join('') +
+      out += riga('rd-split rd-split-inv', '11.3', foto('servizi/consulenza-tecnica-supporto.webp', '') + '<div class="rd-testo"><h2>Test in loco</h2>' + pL.map(html).join('') +
         '<ul class="rd-pillole"><li>' + icoRd('prova') + 'Gratis</li><li>' + icoRd('contratto') + 'Senza obbligo d\'acquisto</li><li>' + icoRd('furgone') + 'Trasporto a carico di Socaf</li></ul></div>');
       var FAM = [['Lavapavimenti', '/lavapavimenti/'], ['Spazzatrici', '/spazzatrici/'], ['Idropulitrici', '/idropulitrici/'], ['Aspiratori', '/aspiratori/'], ['Robot', '/robot/'],
         ['Lavastoviglie', '/lavastoviglie/'], ['Lavabicchieri', '/lavastoviglie/lavabicchieri/'], ['Lavapentole', '/lavastoviglie/lavaoggetti/'], ['Lavatrici industriali', '/lavatrici/']];
@@ -4852,7 +4888,7 @@
           return '<article class="rd-carta">' + icoRd(c[0]) + '<h3>' + esc(c[1]) + '</h3>' + (c[2] ? '<p>' + c[2].innerHTML + '</p>' : '') +
             (c[3] ? '<a class="rd-link" href="' + route(c[3]) + '" data-url="' + c[3] + '">Scopri di più</a>' : '') + '</article>';
         }).join('') + '</div>');
-      out += riga('rd-split rd-split-inv', '11.5', foto('categorie/sede-2.jpg', '') + '<div class="rd-testo"><h2>Tutta la gamma</h2>' + pG.map(html).join('') +
+      out += riga('rd-split rd-split-inv', '11.5', foto('servizi/soluzioni-finanziarie-principale.webp', '') + '<div class="rd-testo"><h2>Tutta la gamma</h2>' + pG.map(html).join('') +
         '<ul class="rd-pillole">' + ['Lavapavimenti', 'Spazzatrici', 'Idropulitrici', 'Aspiratori', 'Robot', 'Lavastoviglie', 'Lavatrici', 'Detergenti e attrezzature'].map(function (n) { return '<li>' + n + '</li>'; }).join('') + '</ul></div>');
     }
 
