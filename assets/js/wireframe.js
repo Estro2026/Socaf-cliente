@@ -936,10 +936,10 @@
           'L\'idropulitrice con motore trifase, come le SPL, è progettata per lavori intensivi in ambito industriale: offre una potenza significativa ed è indicata per l\'uso prolungato in ambienti di grande scala.'] },
         { h: null, b: ['Le idropulitrici Socaf sono tutte di fascia alta: con una manutenzione adeguata, alcuni modelli arrivano a 10 anni e oltre. Costo e durata dipendono dal modello, dalla frequenza e dall\'intensità d\'uso e dalla manutenzione regolare.', 'Per allungarne la vita servono il risciacquo regolare del sistema, la pulizia dei filtri e controlli periodici.'] }
       ],
-      alt: { 'idropulitrici/idropulitrici-ad-acqua-fredda': "Pulizia di una struttura all'aperto con un'idropulitrice ad acqua fredda",
+      alt: { 'idropulitrici/idropulitrici-ad-acqua-fredda': "Pulizia del telaio di un'altalena in giardino con un'idropulitrice ad acqua fredda",
         'idropulitrici/idropulitrici-ad-acqua-calda': "Pulizia delle tribune di uno stadio con un'idropulitrice ad acqua calda",
         'idropulitrici/idropulitrici-impianti-fissi': 'Lavaggio di un camion con la lancia di un impianto fisso',
-        'idropulitrici/idropulitrici-alte-prestazioni': "Pulizia di una struttura metallica arrugginita con un'idropulitrice ad alte prestazioni" },
+        'idropulitrici/idropulitrici-alte-prestazioni': "Pulizia dello scafo arrugginito di una nave in cantiere con un'idropulitrice ad alte prestazioni" },
       /* alt delle immagini noleggio/usato invariati */
       promo: {}
     },
@@ -1012,7 +1012,7 @@
           'Si lavano senza detergenti: l\'acqua purificata o demineralizzata evita i residui calcarei.'] },
         { h: null, b: ['Le vasche Socaf lavano pezzi di settori merceologici diversi.', 'La consulenza Socaf aiuta a individuare la vasca adatta alle esigenze di ogni cliente.'] }
       ],
-      /* solo il blocco usato; alt invariato, CTA corretta al maschile */
+      /* solo il blocco usato; CTA corretta al maschile. 18/12/2026: testi alternativi delle foto nuove delle tipologie */
       alt: { 'altri-macchinari/monospazzole': 'Monospazzola al lavoro sul pavimento di un ufficio',
         'altri-macchinari/vasche-lavapezzi': "Vasca lavapezzi Top Cleaner 1200 in un'officina",
         'altri-macchinari/lavatappezzeria': 'Lavatappezzeria SABRINA su una moquette',
@@ -1076,7 +1076,7 @@
       var s = CAT.SOTTO[sk], n = (CAT.MACCHINE[sk] || []).length;
       /* 10/12/2026 (punto 7): immagine rappresentativa delle lavatappezzerie = modello SABRINA */
       /* 18/12/2026: la foto SABRINA collegata da socaf.it è sostituita dal file consegnato (FOTO_SOTTO) */
-      return '<article class="card"' + (s.nuovo ? ' data-modifica="' + s.nuovo + '"' : '') + '>' + (FOTO_SOTTO[sk] ? '<div class="card-media foto' + (FOTO_INTERA[sk] ? ' foto-intera' : '') + '"><img src="' + BASE + 'assets/images/' + (typeof FOTO_SOTTO[sk] === 'string' ? FOTO_SOTTO[sk] : 'categorie/sub-' + sk.split("/")[1] + '.jpg') + '" alt="' + esc((C.alt && C.alt[sk]) || s.h1) + '" loading="lazy"></div>' : '<div class="card-media ph ph-wide">Immagine sottocategoria</div>') +
+      return '<article class="card"' + (s.nuovo ? ' data-modifica="' + s.nuovo + '"' : '') + '>' + (FOTO_SOTTO[sk] ? '<div class="card-media foto' + (FOTO_INTERA[sk] ? ' foto-intera' : '') + '"' + (FOTO_MODIFICA[sk] ? ' data-modifica="' + FOTO_MODIFICA[sk] + '"' : '') + '><img src="' + BASE + 'assets/images/' + (typeof FOTO_SOTTO[sk] === 'string' ? FOTO_SOTTO[sk] : 'categorie/sub-' + sk.split("/")[1] + '.jpg') + '" alt="' + esc((C.alt && C.alt[sk]) || s.h1) + '" loading="lazy"></div>' : '<div class="card-media ph ph-wide">Immagine sottocategoria</div>') +
         '<div class="card-body"><span class="card-name">' + esc(s.h1) + '</span>' +
         '<span class="card-meta">' + (n ? n + (n === 1 ? ' macchina' : ' macchine') : 'Prodotti da definire') + '</span>' +
         '<a class="card-link" href="' + route('/' + sk + '/') + '" data-url="/' + sk + '/">Vedi tutte</a></div></article>';
@@ -1257,6 +1257,7 @@
     'lavastoviglie/trattamento-acqua': 1, 'lavatrici/fx': 1, 'lavatrici/lavacentrifughe': 1,
     'lavatrici/essiccatoi': 1, 'lavatrici/small-pro': 1 };
   var FOTO_INTERA = { 'aspiratori/battitappeti': 1 };   /* foto di prodotto su fondo bianco: intera, non ritagliata */
+  var FOTO_MODIFICA = { 'altri-macchinari/lavatappezzeria': '7.4' };   /* punto di revisione 7.4: immagine del modello SABRINA */
   /* i testi del riquadro « Anche usata » scritti per la pagina (testi-pagine.js: usatoTitolo, usatoTesto, usato) hanno la precedenza */
   function promo(f, sel, C) {
     var el = document.querySelector(sel); if (!el) return;
@@ -4185,7 +4186,7 @@
       [/idropulitric/i, 'fam-idropulitrici'], [/aspirator/i, 'fam-aspiratori'],
       [/robot/i, 'fam-robot'], [/altri macchinari/i, 'fam-altri-macchinari'],
       [/lavastoviglie|lavabicchier|lavapiatt|lavaoggett|a traino/i, 'fam-lavastoviglie'], [/ghiaccio/i, 'fam-macchine-del-ghiaccio'],
-      [/trattamento acqua|addolcitor|osmosi|walo|brita/i, 'fam-trattamento-acqua'], [/lavatric|lavacentrifug/i, 'lavatrici.svg'], [/essiccato|small pro/i, 'fam-essiccatoi'],
+      [/trattamento acqua|addolcitor|osmosi|walo|brita/i, 'fam-trattamento-acqua'], [/lavatric|lavacentrifug/i, 'fam-lavatrici' /* 20/12/2026: era 'lavatrici.svg', file inesistente (distinta: riferimento rotto); segnaposto della famiglia */], [/essiccato|small pro/i, 'fam-essiccatoi'],
       [/lavamoquette|lavatappezz|monospazzol|vapore|lavapezzi|generator/i, 'fam-altri-macchinari']
     ];
     /* modelli con foto reale (assets/images/macchine, ricavate da assets/STATICHE) */

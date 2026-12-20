@@ -10716,5 +10716,7 @@ body.modo-cliente .rev-tolto{display:none !important}
 :is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .testa-cta:has(> .testa-cta-azioni > .lede){flex-wrap:wrap;row-gap:16px}
 :is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .testa-cta:has(> .testa-cta-azioni > .lede) > .testa-cta-testo{flex:1 0 auto}
 /* 18/12/2026: foto di prodotto su fondo bianco (battitappeto SEBO) intera nella card, non ritagliata */
-:is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .card .card-media.foto.foto-intera{background:#fff}
+:is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .card .card-media.foto.foto-intera{background:#fff !important}
 :is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .card .card-media.foto.foto-intera img{object-fit:contain !important;padding:12px !important}
+/* 20/12/2026: idropulitrici alte prestazioni, foto larga: inquadratura sull'operatore, a destra */
+:is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .card .card-media.foto img[src*="idropulitrici/sub-idropulitrici-alte-prestazioni"]{object-position:85% 50% !important}
