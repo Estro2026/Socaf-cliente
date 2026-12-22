@@ -1256,7 +1256,7 @@ window.SOCAF_TESTI_PAGINE = {
       ["SPAN","Retail",0,["Ho.Re.Ca."],0]
     ],
     intro: "Socaf è partner di lavanderie, case di riposo, imprese e molto altro. Fornisce lavatrici, lavacentrifughe ed essiccatoi professionali in vendita e a noleggio. Grazie alla sua esperienza Socaf installa centraline di dosaggio per la detergenza e crea programmi personalizzabili su misura per i propri clienti.",
-    piuRichieste: { giallo: "Le lavatrici più richieste" },
+    piuRichieste: "Le lavatrici più richieste",   /* 22/12/2026: tolto il giallo, ci sono le card di SP 10, GWH 105 e GWH 135 (rework-4, « Da fare (Sara) » punto 6) */
     sezioni: [
       { h: "Cosa sono", b: ["Sono macchine ad alta resistenza progettate per cicli di lavaggio intensivi e continuativi, molto più pesanti e capienti rispetto a quelle domestiche."] },
       { h: "Consulenza", b: ["Con Socaf non scegli mai da solo: un consulente valuta con te la lavatrice giusta per la tua attività e per le tue esigenze."] },
@@ -1314,7 +1314,7 @@ window.SOCAF_TESTI_PAGINE = {
       null
     ],
   },
-  "/lavatrici/fx/": {
+  "/lavatrici/lavatrici-professionali/": {
     intro: "Le lavatrici professionali Socaf ottimizzano l'uso dell'acqua ed energia. Alcuni modelli hanno cicli programmabili e centrifuga ad alta velocità.",
     approfondimento: "Come si sceglie una lavatrice professionale FX",
     sezioni: [
@@ -1330,19 +1330,19 @@ window.SOCAF_TESTI_PAGINE = {
       ["Conviene comprarla o noleggiarla?", "Dipende da quanto usi la macchina. Socaf vende e noleggia lavatrici ed essiccatoi: a breve termine, da 1 giorno a 6 mesi, o a lungo termine, da 24 a 60 mesi."]
     ],
   },
-  "/lavatrici/fx/fx-105/": {
+  "/lavatrici/lavacentrifughe/fx-105/": {
     correlateTitolo: "Altri modelli FX",
     sezioni: [
       null
     ],
   },
-  "/lavatrici/fx/fx-135/": {
+  "/lavatrici/lavacentrifughe/fx-135/": {
     correlateTitolo: "Altri modelli FX",
     sezioni: [
       null
     ],
   },
-  "/lavatrici/fx/fx-180/": {
+  "/lavatrici/lavacentrifughe/fx-180/": {
     correlateTitolo: "Altri modelli FX",
     sezioni: [
       null

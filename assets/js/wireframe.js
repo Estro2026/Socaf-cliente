@@ -1068,7 +1068,7 @@
     "aspiratori": ["/aspiratori/aspiratori-professionali/aspiratore-professionale-as-130-270-370/", "/aspiratori/aspiratori-industriali/aspiratore-industriale-mistral-202-ds/", "/aspiratori/aspiratori-industriali/aspiratore-industriale-dg-50-export-dg-70-export/", "/aspiratori/elettroventilatori/aspiratore-zefiro-ev-ap-560/", "/aspiratori/aspiratori-per-olio-e-trucioli/serie-tecnoil-tc-400-if-tc-400-t43/"],   /* da aggiungere quando c'è la card: DM 3 AIREX (4ª, da chiarire con Socaf) */
     "robot": ["/robot/robot-lavapavimenti/robot-lavapavimenti-phantas/", "/robot/robot-spazzatrici/robot-spazzatrice-beetle/"],   /* da aggiungere quando c'è la card: MIRA (2ª) e MARVEL (3ª) */
     "lavastoviglie": ["/lavastoviglie/lavabicchieri/aristarco-as40-30-epi-prs-sd/", "/lavastoviglie/lavabicchieri/meiko-m-iclean-us/", "/lavastoviglie/lavapiatti/meiko-upster-u-500/", "/lavastoviglie/lavapiatti/dihr-ht12-electron-plus/", "/lavastoviglie/lavaoggetti/dihr-lp1-800/", "/lavastoviglie/lavaoggetti/dihr-lp1-s5-plus/"],
-    "lavatrici": ["/lavatrici/fx/fx-105/", "/lavatrici/essiccatoi/gd450/", "/lavatrici/essiccatoi/gdz-275/"]   /* da aggiungere quando c'è la card: SP 10 (1ª), GWH 105 (2ª) e GWH 135 (3ª) */
+    "lavatrici": ["/lavatrici/lavatrici-professionali/sp-10/", "/lavatrici/lavacentrifughe/gwh-105/", "/lavatrici/lavacentrifughe/gwh-135/", "/lavatrici/lavacentrifughe/fx-105/", "/lavatrici/essiccatoi/gd450/", "/lavatrici/essiccatoi/gdz-275/"]   /* 22/12/2026: aggiunte SP 10 (1ª), GWH 105 (2ª) e GWH 135 (3ª), come da nota del copywriter */
   };
 
   function renderFamiglia() {
@@ -1276,7 +1276,7 @@
     'lavastoviglie/lavabicchieri': 'lavastoviglie/sub-lavastoviglie-lavabicchieri-meiko-m-iclean-us.webp',
     'lavastoviglie/lavapiatti': 'lavastoviglie/sub-lavastoviglie-lavapiatti-aristarco-as50-35.webp',
     'lavastoviglie/lavaoggetti': 1, 'lavastoviglie/lavastoviglie-a-traino': 1,
-    'lavastoviglie/trattamento-acqua': 1, 'lavatrici/fx': 1,
+    'lavastoviglie/trattamento-acqua': 1, 'lavatrici/lavatrici-professionali': 'categorie/sub-fx.jpg',   /* 22/12/2026: stessa foto di prima del cambio d'indirizzo (era 1 = categorie/sub-fx.jpg) */
     'lavatrici/lavacentrifughe': 'lavatrici/sub-lavatrici-lavacentrifughe-primus-fx135.webp',
     'lavatrici/essiccatoi': 1, 'lavatrici/small-pro': 1 };
   var FOTO_INTERA = { 'aspiratori/battitappeti': 1 };   /* foto di prodotto su fondo bianco: intera, non ritagliata */
@@ -1840,7 +1840,7 @@
       /* Settore nuovo (richiesta Socaf, novembre 2026). Selezione di macchine = PROPOSTA, da confermare con Socaf; testi da fornire. */
       'assistenza-sociosanitaria': { nome: 'Sanità', h1: "Prodotti e macchine per la pulizia nella sanità", per: "la sanità", in: "I prodotti più usati nella sanità",
         approf: 'La pulizia nelle strutture sanitarie', fonte: null, nuovo: true,
-        subs: ['lavatrici/fx', 'lavatrici/essiccatoi', 'lavapavimenti/lavapavimenti-uomo-terra', 'aspiratori/aspiratori-professionali', 'lavastoviglie/lavapiatti'], ref: [], ordine: 'prodotti' },
+        subs: ['lavatrici/lavatrici-professionali', 'lavatrici/essiccatoi', 'lavapavimenti/lavapavimenti-uomo-terra', 'aspiratori/aspiratori-professionali', 'lavastoviglie/lavapiatti'], ref: [], ordine: 'prodotti' },
       'horeca': { nome: 'Ho.Re.Ca.', h1: 'Macchine per la pulizia nel settore Ho.Re.Ca.', per: "hotel, ristoranti e bar", in: "nell'Ho.Re.Ca.",
         approf: 'La pulizia di hotel, ristoranti e bar', fonte: '/settore/macchine-per-la-pulizia-dedicate-al-settore-horeca/',
         subs: ['lavastoviglie/lavapiatti', 'lavastoviglie/lavabicchieri', 'altri-macchinari/macchine-del-ghiaccio', 'lavapavimenti/lavapavimenti-piccole', 'lavapavimenti/lavapavimenti-verticali', 'altri-macchinari/lavatappezzeria'],
@@ -1874,6 +1874,12 @@
       'spazzatrici': { nome: 'Spazzatrici', h1: 'Noleggio spazzatrici industriali', plur: 'spazzatrici', sing: 'una spazzatrice', famcat: 'spazzatrici', usato: 'spazzatrici-usate' },
       'lavamoquette': { nome: 'Lavamoquette', h1: 'Noleggio lavamoquette e lavatappezzeria', plur: 'lavamoquette', sing: 'una lavamoquette', famcat: 'altri-macchinari', usato: 'altri-macchinari-usati',
         subs: ['altri-macchinari/lavatappezzeria'] },
+      /* 22/12/2026 (Sara): pagina Noleggio aspiratori. Testi del copywriter in NOL_COPY.aspiratori e in testi-pagine.js ("/noleggio/aspiratori/").
+         Il copy non ha l'H1 né il riquadro « usato »: al loro posto il segno « da aggiungere dal copywriter » (daCopy), diverso dal giallo DA SOCAF.
+         h1 qui sotto = nome della card di /noleggio/, usato solo per il titolo della scheda del browser e il campo nascosto del modulo.
+         Le, nuovaH, usatoNome: accordo al maschile delle etichette del modello (come per « I 25 aspiratori del catalogo »). */
+      'aspiratori': { nome: 'Aspiratori', h1: 'Noleggio aspiratori', plur: 'aspiratori', sing: 'un aspiratore', famcat: 'aspiratori', usato: 'aspiratori-usati',
+        Le: 'Gli', nuovaH: 'Preferisci acquistarlo nuovo?', usatoNome: 'Aspiratori usati', daCopy: { h1: 'H1', usaH: 'Titolo', usaP: 'Testo' } },
       /* 10/12/2026 (punto 8.4): pagine nuove, stessa impostazione delle altre famiglie a noleggio; testi da scrivere (copywriter) */
       'lavatrici': { nome: 'Lavatrici', h1: 'Noleggio lavatrici professionali', plur: 'lavatrici', sing: 'una lavatrice', famcat: 'lavatrici', nuovo: '8.4', usato: 'lavatrici-usate' },
       'lavastoviglie': { nome: 'Lavastoviglie', h1: 'Noleggio lavastoviglie professionali', plur: 'lavastoviglie', sing: 'una lavastoviglie', famcat: 'lavastoviglie', nuovo: '8.4', usato: 'lavastoviglie-usate' }
@@ -1948,6 +1954,8 @@
     }
     v.approf = v.approf || 'Come si sceglie: ' + v.nome.toLowerCase();
     v.pdf = v.pdf || 'Catalogo ' + v.nome;
+    /* 22/12/2026: etichette del modello del noleggio, al femminile se la famiglia non dice altro (Noleggio aspiratori: al maschile) */
+    v.Le = v.Le || 'Le'; v.nuovaH = v.nuovaH || 'Preferisci acquistarla nuova?'; v.usatoNome = v.usatoNome || v.Nome + ' usate';
 
     /* intestazione */
     var h1 = document.querySelector('h1'); if (h1) h1.textContent = v.h1;
@@ -2168,6 +2176,11 @@
         setBar(I.base + key + '/ · SOSPESA');
       }
     }
+    /* 22/12/2026 (Sara): testi che il copy non ha ancora → « … da aggiungere dal copywriter » (non è il giallo DA SOCAF) */
+    if (tipo === 'noleggio' && v.daCopy) Object.keys(v.daCopy).forEach(function (k) {
+      var el = k === 'h1' ? document.querySelector('h1') : document.querySelector('[data-nolc="' + k + '"]');
+      if (el) el.innerHTML = '<span class="da-copy">' + esc(v.daCopy[k]) + ' da aggiungere dal copywriter</span>';
+    });
     /* SEO dei documenti copy UX per istanza (nel codice e nelle note DEV) */
     var SEO_IST = NC && NC.title ? { doc: 'D5', title: NC.title, meta: NC.meta } : null;
     /* usato per famiglia (copy UX D7): solo le famiglie con documento */
@@ -2745,7 +2758,7 @@
     "D2 lavastoviglie/lavastoviglie-a-traino": {"approfondimenti":null,"faq":[0,null,0,0,0]},
     "D2 lavastoviglie/trattamento-acqua": {"approfondimenti":null,"faq":[0,0,0,0,null]},
     "D2 lavatrici/essiccatoi": {"approfondimenti":null,"faq":[null,0,0,0,0]},
-    "D2 lavatrici/fx": {"approfondimenti":null,"faq":[null,0,0,0,0]},
+    "D2 lavatrici/lavatrici-professionali": {"approfondimenti":null,"faq":[null,0,0,0,0]},
     "D2 lavatrici/lavacentrifughe": {"approfondimenti":null,"faq":[null,0,0,0,0]},
     "D2 lavatrici/small-pro": {"approfondimenti":null,"faq":[null,null,null,0,0]},
     "D2 robot/robot-lavapavimenti": {"approfondimenti":[0,0,null],"faq":[0,0,0,0,null]},
@@ -3704,6 +3717,7 @@
         var testi = [].slice.call(b.querySelectorAll(':scope > :is(.lede, p.claim, p:not([class]))'));
         if (!testi.length) return;
         testi.forEach(function (t) { t.style.maxWidth = ''; t.style.width = ''; });
+        if (h.querySelector('.da-copy')) return;   /* 22/12/2026: H1 ancora da scrivere (segno del copywriter): il testo non si misura sul segno */
         if (b.querySelector('.ct-canali')) return;   /* 10/12/2026 (Sara): in Contatti il titolo è corto, il testo prende più spazio (CSS) */
         var rg = document.createRange(); rg.selectNodeContents(h);
         var w = 0; [].forEach.call(rg.getClientRects(), function (r) { w = Math.max(w, r.right - h.getBoundingClientRect().left); });
@@ -4922,7 +4936,7 @@
       window.dispatchEvent(new Event('resize'));
     }, 0);
     var corpo = document.querySelector('[data-p-if="corpo"]');
-    if (!corpo || !/^\/(servizi\/(pronto-intervento|consulenza-tecnica|soluzioni-finanziarie)|azienda\/chi-siamo)\/$/.test(slug)) return;
+    if (!corpo || !/^\/(servizi\/(pronto-intervento|consulenza-tecnica|soluzioni-finanziarie|supervalutazione-dell-usato)|azienda\/chi-siamo)\/$/.test(slug)) return;
     var panes = {};
     [].slice.call(corpo.querySelectorAll('.t-pane')).forEach(function (p) {
       var h = p.querySelector('h3'); if (h) panes[h.textContent.replace(/\s+/g, ' ').trim()] = p;
@@ -5073,6 +5087,29 @@
       caroselloForza(document.querySelector('.rd-forza-lista'));
       out += riga('rd-cosa', '12.5', cosa);
       if (nb) nb.remove();
+    }
+
+    /* 22/12/2026 (Sara: « pagina spoglia, se aggiungi delle immagini metti placeholder grigio »). Stesso impaginato delle altre pagine Servizi
+       con i soli quattro testi del copywriter (testi.js), nessuna parola cambiata: le tre voci « Valutazione: … » diventano tappe
+       (titoletto = parte prima dei due punti, poi maiuscola e punto finale come in Pronto intervento). Foto: riquadri grigi vuoti
+       (le foto « Supervalutazione_usato_… v03 » del 18/12 sono « Da approvare » e non sono montate). */
+    if (slug === '/servizi/supervalutazione-dell-usato/') {
+      var kSV = Object.keys(panes), chiaveSV = function (re) { return kSV.filter(function (k) { return re.test(k); })[0]; };
+      var pieni = function (lista) { return lista.filter(function (x) { return testo(x); }); };
+      var kR = chiaveSV(/^Risparmio/), kI = chiaveSV(/innovazione/), kV = chiaveSV(/^Valutazione/), kQ = chiaveSV(/^Quali macchine/);
+      var fotoPh = '<figure class="rd-foto rd-foto-ph" aria-hidden="true"></figure>', ICO_SV = ['ricerca', 'furgone', 'aggiorna'];
+      if (kR && kI && kV && kQ) {
+        out += riga('rd-split', '', '<div class="rd-testo"><h2>' + esc(kR) + '</h2>' + pieni(par(kR)).map(html).join('') + '</div>' + fotoPh);
+        out += riga('rd-flusso', '', '<h2>' + esc(kV) + '</h2>' + pieni(par(kV)).map(html).join('') +
+          tappe(pieni(voci(kV)).map(function (li, i) {
+            var t = testo(li), d = t.indexOf(':'), r = d > 0 ? t.slice(d + 1).trim().replace(/[;:.,]\s*$/, '') : '';
+            return d > 0 ? [ICO_SV[i] || 'stella', t.slice(0, d).trim(), esc(r.charAt(0).toUpperCase() + r.slice(1)) + '.'] : [ICO_SV[i] || 'stella', t, ''];
+          })));
+        out += riga('rd-split rd-split-inv', '', fotoPh + '<div class="rd-testo"><h2>' + esc(kI) + '</h2>' + pieni(par(kI)).map(html).join('') + '</div>');
+        out += '<div class="row rd-row rd-macchine" data-striscia="1"><section class="block"><h2>' + esc(kQ) + '</h2>' + pieni(par(kQ)).map(html).join('') +
+          '<div class="chips">' + [['Lavapavimenti', '/lavapavimenti/'], ['Spazzatrici', '/spazzatrici/'], ['Aspiratori', '/aspiratori/']].map(function (m) {
+            return '<a class="chip" href="' + route(m[1]) + '" data-url="' + m[1] + '">' + esc(m[0]) + '</a>'; }).join('') + '</div></section></div>';
+      }
     }
 
     if (out) { corpo.insertAdjacentHTML('afterend', out); corpo.remove(); }

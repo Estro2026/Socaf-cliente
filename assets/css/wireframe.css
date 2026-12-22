@@ -10735,3 +10735,9 @@ body.scheda-mosaico .gallery-main.foto-5x4 img[src*="/images/macchine/"][src$=".
 .rd-ps-img.foto{background:none}
 .rd-ps-img.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:760px){.rd-ps-img.foto{aspect-ratio:4/3}}
+/* 22/12/2026 (Sara): testo che il copywriter deve ancora scrivere. Segno diverso dal giallo DA SOCAF (testo da Socaf):
+   riquadro azzurro tratteggiato, visibile anche nella vista cliente */
+.da-copy{display:inline-block;font:600 15px/1.35 var(--font-text);letter-spacing:0;text-transform:none;color:#1d3a5c;background:#e8f0fa;border:1.5px dashed #4f78a8;border-radius:8px;padding:6px 12px;vertical-align:middle}
+h1 .da-copy{font-size:18px;padding:8px 14px}
+h1:has(.da-copy){filter:none !important}   /* l'effetto acqua del titolo non deforma il segno */
+.da-copy{color:#1d3a5c !important;-webkit-text-fill-color:#1d3a5c !important;text-shadow:none !important}

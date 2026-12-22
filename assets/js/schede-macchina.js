@@ -3385,7 +3385,7 @@
    "I robot Socaf: la pulizia ai tempi dell’industria 4.0"
   ]
  },
- "/lavatrici/fx/fx-105/": {
+ "/lavatrici/lavacentrifughe/fx-105/": {
   "paragrafo": "FX 105 è una lavacentrifuga da 12 kg che si installa senza fissaggio a pavimento. Il sistema EcoPower, integrato in tutte le lavatrici della serie FX, ottimizza l'uso di acqua ed energia.",
   "punti": [
    [
@@ -3465,7 +3465,7 @@
   ],
   "approfondimenti": []
  },
- "/lavatrici/fx/fx-135/": {
+ "/lavatrici/lavacentrifughe/fx-135/": {
   "paragrafo": "FX 135 è una lavacentrifuga da 15 kg che si installa senza fissaggio a pavimento. Il sistema EcoPower, integrato in tutte le lavatrici della serie FX, ottimizza l'uso di acqua ed energia.",
   "punti": [
    [
@@ -3545,7 +3545,7 @@
   ],
   "approfondimenti": []
  },
- "/lavatrici/fx/fx-180/": {
+ "/lavatrici/lavacentrifughe/fx-180/": {
   "paragrafo": "FX 180 è una lavacentrifuga da 20 kg che si installa senza fissaggio a pavimento. Il sistema EcoPower, integrato in tutte le lavatrici della serie FX, ottimizza l'uso di acqua ed energia.",
   "punti": [
    [
