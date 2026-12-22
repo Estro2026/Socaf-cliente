@@ -5929,3 +5929,106 @@
   }
   setTimeout(f, 1500);
 })();
+
+/* 22/12/2026 (Sara): « Le seguenti immagini nel sito, mettile come placeholder grigio » (12 punti, vedi docs/03-design/istruzioni-sara.md).
+   Regola condivisa: i contenitori elencati diventano riquadri grigi pieni (#d5d9de, lo stesso grigio dei riquadri vuoti della Supervalutazione)
+   e la foto dentro resta nascosta (visibility:hidden: stessa misura del riquadro, fuori dalla lettura per gli screen reader).
+   Si fa con un foglio di stile per pagina, così vale anche per le card disegnate dopo (immaginiSegnaposto, lazy load) e non cambia
+   la rotazione delle foto di ripiego nelle altre sezioni. Solo le sezioni nominate da Sara: le stesse foto altrove restano. */
+(function segnapostoGrigi() {
+  /* 22/12/2026 notte (Sara): « le devi rimettere visibili perché sono ok ». Le foto OK in checklist dentro queste sezioni tornano visibili;
+     tutte le altre foto di queste sezioni sono già grigie con grigioSeNonOk (più sotto), quindi questo elenco per sezioni non serve più.
+     Lasciato qui spento per tracciabilità. */
+  return;
+  var file = (location.pathname.match(/[^\/]*$/) || [''])[0], qs = new URLSearchParams(location.search);
+  function su(f, k, v) { return file === f && (!k || (v instanceof RegExp ? v.test(qs.get(k) || '') : qs.get(k) === v)); }
+  function card(u) { return '.card:has(a[data-url="' + u + '"]) > .card-media'; }
+  var S = [];
+  /* 1) immagini nate dalle modifiche del 22/12 (versione del copywriter e card/pagine aggiunte dopo): card di lavatrici nuove o spostate
+        ovunque compaiano (sottocategorie, settori, noleggio, usato, correlate), schede, « più richieste » e copertina « Lavatrici professionali »
+        (era la foto delle FX), Noleggio aspiratori (foto di ripiego dello showroom) */
+  var LAV = ['/lavatrici/lavatrici-professionali/sp-10/', '/lavatrici/lavatrici-professionali/topline-9240/', '/lavatrici/lavacentrifughe/gwh-105/',
+    '/lavatrici/lavacentrifughe/gwh-135/', '/lavatrici/lavacentrifughe/gwh-240/', '/lavatrici/lavacentrifughe/fx-105/', '/lavatrici/lavacentrifughe/fx-135/',
+    '/lavatrici/lavacentrifughe/fx-180/'];
+  LAV.forEach(function (u) { S.push(card(u)); });
+  if (su('03-famiglia.html', 'fam', 'lavatrici')) S.push(card('/lavatrici/lavatrici-professionali/'), '[data-fam-top] .card-media');
+  if (su('02-sottocategoria.html', 'sub', /^lavatrici\/(lavatrici-professionali|lavacentrifughe)$/)) S.push('[data-sub-list] .card-media');
+  if (file === '01-scheda-macchina.html' && LAV.indexOf(qs.get('m')) >= 0) S.push('[data-gallery] .gallery-main', '[data-gallery] .thumb');
+  if (su('05-noleggio-famiglia.html', 'fam', 'aspiratori')) S.push('[data-grid] .card-media');
+  /* 2) home: prodotti consigliati */
+  if (su('16-home.html')) S.push('[data-consigliati] .card-media');
+  /* 3) 4) 5) 6) 7) 8) pagine famiglia: « più richiesti »; idropulitrici e aspiratori anche gli approfondimenti; aspiratori la copertina
+        « Battitappeto professionale »; robot tutte le foto della pagina; lavastoviglie tre tipologie (le lavastoviglie non hanno approfondimenti) */
+  if (su('03-famiglia.html', 'fam', /^(lavapavimenti|spazzatrici|idropulitrici|aspiratori|robot|lavastoviglie)$/)) S.push('[data-fam-top] .card-media');
+  if (su('03-famiglia.html', 'fam', /^(idropulitrici|aspiratori|robot)$/)) S.push('section[data-articoli] .card-media');
+  if (su('03-famiglia.html', 'fam', 'aspiratori')) S.push(card('/aspiratori/battitappeti/'));
+  if (su('03-famiglia.html', 'fam', 'robot')) S.push('[data-fam-subs] .card-media');
+  if (su('03-famiglia.html', 'fam', 'lavastoviglie')) S.push(card('/lavastoviglie/lavaoggetti/'), card('/lavastoviglie/lavastoviglie-a-traino/'), card('/lavastoviglie/trattamento-acqua/'));
+  /* 9) settori: le card dei sette settori */
+  if (su('08-settori.html')) S.push('.card:has(a[data-url^="/settori/"]) > .card-media');
+  /* 10) detergenti: quattro categorie (11: la pagina Detersivi per lavanderia industriale non ha foto, solo icone) */
+  if (su('10-prodotti-pulizia.html')) ['horeca', 'detersivi-lavanderia-industriale', 'attrezzature', 'carrelli-per-pulizie'].forEach(function (c) {
+    S.push(card('/prodotti-per-la-pulizia/' + c + '/')); });
+  /* 12) chi siamo: i ritratti delle persone */
+  if (su('20-pagina.html', 'p', '/azienda/chi-siamo/')) S.push('.row-persone figure.persona');
+  if (!S.length) return;
+  /* prefisso di peso alto: deve vincere su .foto-intera (bianco), galleria scheda (#f4f4f4) e .ph (bianco), che hanno già :is(#…) e !important */
+  var F = ':is(#_sg1,body):is(#_sg2,body):is(#_sg3,body):is(#_sg4,body):is(#_sg5,body) ';
+  S = S.map(function (s) { return F + s; });
+  var st = document.createElement('style'); st.id = 'segnaposto-grigi';
+  st.textContent = S.join(',') + '{background:#d5d9de !important;background-image:none !important;outline:none !important;box-shadow:none !important;color:transparent !important;-webkit-text-fill-color:transparent !important}' +
+    S.map(function (s) { return s + ' img'; }).join(',') + '{visibility:hidden !important}';
+  document.head.appendChild(st);
+})();
+
+/* 22/12/2026 sera (Sara): « i placeholder grigi devono essere messi a tutte le immagini del sito che non sono segnate come ok in questo file
+   "checklist". Considera ok anche la hero della homepage, la hero del chi siamo e la hero di lavora con noi + le foto in allegato sono ok ».
+   Elenco bianco = foto OK nella « Checklist immagini sito SOCAF - Team » (22/12, 10:25) + hero Chi siamo / Lavora con noi + 5 foto allegate
+   (acqua fredda v04, PB 115 E, PB 200D, PSL 200, SP 1300); la hero della home è un video, non un file. Ogni altra foto diventa un riquadro
+   grigio (stessa misura, foto nascosta), come i riquadri vuoti « Immagine … » del wireframe. Icone, loghi e la bolla decorativa restano.
+   Mappa completa file ↔ righe della checklist: 05-stato-lavori/2026-12-22-segnaposto-grigi-checklist.md. Per rimettere una foto approvata
+   basta aggiungere il suo percorso a FOTO_OK. Si aggiunge a segnapostoGrigi (le sezioni chieste prima restano grigie). */
+(function grigioSeNonOk() {
+  var FOTO_OK = ["altri-macchinari/sub-generatori-di-vapore-vapor-9000-a.webp", "altri-macchinari/sub-lavatappezzeria-sabrina.webp", "altri-macchinari/sub-macchine-del-ghiaccio-aristarco-cp20-6-a.webp", "altri-macchinari/sub-monospazzole.webp", "altri-macchinari/sub-nebulizzatori.webp", "altri-macchinari/sub-pulizia-pannelli-solari.webp", "altri-macchinari/sub-vasche-lavapezzi-top-cleaner-1200-v13.webp", "aspiratori/sub-aspiratori-atex-dm-airex-1-2d.webp", "aspiratori/sub-aspiratori-industriali-452-ds.webp", "aspiratori/sub-aspiratori-olio-e-trucioli-tc400-t43.webp", "aspiratori/sub-aspiratori-professionali-as130-inox-v08.webp", "aspiratori/sub-battitappeti-sebo-bs360.webp", "aspiratori/sub-elettroventilatori-zefiro-ev420.webp", "azienda/chi-siamo-hero.webp", "azienda/lavora-con-noi-hero.webp", "contatti/contatti-hero.webp", "home/fam-aspiratori-tc400.webp", "home/fam-idropulitrici-srl-super-200.webp", "home/fam-lavapavimenti-la751.webp", "home/fam-robot.webp", "home/prodotti-pulizia-2.webp", "idropulitrici/sub-idropulitrici-ad-acqua-calda-v03.webp", "idropulitrici/sub-idropulitrici-ad-acqua-fredda-v04.webp", "idropulitrici/sub-idropulitrici-alte-prestazioni-af-pro-ind.webp", "idropulitrici/sub-idropulitrici-autonome-v03.webp", "idropulitrici/sub-idropulitrici-impianti-fissi-v03.webp", "lavapavimenti/sub-lavapavimenti-combinate-gmg.webp", "lavapavimenti/sub-lavapavimenti-piccole-viva.webp", "lavapavimenti/sub-lavapavimenti-uomo-bordo-la751.webp", "lavapavimenti/sub-lavapavimenti-uomo-terra-la500-30.webp", "lavapavimenti/sub-lavapavimenti-verticali-i-mop.webp", "lavastoviglie/sub-lavastoviglie-lavabicchieri-meiko-m-iclean-us.webp", "lavastoviglie/sub-lavastoviglie-lavapiatti-aristarco-as50-35.webp", "lavatrici/sub-lavatrici-lavacentrifughe-primus-fx135.webp", "macchine/af-inox-200-15.webp", "macchine/hc-pro-13.webp", "macchine/hot-modus.webp", "macchine/i-mop-xl.webp", "macchine/la-560-67-b.webp", "macchine/la-851-110-b.webp", "macchine/magna.webp", "macchine/mini.webp", "macchine/pb-115-v2.webp", "macchine/pb-200-v2.webp", "macchine/psl-200-v2.webp", "macchine/sp-1000.webp", "macchine/sp-1300.webp", "macchine/spl-200-tsi.webp", "macchine/sw-3000.webp", "noleggio/nol-aspiratori-tc400-t43.webp", "noleggio/nol-idropulitrici-srl-super-200.webp", "noleggio/nol-lavapavimenti-la751.webp", "prodotti-pulizia/cat-attrezzature.webp", "prodotti-pulizia/cat-carrelli.webp", "prodotti-pulizia/cat-carta-dispenser.webp", "prodotti-pulizia/cat-disinfettanti-igienizzanti.webp", "prodotti-pulizia/cat-dpi.webp", "prodotti-pulizia/cat-ecolabel.webp", "prodotti-pulizia/cat-igiene-mani.webp", "prodotti-pulizia/cat-multiuso-sgrassanti.webp", "prodotti-pulizia/cat-panni-stracci-microfibra.webp", "prodotti-pulizia/cat-pavimenti-parquet.webp", "prodotti-pulizia/cat-sacchi.webp", "servizi/analisi-area-da-lavare.webp", "servizi/analisi-condizioni-ambiente.webp", "servizi/analisi-quantita-e-tempi.webp", "servizi/analisi-scelta-macchina.webp", "servizi/consulenza-tecnica-principale-v05.webp", "servizi/consulenza-tecnica-supporto-v05.webp", "servizi/pronto-intervento-principale-v05.webp", "servizi/pronto-intervento-supporto-v05.webp", "servizi/soluzioni-finanziarie-principale-v05.webp", "spazzatrici/sub-spazzatrici-stradali-electra-2-0.webp", "spazzatrici/sub-spazzatrici-uomo-bordo-sp1500.webp", "spazzatrici/sub-spazzatrici-uomo-terra-tk506.webp"].concat(['macchine/la-511-40-bt.webp']);
+  var OK = {}; FOTO_OK.forEach(function (s) { OK[s] = 1; });
+  var qs = new URLSearchParams(location.search), scheda = /01-scheda-macchina\.html$/.test(location.pathname) ? (qs.get('m') || '') : null;
+  var NON_FOTO = /(^|\/)(icone-[^\/]*|settori|logo)\/|\.svg$|(^|\/)bolla\.webp$/;
+  var BOX = '.card-media,.gallery-main,.thumb,.rd-foto,.persona,.formula-art,.foto-sede,.articolo-foto,.foto-prodotti,.rd-ps-img';
+  function percorso(img) {
+    var u = img.currentSrc || img.getAttribute('src') || '', i = u.indexOf('assets/images/');
+    return i < 0 ? null : decodeURIComponent(u.slice(i + 14).split(/[?#]/)[0]);
+  }
+  function ok(img, p) {
+    if (!OK[p]) return false;
+    /* la foto della LA 511-40 BT è approvata per il suo modello: nelle schede di altri modelli (es. lavatrici small-pro) va in grigio */
+    if (p === 'macchine/la-511-40-bt.webp' && scheda !== null && scheda.indexOf('la-511-40-bt') < 0 && img.closest('[data-gallery]')) return false;
+    return true;
+  }
+  function passa() {
+    var stato = new Map();
+    [].forEach.call(document.querySelectorAll('main img, .wrap img, [data-gallery] img'), function (img) {
+      if (img.closest('header, footer, nav, [data-header], [data-footer], .devbar')) return;
+      var p = percorso(img); if (!p || NON_FOTO.test(p)) return;
+      var box = img.closest(BOX) || (img.parentElement && img.parentElement.tagName === 'PICTURE' ? img.parentElement.parentElement : img.parentElement);
+      if (!box || box.closest('.hero-bg, .testata-foto')) { if (!box || ok(img, p)) return; }
+      stato.set(box, (stato.get(box) !== false) && ok(img, p));
+    });
+    /* riquadri vuoti del wireframe che stanno al posto di una foto (« Immagine in evidenza », miniature, « Foto sede ») */
+    [].forEach.call(document.querySelectorAll('.ph'), function (el) {
+      if (el.querySelector('img') || stato.has(el)) return;
+      var t = el.textContent.trim();
+      if (/Mappa|Logo/i.test(t)) return;
+      if (el.matches(BOX) || /^(Immagine|Prima immagine|Foto)/.test(t)) stato.set(el, false);
+    });
+    stato.forEach(function (buono, el) { el.classList.toggle('seg-grigio', !buono); });
+  }
+  var st = document.createElement('style'); st.id = 'grigio-se-non-ok';
+  var F = ':is(#_sh1,body):is(#_sh2,body):is(#_sh3,body):is(#_sh4,body):is(#_sh5,body) ';
+  st.textContent = F + '.seg-grigio{background:#d5d9de !important;background-image:none !important;outline:none !important;box-shadow:none !important;color:transparent !important;-webkit-text-fill-color:transparent !important;border-color:transparent !important}' +
+    F + '.seg-grigio :is(img,picture,video){visibility:hidden !important}';
+  document.head.appendChild(st);
+  var t = null;
+  function presto() { clearTimeout(t); t = setTimeout(passa, 60); }
+  passa(); [300, 1000, 2000, 3500].forEach(function (ms) { setTimeout(passa, ms); });
+  new MutationObserver(presto).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['src', 'srcset'] });
+})();
