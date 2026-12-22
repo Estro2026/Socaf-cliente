@@ -10719,4 +10719,19 @@ body.modo-cliente .rev-tolto{display:none !important}
 :is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .card .card-media.foto.foto-intera{background:#fff !important}
 :is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .card .card-media.foto.foto-intera img{object-fit:contain !important;padding:12px !important}
 /* 20/12/2026: idropulitrici alte prestazioni, foto larga: inquadratura sull'operatore, a destra */
-:is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .card .card-media.foto img[src*="idropulitrici/sub-idropulitrici-alte-prestazioni"]{object-position:85% 50% !important}
+:is(#_c1,body):is(#_c2,body):is(#_c3,body):is(#_c4,body) .card .card-media.foto img[src$="idropulitrici/sub-idropulitrici-alte-prestazioni.webp"]{object-position:85% 50% !important}
+
+/* 22/12/2026 (Sara, checklist immagini « OK »): foto montate intere, senza bande ai lati e senza tagli sui soggetti */
+/* galleria della scheda con la foto master del modello (5:4): il riquadro prende il formato della foto */
+body.scheda-mosaico .pagina-intro .gallery-main.foto-5x4{aspect-ratio:5/4 !important;height:auto !important;max-height:none !important}
+/* le master 1403×1121 e 1402×1122 non sono 5:4 esatte: cover toglie la riga di sub-pixel (taglio massimo 0,1%); le foto segnaposto delle miniature restano intere (contain) */
+body.scheda-mosaico .gallery-main.foto-5x4 img[src*="/images/macchine/"][src$=".webp"], body.scheda-mosaico .gallery-main.foto-5x4 img[src$="sub-lavapavimenti-uomo-bordo-la751.webp"]{object-fit:cover !important}
+/* foto panoramiche dei servizi: intere, nel loro formato; il bollino « 48 ore » scende sotto la foto e non copre i soggetti */
+.rd-foto.rd-foto-intera{aspect-ratio:auto !important;max-height:none !important;background:none;border-radius:0;overflow:visible;align-self:center}
+.rd-foto.rd-foto-intera img{height:auto;border-radius:40px}
+.rd-foto.rd-foto-intera .rd-badge{position:relative;left:auto;bottom:auto;width:max-content;max-width:100%;margin:14px 0 0}
+@media (max-width:560px){.rd-foto.rd-foto-intera img{border-radius:28px}}
+/* Analisi e scelta: foto dei quattro passaggi; 4:3 anche da telefono (prima 16:9), così la foto resta intera */
+.rd-ps-img.foto{background:none}
+.rd-ps-img.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){.rd-ps-img.foto{aspect-ratio:4/3}}

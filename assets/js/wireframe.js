@@ -1076,7 +1076,7 @@
       var s = CAT.SOTTO[sk], n = (CAT.MACCHINE[sk] || []).length;
       /* 10/12/2026 (punto 7): immagine rappresentativa delle lavatappezzerie = modello SABRINA */
       /* 18/12/2026: la foto SABRINA collegata da socaf.it è sostituita dal file consegnato (FOTO_SOTTO) */
-      return '<article class="card"' + (s.nuovo ? ' data-modifica="' + s.nuovo + '"' : '') + '>' + (FOTO_SOTTO[sk] ? '<div class="card-media foto' + (FOTO_INTERA[sk] ? ' foto-intera' : '') + '"' + (FOTO_MODIFICA[sk] ? ' data-modifica="' + FOTO_MODIFICA[sk] + '"' : '') + '><img src="' + BASE + 'assets/images/' + (typeof FOTO_SOTTO[sk] === 'string' ? FOTO_SOTTO[sk] : 'categorie/sub-' + sk.split("/")[1] + '.jpg') + '" alt="' + esc((C.alt && C.alt[sk]) || s.h1) + '" loading="lazy"></div>' : '<div class="card-media ph ph-wide">Immagine sottocategoria</div>') +
+      return '<article class="card"' + (s.nuovo ? ' data-modifica="' + s.nuovo + '"' : '') + '>' + (FOTO_SOTTO[sk] ? '<div class="card-media foto' + (FOTO_INTERA[sk] ? ' foto-intera' : '') + '"' + (FOTO_MODIFICA[sk] ? ' data-modifica="' + FOTO_MODIFICA[sk] + '"' : '') + '><img src="' + BASE + 'assets/images/' + (typeof FOTO_SOTTO[sk] === 'string' ? FOTO_SOTTO[sk] : 'categorie/sub-' + sk.split("/")[1] + '.jpg') + '"' + posFoto(FOTO_SOTTO[sk]) + ' alt="' + esc((C.alt && C.alt[sk]) || s.h1) + '" loading="lazy"></div>' : '<div class="card-media ph ph-wide">Immagine sottocategoria</div>') +
         '<div class="card-body"><span class="card-name">' + esc(s.h1) + '</span>' +
         '<span class="card-meta">' + (n ? n + (n === 1 ? ' macchina' : ' macchine') : 'Prodotti da definire') + '</span>' +
         '<a class="card-link" href="' + route('/' + sk + '/') + '" data-url="/' + sk + '/">Vedi tutte</a></div></article>';
@@ -1238,26 +1238,65 @@
     'spazzatrici/spazzatrici-uomo-bordo': 'spazzatrici/sub-spazzatrici-uomo-bordo-sp1500.webp',
     'spazzatrici/spazzatrici-stradali': 'spazzatrici/sub-spazzatrici-stradali-electra-2-0.webp',
     /* idropulitrici: in revisione da Marvel, montate come prova d'impaginazione; « Speciali » = Alte prestazioni (da confermare) */
-    'idropulitrici/idropulitrici-ad-acqua-fredda': 'idropulitrici/sub-idropulitrici-ad-acqua-fredda.webp',
-    'idropulitrici/idropulitrici-ad-acqua-calda': 'idropulitrici/sub-idropulitrici-ad-acqua-calda.webp',
-    'idropulitrici/idropulitrici-impianti-fissi': 'idropulitrici/sub-idropulitrici-impianti-fissi.webp',
-    'idropulitrici/idropulitrici-alte-prestazioni': 'idropulitrici/sub-idropulitrici-alte-prestazioni.webp',
-    'aspiratori/aspiratori-professionali': 'aspiratori/sub-aspiratori-professionali-as130-inox.webp',
+    /* 22/12/2026 (Sara, checklist immagini « OK »): le prove sostituite dalle versioni approvate (v03, AF PRO IND v02); aggiunta Autonome */
+    'idropulitrici/idropulitrici-ad-acqua-fredda': 'idropulitrici/sub-idropulitrici-ad-acqua-fredda-v03.webp',
+    'idropulitrici/idropulitrici-ad-acqua-calda': 'idropulitrici/sub-idropulitrici-ad-acqua-calda-v03.webp',
+    'idropulitrici/idropulitrici-impianti-fissi': 'idropulitrici/sub-idropulitrici-impianti-fissi-v03.webp',
+    'idropulitrici/idropulitrici-alte-prestazioni': 'idropulitrici/sub-idropulitrici-alte-prestazioni-af-pro-ind.webp',
+    'idropulitrici/idropulitrici-autonome': 'idropulitrici/sub-idropulitrici-autonome-v03.webp',
+    'aspiratori/aspiratori-professionali': 'aspiratori/sub-aspiratori-professionali-as130-inox-v08.webp',   /* 22/12/2026: AS130 Inox v08 approvata */
     'aspiratori/aspiratori-industriali': 'aspiratori/sub-aspiratori-industriali-452-ds.webp',
     'aspiratori/aspiratori-per-olio-e-trucioli': 'aspiratori/sub-aspiratori-olio-e-trucioli-tc400-t43.webp',
     'aspiratori/aspiratori-certificati-atex': 'aspiratori/sub-aspiratori-atex-dm-airex-1-2d.webp',
     'aspiratori/elettroventilatori': 'aspiratori/sub-elettroventilatori-zefiro-ev420.webp',
     'aspiratori/battitappeti': 'aspiratori/sub-battitappeti-sebo-bs360.webp',
     'altri-macchinari/monospazzole': 'altri-macchinari/sub-monospazzole.webp',
-    'altri-macchinari/vasche-lavapezzi': 'altri-macchinari/sub-vasche-lavapezzi-top-cleaner-1200.webp',
+    'altri-macchinari/vasche-lavapezzi': 'altri-macchinari/sub-vasche-lavapezzi-top-cleaner-1200-v13.webp',   /* 22/12/2026: Top Cleaner 1200 v13 approvata */
     'altri-macchinari/lavatappezzeria': 'altri-macchinari/sub-lavatappezzeria-sabrina.webp',
     'altri-macchinari/pulizia-pannelli-solari': 'altri-macchinari/sub-pulizia-pannelli-solari.webp',
+    /* 22/12/2026 (Sara, checklist immagini « OK »): copertine nuove */
+    'altri-macchinari/generatori-di-vapore': 'altri-macchinari/sub-generatori-di-vapore-vapor-9000-a.webp',
+    'altri-macchinari/nebulizzatori': 'altri-macchinari/sub-nebulizzatori.webp',
+    'altri-macchinari/macchine-del-ghiaccio': 'altri-macchinari/sub-macchine-del-ghiaccio-aristarco-cp20-6-a.webp',
     /* Famiglie nuove: foto Socaf generiche (scaffali prodotti), SEGNAPOSTO in attesa di foto delle macchine */
-    'lavastoviglie/lavabicchieri': 1, 'lavastoviglie/lavapiatti': 1, 'lavastoviglie/lavaoggetti': 1, 'lavastoviglie/lavastoviglie-a-traino': 1,
-    'lavastoviglie/trattamento-acqua': 1, 'lavatrici/fx': 1, 'lavatrici/lavacentrifughe': 1,
+    /* 22/12/2026 (Sara, checklist immagini « OK »): Lavabicchieri, Lavapiatti e Lavacentrifughe con le foto approvate (cartelle lavastoviglie/ e lavatrici/) */
+    'lavastoviglie/lavabicchieri': 'lavastoviglie/sub-lavastoviglie-lavabicchieri-meiko-m-iclean-us.webp',
+    'lavastoviglie/lavapiatti': 'lavastoviglie/sub-lavastoviglie-lavapiatti-aristarco-as50-35.webp',
+    'lavastoviglie/lavaoggetti': 1, 'lavastoviglie/lavastoviglie-a-traino': 1,
+    'lavastoviglie/trattamento-acqua': 1, 'lavatrici/fx': 1,
+    'lavatrici/lavacentrifughe': 'lavatrici/sub-lavatrici-lavacentrifughe-primus-fx135.webp',
     'lavatrici/essiccatoi': 1, 'lavatrici/small-pro': 1 };
   var FOTO_INTERA = { 'aspiratori/battitappeti': 1 };   /* foto di prodotto su fondo bianco: intera, non ritagliata */
   var FOTO_MODIFICA = { 'altri-macchinari/lavatappezzeria': '7.4' };   /* punto di revisione 7.4: immagine del modello SABRINA */
+  /* 22/12/2026 (Sara, checklist immagini « OK »): foto master dei modelli (webp 5:4), per chiave del nome del modello.
+     Valgono per la galleria della scheda e per tutte le card del modello. Nelle card 4:3 la foto perde solo il 3% in alto
+     e in basso; nella galleria il riquadro prende il formato 5:4 della foto (.foto-5x4): niente bande ai lati, niente tagli */
+  var FOTO_MODELLI = { 'mini': 'macchine/mini.webp', 'i-mop-xl': 'macchine/i-mop-xl.webp', 'la-511-40-bt': 'macchine/la-511-40-bt.webp',
+    'la-560-67-b': 'macchine/la-560-67-b.webp', 'sw-3000': 'macchine/sw-3000.webp', 'af-inox-200-15-200-21-250-15': 'macchine/af-inox-200-15.webp',
+    'hot-modus-2015-tst-2021-tst': 'macchine/hot-modus.webp', 'psl': 'macchine/psl-200.webp' };   /* PSL: foto della serie PSL 200, non della PSL HOT */
+  /* galleria della serie LA 651/751/851: copertina = master LA751 già approvato (la stessa foto della copertina Uomo a bordo), poi LA851 */
+  var GALLERIE_MODELLI = { 'la-651-110-b-la-751-110-b-la-851-110-b': ['lavapavimenti/sub-lavapavimenti-uomo-bordo-la751.webp', 'macchine/la-851-110-b.webp'] };
+  /* card con foto approvate solo nelle pagine indicate dalla checklist: chiave della pagina → chiave del nome della card */
+  var URL_PAGINA = '';
+  var FOTO_CARD = {
+    '/settori/horeca/': { 'lavastoviglie': 'lavastoviglie/sub-lavastoviglie-lavapiatti-aristarco-as50-35.webp', 'lavabicchieri': 'lavastoviglie/sub-lavastoviglie-lavabicchieri-meiko-m-iclean-us.webp',
+      'macchine-del-ghiaccio': 'altri-macchinari/sub-macchine-del-ghiaccio-aristarco-cp20-6-a.webp' },
+    '/usato/': { 'lavatrici-usate': 'lavatrici/sub-lavatrici-lavacentrifughe-primus-fx135.webp', 'lavastoviglie-usate': 'lavastoviglie/sub-lavastoviglie-lavapiatti-aristarco-as50-35.webp' },
+    '/prodotti-per-la-pulizia/': { 'detergenti-per-pavimenti-e-parquet': 'prodotti-pulizia/cat-pavimenti-parquet.webp',
+      'detergenti-disinfettanti-e-igienizzanti': 'prodotti-pulizia/cat-disinfettanti-igienizzanti.webp',
+      'detergenti-multiuso-e-sgrassanti': 'prodotti-pulizia/cat-multiuso-sgrassanti.webp', 'igiene-mani': 'prodotti-pulizia/cat-igiene-mani.webp',
+      'carrelli-per-pulizie': 'prodotti-pulizia/cat-carrelli.webp', 'attrezzature': 'prodotti-pulizia/cat-attrezzature.webp',
+      'panni-stracci-e-microfibra': 'prodotti-pulizia/cat-panni-stracci-microfibra.webp', 'carta-e-dispenser': 'prodotti-pulizia/cat-carta-dispenser.webp',
+      'sacchi': 'prodotti-pulizia/cat-sacchi.webp', 'dispositivi-di-protezione-individuale': 'prodotti-pulizia/cat-dpi.webp' } };
+  /* inquadratura (object-position) delle foto non centrate a 50% 50%, calcolata sul riquadro dei soggetti:
+     soggetto intero e centrato nel formato in cui la foto compare (card 4:3, miniature 1:1, testata di Contatti) */
+  var FOTO_POS = {
+    'idropulitrici/sub-idropulitrici-ad-acqua-fredda-v03.webp': '47% 50%', 'idropulitrici/sub-idropulitrici-ad-acqua-calda-v03.webp': '35% 50%',
+    'idropulitrici/sub-idropulitrici-impianti-fissi-v03.webp': '66% 50%', 'idropulitrici/sub-idropulitrici-autonome-v03.webp': '86% 50%',
+    'macchine/hot-modus.webp': '100% 50%', 'prodotti-pulizia/cat-igiene-mani.webp': '50% 100%', 'prodotti-pulizia/cat-attrezzature.webp': '50% 0%',
+    'servizi/pronto-intervento-supporto-v05.webp': '27% 50%', 'servizi/consulenza-tecnica-supporto-v05.webp': '2% 50%',
+    'servizi/analisi-quantita-e-tempi.webp': '50% 100%', 'contatti/contatti-hero.webp': '0% 50%' };
+  function posFoto(f) { return typeof f === 'string' && FOTO_POS[f] ? ' style="object-position:' + FOTO_POS[f] + '"' : ''; }
   /* i testi del riquadro « Anche usata » scritti per la pagina (testi-pagine.js: usatoTitolo, usatoTesto, usato) hanno la precedenza */
   function promo(f, sel, C) {
     var el = document.querySelector(sel); if (!el) return;
@@ -4073,11 +4112,13 @@
   var chiaveM = nomeM.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   var famM = (decodeURIComponent((location.search.match(/[?&]m=([^&]+)/) || [])[1] || '').split('/')[1]) || '';
   var MOD = ['mini', 'viva', 'la-360-8-b', 'la-410-15-b', 'la-510-40-bt', 'la-560-67-b', 'la-660-110-b', 'la-700-110-r', 'la-1300-280-r', 'sp-1300', 'tk-306', 'tk-706', 'af-k-120-11', 'af-k-200-15'];
-  var fotoM = MOD.indexOf(chiaveM) > -1 ? 'macchine/' + chiaveM : (famM ? 'categorie/fam-' + famM : null);
+  /* 22/12/2026: prima la foto master del modello (FOTO_MODELLI, GALLERIE_MODELLI: percorsi con estensione), altrimenti le .jpg di prima */
+  var fmM = FOTO_MODELLI[chiaveM] ? [FOTO_MODELLI[chiaveM]] : GALLERIE_MODELLI[chiaveM];
+  var fotoM = fmM ? fmM[0] : (MOD.indexOf(chiaveM) > -1 ? 'macchine/' + chiaveM + '.jpg' : (famM ? 'categorie/fam-' + famM + '.jpg' : null));
   var gm = document.querySelector('.gallery-main.ph');
   if (gm && gm.offsetParent && fotoM) {
-    gm.className = 'gallery-main foto';
-    gm.innerHTML = '<img src="' + BASE + 'assets/images/' + fotoM + '.jpg" alt="' + nomeM.replace(/"/g, '') + '">';
+    gm.className = 'gallery-main foto' + (fmM ? ' foto-5x4' : '');
+    gm.innerHTML = '<img src="' + BASE + 'assets/images/' + fotoM + '"' + posFoto(fotoM) + ' alt="' + nomeM.replace(/"/g, '') + '">';
     var alt = ['categorie/fam-' + famM, 'categorie/sub-lavapavimenti-uomo-terra', 'categorie/formula-noleggio'];
     [].forEach.call(document.querySelectorAll('.thumb.ph'), function (t, i) {
       if (!t.offsetParent) return;
@@ -4085,7 +4126,8 @@
       var bt = document.createElement('button'); bt.type = 'button';
       bt.className = 'thumb foto' + (i === 0 ? ' is-attiva' : ''); bt.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
       t.replaceWith(bt); t = bt;
-      t.innerHTML = '<img src="' + BASE + 'assets/images/' + (i === 0 ? fotoM : alt[i % alt.length]) + '.jpg" alt="">';
+      var fT = i === 0 ? fotoM : (fmM && fmM[i] ? fmM[i] : alt[i % alt.length] + '.jpg');
+      t.innerHTML = '<img src="' + BASE + 'assets/images/' + fT + '"' + posFoto(fT) + ' alt="">';
     });
   }
       return;
@@ -4202,6 +4244,14 @@
     document.querySelectorAll('.card .card-media.ph').forEach(function (m) {
       var card = m.closest('.card'), nome = (card.querySelector('.card-name') || {}).textContent || '';
       var chiave = nome.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      /* 22/12/2026 (Sara, checklist immagini « OK »): foto master del modello, o foto approvata per questa card in questa pagina */
+      var pagF = (document.body.dataset.slug || URL_PAGINA).replace('[settore]', (location.search.match(/[?&]s=([^&]+)/) || [])[1] || '');
+      var fileF = FOTO_MODELLI[chiave] || (FOTO_CARD[pagF] && FOTO_CARD[pagF][chiave]);
+      if (fileF) {
+        m.className = 'card-media foto';
+        m.innerHTML = '<img src="' + BASE + 'assets/images/' + fileF + '"' + posFoto(fileF) + ' alt="' + (m.hasAttribute('data-alt') ? m.dataset.alt : nome).replace(/"/g, '') + '" loading="lazy">';
+        return;
+      }
       var file = MODELLI.indexOf(chiave) > -1 ? 'macchine/' + chiave : null;
       /* modello senza foto propria: segnaposto con la foto della sua famiglia */
       /* settori (segnaposto: ambienti Socaf che richiamano il settore) */
@@ -4408,7 +4458,7 @@
       righe[0].classList.add('testata-video');
       /* 10/12/2026 (Sara): Chi siamo e Lavora con noi, nello sfondo dell'hero un segnaposto (video o foto da definire) */
       righe[0].insertAdjacentHTML('afterbegin', contattiT
-        ? '<div class="hero-bg testata-vimeo testata-segnaposto" aria-hidden="true"><span>Sfondo dell’hero: foto Socaf da scegliere</span></div>'
+        ? '<div class="hero-bg testata-vimeo testata-foto" aria-hidden="true"><img src="' + BASE + 'assets/images/contatti/contatti-hero.webp"' + posFoto('contatti/contatti-hero.webp') + ' alt=""></div>'   /* 22/12/2026: foto approvata (checklist immagini « OK ») */
         : /chi-siamo|lavora-con-noi/.test(slugP)
         ? '<div class="hero-bg testata-vimeo testata-segnaposto" aria-hidden="true"><span>Sfondo dell\'hero: video o foto da definire</span></div>'
         : '<div class="hero-bg hero-vimeo testata-vimeo" aria-hidden="true">' +
@@ -4789,7 +4839,7 @@
       return '<div class="row rd-row ' + cls + '"><section class="block"' + (mod ? ' data-modifica="' + mod + '"' : '') + '>' + inner + '</section></div>';
     }
     function foto(src, cls, badge) {
-      return '<figure class="rd-foto ' + (cls || '') + '"><img src="' + BASE + 'assets/images/' + src + '" alt="" loading="lazy">' + (badge || '') + '</figure>';
+      return '<figure class="rd-foto ' + (cls || '') + '"><img src="' + BASE + 'assets/images/' + src + '"' + posFoto(src) + ' alt="" loading="lazy">' + (badge || '') + '</figure>';
     }
     function tappe(lista) {   /* lista: [icona, titoletto, testo html] */
       return '<ol class="rd-tappe" style="--n:' + lista.length + '">' + lista.map(function (x, i) {
@@ -4817,10 +4867,10 @@
       var pT = par('Intervento tempestivo'), pA = par('Assistenza sul posto'), pM = par('Manutenzione programmata'), vM = voci('Manutenzione programmata');
       out += riga('rd-split', '11.1', '<div class="rd-testo"><h2>Intervento tempestivo</h2>' + pT.map(html).join('') +
           punti([['orologio', 'Entro 48 ore dalla chiamata'], ['modelli', 'Per qualsiasi modello'], ['furgone', 'Officine mobili'], ['ricambi', 'Ricambi originali']], 'rd-punti-2') + '</div>' +
-        foto('categorie/sede-3.jpg', '', '<figcaption class="rd-badge"><b>48</b><span>ore dalla chiamata<br>all\'intervento</span></figcaption>'));
+        foto('servizi/pronto-intervento-principale-v05.webp', 'rd-foto-intera', '<figcaption class="rd-badge"><b>48</b><span>ore dalla chiamata<br>all\'intervento</span></figcaption>'));
       out += riga('rd-flusso', '11.1', '<h2>Assistenza sul posto</h2>' +
         tappe([['telefono', 'La chiamata del cliente'], ['centrale', 'La centrale operativa'], ['furgone', 'L\'officina mobile, con i ricambi originali'], ['chiave', 'L\'intervento sul posto']]) +
-        '<div class="rd-split-in">' + foto('servizi/pronto-intervento-supporto.webp', 'rd-foto-basso') + '<div class="rd-testo">' + html(pA[0]) + html(pA[1]) + '</div></div>');
+        '<div class="rd-split-in">' + foto('servizi/pronto-intervento-supporto-v05.webp', 'rd-foto-basso') + '<div class="rd-testo">' + html(pA[0]) + html(pA[1]) + '</div></div>');
       /* 10/12/2026 (Sara): stessa striscia a icone di « Le altre macchine Socaf » (componente condiviso, icone generate al montaggio) */
       var MAC = [['Lavapavimenti', '/lavapavimenti/'], ['Spazzatrici', '/spazzatrici/'], ['Idropulitrici', '/idropulitrici/'], ['Aspiratori', '/aspiratori/'], ['Robot', '/robot/'],
         ['Lavastoviglie', '/lavastoviglie/'], ['Lavabicchieri', '/lavastoviglie/lavabicchieri/'], ['Lavapentole', '/lavastoviglie/lavaoggetti/'], ['Lavatrici industriali', '/lavatrici/'], ['Altri macchinari', '/altri-macchinari/']];
@@ -4837,9 +4887,10 @@
       out += riga('rd-split', '11.3', '<div class="rd-testo"><h2>Consulenza su misura</h2>' + pS.map(html).join('') +
           '<p class="rd-etichetta">Il percorso</p><ol class="rd-percorso2">' + ['Intervista telefonica', 'Sopralluogo', 'Analisi', 'Test in loco', 'Piano di lavoro'].map(function (t, i) {
             return '<li><span class="rd-p-n">0' + (i + 1) + '</span><span>' + t + '</span></li>'; }).join('') + '</ol></div>' +
-        foto('servizi/consulenza-tecnica-principale.webp', 'rd-foto-alta'));
+        foto('servizi/consulenza-tecnica-principale-v05.webp', 'rd-foto-intera'));   /* 22/12/2026: foto panoramica intera (prima .rd-foto-alta, che tagliava le persone) */
       /* 10/12/2026 (Sara, scelta fra tre direzioni): « Analisi e scelta » a schede. I quattro passaggi sono linguette numerate:
          se ne legge uno alla volta (testo + immagine segnaposto). Sotto, il piano di lavoro in una card bianca con icone rosse */
+      var FOTO_PASSI = ['servizi/analisi-area-da-lavare.webp', 'servizi/analisi-condizioni-ambiente.webp', 'servizi/analisi-quantita-e-tempi.webp', 'servizi/analisi-scelta-macchina.webp'];
       var PASSI = [['area', 'L\'area da lavare', 'Area', vN[0]], ['sporco', 'Lo sporco e l\'ambiente', 'Sporco e ambiente', vN[1]],
         ['tempo', 'Quantità e tempi', 'Quantità e tempi', vN[2]], ['bersaglio', 'La macchina e il processo', 'Macchina e processo', vN[3]]];
       out += riga('rd-analisi rd-passi', '11.3',
@@ -4855,13 +4906,14 @@
               '<div class="rd-ps-frecce"><button type="button" class="rd-ps-prev" aria-label="Passaggio precedente"' + (i ? '' : ' disabled') + '>‹</button>' +
                 '<span class="rd-ps-conta" aria-live="polite">' + (i + 1) + ' / 4</span>' +
                 '<button type="button" class="rd-ps-next" aria-label="Passaggio successivo"' + (i < 3 ? '' : ' disabled') + '>›</button></div></div>' +
-              '<div class="rd-ps-img" aria-hidden="true"><span>Immagine segnaposto: ' + x[2].toLowerCase() + '</span></div></div>';
+              /* 22/12/2026 (Sara, checklist immagini « OK »): le foto dei quattro passaggi al posto dei segnaposto */
+              '<div class="rd-ps-img foto" aria-hidden="true"><img src="' + BASE + 'assets/images/' + FOTO_PASSI[i] + '"' + posFoto(FOTO_PASSI[i]) + ' alt="" loading="lazy"></div></div>';
           }).join('') +
         '</div>' +
         (pN[1] ? '<div class="rd-an-piano"><div class="rd-an-piano-t"><p class="rd-etichetta">Il piano di lavoro</p>' + html(pN[1]) + '</div>' +
           '<ul class="rd-an-voci">' + [['piano', 'Prodotti per ogni ambiente'], ['dosaggio', 'Dosaggi'], ['calendario', 'Frequenza di utilizzo'], ['dpi', 'DPI richiesti']].map(function (v) {
             return '<li>' + icoRd(v[0]) + '<span>' + v[1] + '</span></li>'; }).join('') + '</ul></div>' : ''));
-      out += riga('rd-split rd-split-inv', '11.3', foto('servizi/consulenza-tecnica-supporto.webp', '') + '<div class="rd-testo"><h2>Test in loco</h2>' + pL.map(html).join('') +
+      out += riga('rd-split rd-split-inv', '11.3', foto('servizi/consulenza-tecnica-supporto-v05.webp', '') + '<div class="rd-testo"><h2>Test in loco</h2>' + pL.map(html).join('') +
         '<ul class="rd-pillole"><li>' + icoRd('prova') + 'Gratis</li><li>' + icoRd('contratto') + 'Senza obbligo d\'acquisto</li><li>' + icoRd('furgone') + 'Trasporto a carico di Socaf</li></ul></div>');
       var FAM = [['Lavapavimenti', '/lavapavimenti/'], ['Spazzatrici', '/spazzatrici/'], ['Idropulitrici', '/idropulitrici/'], ['Aspiratori', '/aspiratori/'], ['Robot', '/robot/'],
         ['Lavastoviglie', '/lavastoviglie/'], ['Lavabicchieri', '/lavastoviglie/lavabicchieri/'], ['Lavapentole', '/lavastoviglie/lavaoggetti/'], ['Lavatrici industriali', '/lavatrici/']];
@@ -4889,7 +4941,7 @@
           return '<article class="rd-carta">' + icoRd(c[0]) + '<h3>' + esc(c[1]) + '</h3>' + (c[2] ? '<p>' + c[2].innerHTML + '</p>' : '') +
             (c[3] ? '<a class="rd-link" href="' + route(c[3]) + '" data-url="' + c[3] + '">Scopri di più</a>' : '') + '</article>';
         }).join('') + '</div>');
-      out += riga('rd-split rd-split-inv', '11.5', foto('servizi/soluzioni-finanziarie-principale.webp', '') + '<div class="rd-testo"><h2>Tutta la gamma</h2>' + pG.map(html).join('') +
+      out += riga('rd-split rd-split-inv', '11.5', foto('servizi/soluzioni-finanziarie-principale-v05.webp', 'rd-foto-intera') + '<div class="rd-testo"><h2>Tutta la gamma</h2>' + pG.map(html).join('') +
         '<ul class="rd-pillole">' + ['Lavapavimenti', 'Spazzatrici', 'Idropulitrici', 'Aspiratori', 'Robot', 'Lavastoviglie', 'Lavatrici', 'Detergenti e attrezzature'].map(function (n) { return '<li>' + n + '</li>'; }).join('') + '</ul></div>');
     }
 
@@ -5028,6 +5080,8 @@
 
     var bar = document.querySelector('[data-devbar]');
     /* versione per il cliente (assets/js/config-cliente.js): niente barra DEV, note e rimando ai template */
+    /* 22/12/2026: indirizzo della pagina salvato prima di togliere la barra DEV (serve alle foto della checklist in FOTO_CARD) */
+    if (bar && bar.dataset.url) URL_PAGINA = bar.dataset.url.split(' ')[0];
     if (window.SOCAF_CLIENTE) { body.classList.add('modo-cliente'); if (bar) bar.remove(); bar = null; }
     if (bar) {
       bar.className = 'devbar';
