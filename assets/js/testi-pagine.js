@@ -29,12 +29,11 @@ window.SOCAF_TESTI_PAGINE = {
     usatoTitolo: "Anche usati",
     usatoTesto: "Prima di entrare nel parco usato, ogni macchina viene ricondizionata in tutte le sue parti.",
     sezioni: [
-      { h: "Monospazzole", b: ["Le monospazzole professionali si adattano a ogni ambiente e superficie: stuccano, lucidano, cristallizzano o igienizzano materiali come cotto, pietra, gres, marmo e klinker, e lavorano anche su tessili.", "Le monospazzole sono disponibili anche a noleggio e usate, con garanzia da 3 a 12 mesi sull'usato."] },
-      { h: "Vasche lavapezzi", b: ["Le vasche lavapezzi ad alta pressione lavano pezzi di varie dimensioni e di diversi settori merceologici. Nelle officine si usano per lavare i prodotti prima della consegna al cliente.", "Il processo di lavaggio si sceglie con i consulenti Socaf, dopo un'analisi delle tue esigenze. Tra i processi c'è il lavaggio ad acqua calda con detergenti biodegradabili o ad acqua fredda, meccanico o manuale."] },
+      { h: "Monospazzole", b: ["Le monospazzole professionali si adattano a ogni ambiente e superficie: stuccano, lucidano, cristallizzano o igienizzano materiali come cotto, pietra, gres, marmo e klinker, e lavorano anche su tessili.", "Socaf ha monospazzole usate e monospazzole a noleggio per tutte le necessità."] },
+      { h: "Vasche lavapezzi", b: ["Le vasche lavapezzi ad alta pressione sono adatte a contenere e lavare materiali di varie dimensioni attraverso vari processi. Sono spesso utilizzate nelle officine per il lavaggio dei prodotti prima della consegna al cliente.", "Il processo di lavaggio si sceglie con i consulenti Socaf, dopo un'analisi delle tue esigenze. Tra i processi c'è il lavaggio ad acqua calda con detergenti biodegradabili o ad acqua fredda, meccanico o manuale."] },
       { h: "Lavamoquette e lavatappezzeria", b: ["La lavatappezzeria professionale tratta ogni tipo di moquette e unisce due funzioni: estrae lo sporco, sciogliendo con il vapore quello più difficile, e lava i tessuti con la spazzolatura.", "È indicata per i grandi ambienti e, negli autolavaggi, per la pulizia degli interni auto."] },
       { h: "Generatori di vapore", b: ["I generatori di vapore Socaf igienizzano e puliscono senza bagnare, con vapore fino a 180 °C. Sono indicati per la pulizia e disinfezione degli ambienti industriali."] },
-      { h: "Pannelli solari", b: ["La pulizia periodica dei pannelli fotovoltaici ne mantiene l'efficienza nel tempo ed evita una perdita di resa dall'8% al 30%.", "Si lavano senza detergenti: l'acqua purificata o demineralizzata evita i residui calcarei."] },
-      { h: "Vasche lavapezzi", b: ["Le vasche Socaf lavano pezzi di settori merceologici diversi.", "La consulenza Socaf aiuta a individuare la vasca adatta alle esigenze di ogni cliente."] }
+      { h: "Pannelli solari", b: ["La pulizia periodica dei pannelli fotovoltaici ne mantiene l'efficienza nel tempo ed evita una perdita di resa dall'8% al 30%.", "Si lavano senza detergenti: l'acqua purificata o demineralizzata evita i residui calcarei."] }
     ],
     faq: [
       ["Come si sceglie il macchinario giusto?", "Si parte dal lavoro da fare: pavimenti da trattare o lucidare, pezzi da lavare in officina, moquette e tessuti, superfici da igienizzare a vapore o pannelli solari da pulire. Per le vasche lavapezzi il processo di lavaggio, ad acqua calda o fredda, manuale o meccanico, si sceglie insieme ai consulenti Socaf."],
@@ -57,8 +56,8 @@ window.SOCAF_TESTI_PAGINE = {
     approfondimento: "Come si sceglie un battitappeto professionale",
     usato: "Aspiratori usati",
     sezioni: [
-      { h: "Cosa sono", b: ["I battitappeti sono aspirapolvere professionali con spazzola rotante e setole robuste, pensati per rimuovere a fondo sporco e polvere da tappeti e moquette. Hanno una dotazione di accessori che li rende versatili."] },
-      { h: "Come si scelgono", b: ["La scelta dipende dalla superficie da pulire: i modelli hanno una pista di lavoro di 36 o 46 cm e la spazzola regolabile su 4 posizioni. La bocchetta in dotazione serve per moquette e tappeti e non è idonea ai pavimenti duri."] },
+      { h: "Cosa sono", b: ["Grazie a flessibilità nei movimenti, maneggevolezza, praticità d'utilizzo ed elevate prestazioni pulenti, i battitappeti di Socaf sono pensati per una rimozione approfondita di sporco e polvere. Un battitappeto elettrico è dotato di una spazzola rotante più vigorosa rispetto a quella di un comune aspirapolvere, ha setole più robuste e una capacità aspirante più potente; la dotazione multi-accessoriata permette una grande versatilità di impiego."] },
+      { h: "Come si scelgono", b: ["Nella scelta di un battitappeto elettrico le opzioni sono diverse: le scope elettriche, dal design ergonomico, leggere e maneggevoli, con motore ad alta aspirazione, sacco raccogli-polvere doppio strato con filtro protezione motore, prefiltro esterno, filtro HEPA e accessori intercambiabili; oppure i battitappeti professionali con regolazione dell'altezza della spazzola, per la pulizia della moquette, utilizzabili anche mentre si cammina e ottimi per la rimozione delle polveri sottili."] },
       { h: "Dove si usano", b: ["Si usano in ambienti pubblici molto frequentati, come uffici, hotel, negozi e strutture residenziali, anche di grandi superfici."] }
     ],
     faq: [
@@ -81,8 +80,8 @@ window.SOCAF_TESTI_PAGINE = {
     approfondimento: "Generatore di vapore professionale: tipi e usi",
     usato: "Altri macchinari usati",
     sezioni: [
-      { h: "Cosa sono", b: ["I generatori di vapore sono macchine che trasformano l'acqua in vapore secco, fino a 180 °C, per pulire e igienizzare senza bagnare.", "Il vapore ad alta temperatura lavora su tutte le superfici senza saponi né detergenti, e igienizza a fondo ambienti di lavoro e commerciali."] },
-      { h: "Igiene e accessori", b: ["Il calore, umido e secco, elimina virus e batteri dagli ambienti di lavoro in modo veloce, pratico e senza fatica.", "Con gli accessori che completano la macchina raggiungi zone e angoli nascosti: ottieni superfici pulite, sanificate e pronte all'uso.", ""] },
+      { h: "Cosa sono", b: ["I generatori di vapore industriale per pulizia permettono un'igienizzazione profonda degli ambienti di lavoro e commerciali. Trasformando l'acqua in vapore secco lavorano su tutte le superfici igienizzando, anche in presenza di materiali delicati.", "La loro pulizia è ecologica e sostenibile: grazie all'azione del vapore ad alta temperatura non utilizzano saponi e detergenti."] },
+      { h: "Igiene e accessori", b: ["L'utilizzo di calore, umido e secco, per la pulizia degli ambienti in cui si lavora assicura l'eliminazione di virus e batteri in modo veloce, pratico e senza fatica.", "La gamma di generatori di vapore Socaf risponde a tutte le esigenze, dimensioni e tempi di pulizia. Grazie agli accessori che completano la macchina è possibile raggiungere zone e angoli nascosti e affrontare superfici delicate, per ottenere superfici pulite, sanificate e pronte all'uso.", ""] },
       { h: "Dove si usano", b: ["Si usano nell'industria alimentare e nella ristorazione, nelle imprese di pulizia, nelle industrie farmaceutiche e meccaniche, in alberghi, ospedali, scuole, palestre e autolavaggi."] },
       { h: "Differenze tra modelli", b: ["I modelli si differenziano per pressione e dotazioni: la pressione del vapore va da 5 a 10 bar; alcuni modelli hanno l'aspirazione dello sporco sciolto dal vapore, altri l'attacco idrico diretto per il servizio in continuo. Con Socaf non scegli mai da solo: un consulente valuta con te il generatore di vapore giusto per la tua attività e per le tue esigenze."] },
       { h: "Manutenzione", b: ["Con la manutenzione programmata Socaf fissi uno o più interventi l'anno con i tecnici specializzati. Il pronto intervento arriva sul posto entro 48 ore dalla chiamata."] }
@@ -127,14 +126,14 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/altri-macchinari/lavatappezzeria/": {
     briciola: "Lavamoquette e lavatappezzeria",
-    intro: "Con il sistema a iniezione-estrazione, le lavamoquette Socaf lavano e asciugano in fretta ogni rivestimento in moquette o tessuto.",
+    intro: "Le lavamoquette e lavatappezzeria di Socaf, attraverso il sistema a iniezione-estrazione, consentono il lavaggio e l'asciugatura rapida di ogni tipo di rivestimento in moquette o tessuto. La loro funzione igienizzante allontana polveri e altri agenti insidiosi per la salute.",
     h2: "Le lavamoquette e lavatappezzeria",
     approfondimento: "Come si sceglie una lavamoquette professionale",
     usato: "Altri macchinari usati",
     sezioni: [
       { h: "Perché lavarle", b: ["Con il tempo moquette e tappezzeria accumulano polvere, briciole, macchie e batteri, un rischio per la qualità dell'aria e la pulizia dell'ambiente: per l'igiene serve una pulizia professionale regolare."] },
-      { h: "Cosa sono", b: ["Le lavamoquette, o lavatappezzeria, sono macchine che puliscono e igienizzano moquette, tappeti, mobili imbottiti e rivestimenti in tessuto. Con il sistema a iniezione-estrazione lavano a fondo le fibre, aspirano lo sporco e le superfici asciugano in fretta.", "Raggiungono gli strati più profondi della moquette e delle superfici rivestite ed eliminano lo sporco accumulato nel tempo.", "La pulizia migliora l'aspetto delle superfici e aiuta a preservarne più a lungo durata, freschezza e qualità.", ""] },
-      { h: "Caratteristiche da valutare", b: ["Per una pulizia efficace, nella scelta di una lavamoquette professionale contano diverse caratteristiche.", "", ["Potenza e prestazioni: una buona potenza di aspirazione e di lavaggio rimuove i residui di sporco e polvere più profondi."], "Per sedili auto, moquette, tappezzerie e poltrone ci sono modelli con doppia turbina di aspirazione; per tessuti imbottiti e interni auto, modelli compatti.", ["Capacità del serbatoio: un serbatoio grande riduce le interruzioni per svuotare e riempire l'acqua sporca e pulita e permette di coprire più superficie senza soste. I serbatoi vanno da 6,2 a 70 litri, a seconda del modello.", "Accessori e ugelli: spazzole intercambiabili e ugelli per fessure, scale o tessuti delicati ampliano gli usi della macchina. Verifica che siano inclusi quelli che ti servono.", "Facilità d'uso e manovrabilità: verifica che abbia un design ergonomico, un manico regolabile e un peso equilibrato, per ridurre l'affaticamento, e comandi intuitivi.", "Qualità costruttiva e durata: verifica materiali e componenti, come la struttura in polipropilene antiurto, la bocchetta infrangibile e il motore con protezione termica per il servizio continuo.", "Facilità di manutenzione e pulizia: la lavamoquette richiede una manutenzione regolare. Verifica che sia facile da pulire, con componenti smontabili, e segui le istruzioni per la manutenzione e la sostituzione di parti come filtri e spazzole."], "", ""] }
+      { h: "Cosa sono", b: ["La lavamoquette e la lavatappezzeria sono macchine di pulizia profonda che aspirano e lavano la tappezzeria (moquette, tappeti e altri arredi rivestiti) per rimuovere sporco, macchie e odori indesiderati.", "Raggiungono gli strati più profondi della moquette e delle altre superfici rivestite ed eliminano lo sporco accumulato nel corso del tempo.", "Questo processo migliora l'aspetto generale delle superfici e contribuisce a preservarne la durata, la freschezza e la qualità nel tempo. Anche se i nomi possono confondere, lavamoquette e lavatappezzeria svolgono la stessa funzione pulente e igienizzante su superfici, tappeti, mobili imbottiti e rivestiti di tessuto.", ""] },
+      { h: "Caratteristiche da valutare", b: ["Per una pulizia efficace, nella scelta di una lavamoquette professionale contano diverse caratteristiche.", "", ["Potenza e prestazioni: una buona potenza di aspirazione e di lavaggio rimuove i residui di sporco e polvere più profondi."], "Ci sono modelli ideali per pulire a fondo tappezzerie e superfici tessili di diverso genere, come moquette, tappeti, divani, poltrone e sedie imbottite, e modelli progettati per pulire anche i sedili delle auto, riducendo al massimo i tempi di esecuzione.", ["Capacità del serbatoio: un serbatoio sufficientemente grande riduce la necessità di interruzioni frequenti per svuotare e riempire l'acqua sporca e pulita. Ciò permette di lavorare in modo più efficiente e di coprire una maggiore area senza interruzioni.", "Accessori e ugelli: spazzole intercambiabili e ugelli per fessure, scale o tessuti delicati ampliano gli usi della macchina. Verifica che siano inclusi quelli che ti servono.", "Facilità d'uso e manovrabilità: verifica che abbia un design ergonomico, un manico regolabile e un peso equilibrato, per ridurre l'affaticamento, e comandi intuitivi.", "Qualità costruttiva e durata: valuta la qualità costruttiva della lavamoquette. Una macchina robusta e ben costruita è più resistente nel tempo e garantisce una maggiore durata.", "Facilità di manutenzione e pulizia: la lavamoquette richiede una manutenzione regolare. Verifica che sia facile da pulire, con componenti smontabili, e segui le istruzioni per la manutenzione e la sostituzione di parti come filtri e spazzole."], "", ""] }
     ],
     faq: [
       ["Per cosa si usa?", "Per moquette, tappeti, sedili auto, poltrone e mobili imbottiti, negli autolavaggi, nelle imprese di pulizia, in hotel, uffici, negozi e ristoranti."],
@@ -217,8 +216,8 @@ window.SOCAF_TESTI_PAGINE = {
     approfondimento: "Come si sceglie un nebulizzatore professionale",
     usato: "Altri macchinari usati",
     sezioni: [
-      { h: "Cosa sono", b: ["I nebulizzatori professionali sono serbatoi a pressione che spruzzano e vaporizzano liquidi a bassa densità, come detergenti, disinfettanti e oli lubrificanti.", "Sono compatti, robusti e facili da spostare.", "I nebulizzatori Socaf hanno di serie indicatore di livello, imbuto con bordo antiriflusso, che evita la fuoriuscita del liquido durante il riempimento, e pistola nebulizzatrice.", "", "Nebulizzano il liquido in gocce minuscole, che restano aggrappate alle superfici trattate: così ottimizzano l'azione del prodotto e ne riducono il consumo."] },
-      { h: "Come si scelgono", b: ["I nebulizzatori Socaf sono in acciaio verniciato o inox, con capacità da 24 a 100 litri."] },
+      { h: "Cosa sono", b: ["Compatti e robusti, maneggevoli e facili da spostare, i nebulizzatori professionali a pressione devono essere in grado di spruzzare e vaporizzare in modo omogeneo anche ampie superfici, operando a lunga durata, sia per il lavaggio di un'auto sia per una lubrificazione di tipo industriale o una disinfestazione in campo agricolo.", "Igienizzare, lubrificare, spargere, lavare, distribuire oli, nebulizzare e detergere: le applicazioni di un nebulizzatore professionale sono numerose."] },
+      { h: "Come si scelgono", b: ["I nebulizzatori 24LT, 50LT e 100LT sono in acciaio verniciato o in acciaio inox, disponibili nella versione da 24 litri, 50 litri oppure 100 litri. Sono completi di indicatore di livello, imbuto con bordo anti-riflusso e pistola nebulizzatrice."] },
       { h: "Dove si usano", b: ["Si usano dall'industria all'alimentare, dal giardinaggio all'agricoltura e all'allevamento fino alla garagistica: per il lavaggio e la lubrificazione di automezzi, la distribuzione di oli disarmanti e la nebulizzazione di disinfettanti."] }
     ],
     faq: [
@@ -236,14 +235,14 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/altri-macchinari/pulizia-pannelli-solari/": {
     briciola: "Pulizia dei pannelli solari",
-    intro: "Socaf fornisce la serie SOLAR, macchine per pulire i pannelli solari e fotovoltaici con acqua di rete filtrata, senza saponi né detergenti. Una pulizia periodica corretta evita una perdita di resa dall'8% al 30%.",
+    intro: "Affinché i pannelli fotovoltaici mantengano l'efficienza e le prestazioni nel corso del tempo, è fondamentale tenerli puliti: la corretta pulizia periodica evita una perdita di resa dall'8% al 30%. Acqua pura, senza detergenti, e i macchinari per la pulizia certificati di Socaf sono la soluzione per gli impianti solari e la salvaguardia dell'ambiente.",
     h2: "Le macchine per la pulizia dei pannelli solari",
     approfondimento: "Perché è importante pulire i pannelli fotovoltaici?",
     usato: "Altri macchinari usati",
     sezioni: [
       { h: "Efficienza energetica", b: ["Nel tempo lo strato di vetro o di materiale plastico che protegge le celle fotovoltaiche è soggetto all'accumulo di sporco, polvere, foglie e detriti.", "Questi depositi riducono la quantità di luce solare che raggiunge le celle, diminuendo così l'efficienza degli impianti solari.", "Una pulizia regolare dei pannelli solari consente di massimizzare l'energia catturata e, di conseguenza, la produzione di elettricità."] },
       { h: "Durata dei pannelli", b: ["Nel lungo periodo l'accumulo di detriti e sporco rischia di danneggiare i pannelli fotovoltaici.", "Il rischio è una durata utile più breve e la sostituzione più frequente dei pannelli.", "La pulizia regolare è una manutenzione adeguata che serve ad allungare la vita dei pannelli e a ridurre i costi di sostituzione."] },
-      { h: "Ritorni economici", b: ["Gli impianti fotovoltaici rappresentano un investimento significativo.", "Lavare i pannelli è un investimento minimo di tempo e risorse: una corretta pulizia costa meno del valore dell'energia persa senza pulirli.", "Maggiore è la produzione di energia solare, minori saranno le bollette energetiche e più rapidamente verrà ripagato l'investimento iniziale."] }
+      { h: "Ritorni economici", b: ["Gli impianti fotovoltaici rappresentano un investimento significativo.", "Lavare i pannelli fotovoltaici è un investimento minimo in termini di tempo e risorse che può portare a ritorni economici notevoli.", "Maggiore è la produzione di energia solare, minori saranno le bollette energetiche e più rapidamente verrà ripagato l'investimento iniziale."] }
     ],
     faq: [
       ["Perché si lava con acqua pura?", "Perché l'acqua di rete contiene sali minerali che, asciugandosi, lasciano residui di calcare e aloni sui pannelli e riducono la luce che arriva alle celle. Con acqua pura, senza sali minerali né detergenti, i pannelli restano trasparenti."],
@@ -266,8 +265,8 @@ window.SOCAF_TESTI_PAGINE = {
     approfondimento: "Vasche lavapezzi per officina: tipi e usi",
     usato: "Altri macchinari usati",
     sezioni: [
-      { h: "Cosa sono", b: ["Le vasche lavapezzi sono macchine per lavare pezzi e componenti di varie dimensioni, in officina e in diversi settori merceologici. Il lavaggio è manuale, con pennello o ugello ad alta pressione, oppure automatico: le vasche con cestello rotante e ugelli ad alta pressione funzionano come una lavastoviglie per i pezzi.", "Sono semplici da usare, si azionano subito e sono efficaci anche sullo sporco più ostinato, su vari tipi di materiale e in ogni settore merceologico."] },
-      { h: "Vantaggi", b: ["Il lavaggio veloce accorcia i tempi di pulizia e risparmia fatica all'operatore.", "L'ambiente di lavoro resta più pulito e ordinato e si evita la contaminazione degli scarichi causata dai lavaggi manuali. Puoi lavare con acqua e detergenti riscaldati: acqua calda e alta pressione sono più efficaci contro lo sporco. Puoi usare anche detergenti e prodotti biologici."] },
+      { h: "Cosa sono", b: ["Le vasche lavapezzi automatiche sembrano delle lavastoviglie: dotate di cestello rotante e ugelli che spruzzano l'acqua ad alta pressione, permettono lavaggi molto performanti. La gamma Socaf comprende anche vasche per il lavaggio manuale.", "Frutto di ripetuti studi su metodi e stili di lavaggio, i modelli disponibili sono semplici da usare, si azionano in modo immediato e sono efficaci anche sullo sporco più ostinato e su vari tipi di materiale, indipendentemente dal settore merceologico."] },
+      { h: "Vantaggi", b: ["Velocizzare il lavaggio permette di accorciare i tempi dedicati alla pulizia, risparmiando fatica all'operatore. Il consumo di acqua all'interno della macchina è minore rispetto a quello che si avrebbe sfruttando acqua corrente.", "Grazie a lavaggi accurati l'ambiente di lavoro è più pulito e ordinato, e si esclude la possibile contaminazione degli scarichi causata da lavaggi manuali. Puoi lavare con acqua e detergenti riscaldati: l'acqua calda, così come l'alta pressione, è ancora più efficace contro lo sporco. In più puoi scegliere di utilizzare detergenti e prodotti biologici."] },
       { h: "Dove si usano", b: ["Si usano spesso nelle officine, per lavare i prodotti prima della consegna al cliente, e in diversi settori merceologici."] },
       { h: "Differenze tra modelli", b: ["I modelli si differenziano per tipo di lavaggio e per carico: si va da 30 kg di carico nelle vasche manuali più piccole a 400 kg nel cesto delle vasche automatiche. Con Socaf non scegli mai da solo: un consulente valuta con te la vasca lavapezzi giusta per la tua attività e per le tue esigenze."] },
       { h: "Manutenzione", b: ["Con la manutenzione programmata Socaf fissi uno o più interventi l'anno con i tecnici specializzati. Il pronto intervento arriva sul posto entro 48 ore dalla chiamata, con ricambi originali."] }
@@ -360,14 +359,14 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/aspiratori/aspiratori-certificati-atex/": {
     briciola: "Aspiratori certificati ATEX",
-    intro: "Gli aspiratori Socaf con certificazione ATEX, regolamentata a livello UE, sono idonei alle aree a rischio di esplosione.",
+    intro: "Gli aspiratori ATEX di Socaf sono dotati della certificazione ATEX, regolamentata a livello UE, che identifica le apparecchiature e le macchine certificate per le aree a rischio di esplosione.",
     h2: "Gli aspiratori certificati ATEX",
     approfondimento: "Come si sceglie un aspiratore industriale certificato ATEX",
     usato: "Aspiratori usati",
     sezioni: [
-      { h: "Cosa sono", b: ["Gli aspiratori ATEX sono aspiratori industriali certificati secondo la normativa europea ATEX per lavorare nelle zone a rischio di esplosione. Aspirano polveri e solidi, anche combustibili o potenzialmente reattivi, senza creare fonti di innesco."] },
-      { h: "Normativa ATEX", b: ["La normativa ATEX regola e valuta l'uso di apparecchiature e macchine nelle zone a rischio di esplosione.", "Negli ambienti a rischio di esplosione un aspiratore ATEX evita infortuni e fermi di produzione.", "L'aspiratore ATEX previene la formazione di fonti di innesco come punti di elettricità statica e surriscaldamento dei motori."] },
-      { h: "Dove si usano", b: ["Si usano nei settori dove le polveri rendono l'aria esplosiva: agroalimentare, elettronica, ottica, imballaggi, cementifici e impianti di ceramiche. Per le zone ad alto rischio c'è anche un modello ad aria compressa che aspira gas come idrogeno e acetilene."] }
+      { h: "Cosa sono", b: ["Gli aspiratori ATEX sono aspiratori industriali dotati della certificazione ATEX, regolamentata a livello UE, per l'uso in zone a rischio di esplosione."] },
+      { h: "Normativa ATEX", b: ["La normativa ATEX regolamenta e valuta l'uso di apparecchiature e macchine in zone a rischio di esplosione. Per preservare la salute dei lavoratori in atmosfere soggette a esplosione, l'utilizzo di attrezzatura sicura favorisce la prevenzione e aiuta il lavoro, proteggendolo da possibili rischi.", "Negli ambienti a rischio di esplosione un aspiratore ATEX evita infortuni e fermi di produzione.", "L'aspiratore ATEX previene la formazione di fonti di innesco come punti di elettricità statica e surriscaldamento dei motori."] },
+      { h: "Dove si usano", b: ["Si usano in tutti gli ambienti in cui c'è possibilità di esplosione, come industrie petrolchimiche, raffinerie e industrie farmaceutiche, ma anche negli spazi di lavoro in cui l'aria si contamina di farine, fibra di carbonio, cuoio, metalli leggeri, zucchero, carta e cartone, composti organici combustibili."] }
     ],
     faq: [
       ["Che filtri hanno?", "Filtri in poliestere antistatico e un filtro assoluto di serie; su alcuni modelli è in classe H, con un'efficienza del 99,995%."],
@@ -408,7 +407,7 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/aspiratori/aspiratori-industriali/": {
-    intro: "Gli aspiratori industriali Socaf aspirano polveri, solidi, liquidi e sporco umido. Con Socaf non scegli mai da solo: un consulente valuta con te l'aspiratore giusto per la tua attività e per le tue esigenze.",
+    intro: "Gli aspiratori industriali di Socaf aspirano polveri, solidi e liquidi affrontando ogni tipo di sporco: secco, liquido o umido. Con Socaf non scegli mai da solo: un consulente valuta con te l'aspiratore giusto per la tua attività e per le tue esigenze.",
     h2: "Gli aspiratori industriali",
     approfondimento: "Come si sceglie un aspiratore industriale per polveri e solidi",
     usato: "Aspiratori usati",
@@ -471,14 +470,14 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/aspiratori/aspiratori-per-olio-e-trucioli/": {
-    intro: "Gli aspiratori TECNOIL di Socaf lavorano a uso continuo sulle macchine utensili: aspirano oli, refrigeranti, emulsioni e trucioli, separano i trucioli dai liquidi e rimettono i liquidi filtrati nella macchina.",
+    intro: "Gli aspiratori TECNOIL di Socaf a uso continuo aspirano oli, refrigeranti, emulsioni e trucioli e rimettono i liquidi filtrati all'interno della macchina utensile. Monofase o trifase, utilizzano l'inversione di flusso dell'aria generata dalla turbina per lo svuotamento dei liquidi.",
     h2: "Gli aspiratori per olio e trucioli",
     approfondimento: "Come si sceglie un aspiratore per olio e trucioli da officina",
     usato: "Aspiratori usati",
     sezioni: [
-      { h: "Cosa sono", b: ["Gli aspiratori TECNOIL Socaf sono pensati per l'aspirazione industriale, anche dove pulire espone a fattori di rischio.", "Aspirano polveri e residui solidi di lavorazione insieme a liquidi di recupero, oli ed emulsioni, anche misti a fango.", "Monofase o trifase, raccolgono fino a 600 litri e si svuotano con l'inversione del flusso d'aria della turbina, con una pompa o con una valvola di scarico, a seconda del modello.", "", "", "", "Con Socaf non scegli mai da solo: un consulente valuta con te l'aspiratore giusto per la tua attività e per le tue esigenze."] },
-      { h: "Come si scelgono", b: ["Gli aspiratori TECNOIL si distinguono soprattutto per la capacità del contenitore, cioè quanti litri di liquidi raccolgono prima di essere svuotati. Contano la quantità di liquidi da raccogliere e il tipo di impiego. Si va da 100 litri, con i modelli più compatti, adatti anche a svuotare vasche, a 600 litri, per la manutenzione quotidiana di più macchine CNC; in mezzo ci sono le versioni da 220 e 400 litri, quest'ultima per gli interventi impegnativi."] },
-      { h: "Dove si usano", b: ["Si usano nell'edilizia, nell'industria meccanica e nel trattamento dei metalli: per la manutenzione delle macchine utensili CNC, lo svuotamento di vasche e la separazione del materiale solido e liquido recuperato."] }
+      { h: "Cosa sono", b: ["Pulire e aspirare in un contesto industriale può essere un'operazione complessa e poco pratica, che espone talvolta a potenziali fattori di rischio. Per le esigenze di aspirazione di livello professionale, e in particolare di natura industriale, vengono in soccorso gli aspiratori TECNOIL di Socaf.", "Aspirano polveri e residui solidi di lavorazione e, al contempo, liquidi di recupero, oli ed emulsioni, anche misti a fango o polveri. Sono dotati di una notevole capacità di raccolta dei materiali liquidi e/o solidi.", "Raccolgono o eliminano i liquidi aspirati, riducendo così il fermo macchina e permettendo di riutilizzare l'olio refrigerante, il tutto grazie all'intervento di un unico operatore.", "", "", "", "Con Socaf non scegli mai da solo: un consulente valuta con te l'aspiratore giusto per la tua attività e per le tue esigenze."] },
+      { h: "Come si scelgono", b: ["Gli aspiratori TECNOIL offrono caratteristiche tecniche differenti a seconda della tipologia. La gamma comprende versioni studiate per le situazioni di utilizzo più svariate, differenti per potenza e specificità tecniche: aspiratori per l'aspirazione di liquidi (oli o emulsioni) misti a materiali solidi e dispositivi per l'aspirazione di liquidi da macchine utensili e per la filtrazione e il recupero di oli da taglio e liquidi refrigeranti."] },
+      { h: "Dove si usano", b: ["Sono adatti a settori come l'edilizia, l'industria meccanica e il trattamento dei metalli e trovano impiego specialmente nel caso di carichi di lavoro pesanti e continuativi, anche fino a 24 ore al giorno."] }
     ],
     faq: [
       ["L'olio aspirato si riutilizza?", "Sì: gli aspiratori TECNOIL filtrano oli da taglio e liquidi refrigeranti e li rimettono nella macchina utensile. L'olio refrigerante si riutilizza e il fermo macchina si riduce, con l'intervento di un solo operatore."],
@@ -519,7 +518,7 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/aspiratori/aspiratori-professionali/": {
-    intro: "Gli aspiratori professionali Socaf, compatti e silenziosi, aspirano lo sporco secco e, a seconda del modello, anche i liquidi. Con Socaf non scegli mai da solo: un consulente valuta con te l'aspiratore giusto per la tua attività e per le tue esigenze.",
+    intro: "Gli aspiratori professionali di Socaf sono compatti e silenziosi, piccoli e mobili, calibrati su misura per le esigenze dei clienti professionali. Con Socaf non scegli mai da solo: un consulente valuta con te l'aspiratore giusto per la tua attività e per le tue esigenze.",
     h2: "Gli aspiratori professionali",
     approfondimento: "Come si sceglie un aspirapolvere professionale o un aspiraliquidi",
     usato: "Aspiratori usati",
@@ -553,13 +552,13 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/aspiratori/elettroventilatori/": {
     briciola: "Elettroventilatori",
-    intro: "I depolveratori ZEFIRO Socaf tengono pulita l'aria negli ambienti di lavoro: un elettroventilatore ad alta portata aspira polveri sottili e fumi in sospensione e, su alcuni modelli, anche i trucioli di lavorazione.",
+    intro: "Gli elettroventilatori Socaf sono depolveratori ZEFIRO per polveri sottili e fumi in sospensione nell'aria; lo ZEFIRO EV AP 560 è anche aspiratrucioli.",
     h2: "Gli elettroventilatori e i depolveratori",
     approfondimento: "Come si sceglie un elettroventilatore o un depolveratore",
     usato: "Aspiratori usati",
     sezioni: [
       { h: "Cosa sono", b: ["Sono depolveratori: un elettroventilatore con girante ad alta portata d'aria aspira le polveri, un filtro in poliestere a tasche le trattiene e un fusto sganciabile le raccoglie, pronto da svuotare."] },
-      { h: "Come si scelgono", b: ["La scelta dipende dalla quantità di polvere e dal tipo di lavorazione. Per l'aspirazione quotidiana delle polveri c'è il modello più compatto; per gli impianti di produzione c'è quello più potente, che muove fino a 2.700 m³/h di aria e raccoglie fino a 100 litri."] },
+      { h: "Come si scelgono", b: ["Per l'aspirazione quotidiana delle polveri c'è il modello più compatto; per gli impianti di produzione c'è quello più potente, che muove fino a 2.700 m³/h di aria e raccoglie fino a 100 litri."] },
       { h: "Dove si usano", b: ["Si usano dove ogni giorno si liberano polveri nell'ambiente di lavoro; il modello più potente serve anche a depolverizzare le camere."] }
     ],
     faq: [
@@ -617,13 +616,13 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/idropulitrici/idropulitrici-ad-acqua-calda/": {
-    intro: "Le idropulitrici ad acqua calda Socaf rimuovono sporco, grasso e residui oleosi. L'acqua ad alta temperatura igienizza e riduce i tempi di pulizia.",
+    intro: "Le idropulitrici ad acqua calda di Socaf sono utili per rimuovere lo sporco, il grasso o i residui oleosi. Con le idropulitrici industriali ad acqua calda il tempo di pulizia si riduce notevolmente grazie all'azione dell'acqua ad alta temperatura.",
     approfondimento: "Come si sceglie un'idropulitrice ad acqua calda professionale",
     sezioni: [
-      { h: "Cosa sono", b: ["Le idropulitrici ad acqua calda scaldano l'acqua con un sistema di riscaldamento e la spruzzano ad alta pressione. Il calore scioglie sporco e grasso ostinati con meno fatica per l'operatore e igienizza le superfici. Sono la scelta negli ambienti di lavoro dove la pulizia va completata in tempi brevi."] },
-      { h: "Acquisto, usato, noleggio", b: ["Per ogni ambiente di lavoro Socaf propone idropulitrici ad acqua calda nuove, usate e a noleggio. Le macchine usate sono ricondizionate e garantite da 3 a 12 mesi: una soluzione per chi vuole un modello professionale e contenere l'investimento iniziale."] },
-      { h: "Perché l'acqua calda", b: ["Dove ci sono grandi superfici da lavare e asciugare in breve tempo, l'acqua calda rimuove lo sporco difficile e oleoso, pericoloso soprattutto per chi lavora.", "L'acqua in pressione e il calore sviluppato da una serpentina agiscono insieme contro lo sporco grasso e difficile da eliminare. La sgrassatura è veloce sulle superfici e sulle componenti di macchine sporche di olio o motori.", "Quando velocità ed efficacia della pulizia sono il primo requisito, anche su spazi molto ampi, un'idropulitrice ad acqua calda è da preferire a una ad acqua fredda. Su alcuni tipi di sporco il lavaggio con acqua calda è più efficace fino al 50%. L'alta temperatura igienizza.", ""] },
-      { h: "Scelta del modello", b: ["Il modello si sceglie in base all'alimentazione elettrica disponibile, monofase o trifase, e alle ore di utilizzo continuo. Si va da modelli per oltre 3 ore a modelli per oltre 8 ore di lavoro. Alcuni modelli scaldano l'acqua senza combustione. Con Socaf non scegli mai da solo: un consulente valuta con te l'idropulitrice giusta per la tua attività e per le tue esigenze."] },
+      { h: "Cosa sono", b: ["Grazie all'alta temperatura del getto d'acqua, le idropulitrici ad acqua calda Socaf rimuovono lo sporco e il grasso più ostinati senza troppa difficoltà e fatica. L'azione dell'acqua molto calda è igienizzante e riduce notevolmente i tempi di pulizia: un vantaggio negli ambienti di lavoro dove è necessario terminare l'attività in poco tempo e con un risultato efficace."] },
+      { h: "Acquisto, usato, noleggio", b: ["Socaf mette a tua disposizione diversi modelli di idropulitrice professionale, tra cui le idropulitrici ad acqua calda, per scegliere la macchina ideale per il tuo ambiente di lavoro. Per rispondere a tutte le esigenze Socaf offre sia macchine nuove sia idropulitrici usate, e anche il servizio di noleggio."] },
+      { h: "Perché l'acqua calda", b: ["Dove ci sono grandi superfici da lavare e asciugare in breve tempo, l'acqua calda rimuove lo sporco difficile e oleoso, pericoloso soprattutto per chi lavora.", "L'acqua in pressione e il calore sviluppato da una serpentina agiscono insieme contro lo sporco grasso e difficile da eliminare. La sgrassatura è veloce sulle superfici e sulle componenti di macchine sporche di olio o motori.", "Per attività in cui la velocità è il requisito numero uno, unita all'efficacia della pulizia, un'idropulitrice ad acqua calda è da preferire a quelle ad acqua fredda, anche se lo spazio da pulire è molto ampio. L'acqua calda agisce in modo sicuro, anche igienizzando, perché l'alta temperatura consente anche questo vantaggio.", ""] },
+      { h: "Scelta del modello", b: ["Scegli tra i modelli di macchine disponibili per vendita e noleggio il tipo di alimentazione e il numero di ore di utilizzo continuo della tua idropulitrice ad acqua calda. Con Socaf non scegli mai da solo: un consulente valuta con te l'idropulitrice giusta per la tua attività e per le tue esigenze."] },
       { h: "Manutenzione", b: ["Socaf offre la manutenzione programmata delle idropulitrici: nei giorni concordati un tecnico interviene in azienda e verifica tutte le funzioni della macchina. Sulle SPL un microdosatore, all'accensione della caldaia, invia anticalcare dal suo serbatoio all'acqua di alimentazione e impedisce la formazione di calcare nel circuito dell'acqua calda e in serpentina."] }
     ],
     faq: [
@@ -668,11 +667,11 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/idropulitrici/idropulitrici-ad-acqua-fredda/": {
-    intro: "Le idropulitrici industriali ad acqua fredda Socaf puliscono ogni giorno macchinari, veicoli ed edifici. Con portate fino a 1.260 l/h e pressioni fino a 250 bar rimuovono anche lo sporco più incrostato.",
+    intro: "Le idropulitrici industriali ad acqua fredda Socaf sono ideali per la pulizia quotidiana di macchinari, veicoli ed edifici. Grazie alla notevole portata e all'alta pressione rimuovono anche lo sporco più incrostato e sono adatte a tutte le superfici.",
     approfondimento: "Come si sceglie un'idropulitrice ad acqua fredda professionale",
     sezioni: [
-      { h: "Cosa sono", b: ["L'idropulitrice è la macchina che, con un getto d'acqua ad alta pressione, rimuove lo sporco ostinato e le incrostazioni profonde da superfici solide di diverso materiale. Quella a freddo usa l'acqua a temperatura ambiente e ha un regolatore che permette di adattare la pressione alle esigenze di pulizia."] },
-      { h: "Criteri di scelta", b: ["Da valutare per prima è la pressione, cioè la forza con cui il getto d'acqua esce dalla macchina e colpisce le superfici. Più il getto è potente, minore è la fatica dell'operatore per rimuovere le incrostazioni. La pressione massima va da 120 a 250 bar, a seconda del modello.", "La portata è la quantità di acqua che l'idropulitrice pompa in un'ora: si va da 540 a 1.260 l/h. La temperatura dell'acqua si sceglie in base allo sporco e alla superficie: alcuni modelli, con motore raffreddato ad aria forzata, accettano con un kit acqua in ingresso fino a 80 °C.", "Potenza e tipo di motore determinano per cosa e per quanto tempo si usa l'idropulitrice. Più la superficie è grande e più sono le ore di lavoro, più la macchina deve essere grande, così il motore lavora senza surriscaldarsi. A seconda del modello, l'utilizzo continuo arriva fino a 3 ore o supera le 8 ore.", "", "Con Socaf non scegli mai da solo: un consulente valuta con te l'idropulitrice giusta per la tua attività e per le tue esigenze."] },
+      { h: "Cosa sono", b: ["L'idropulitrice è la macchina che, grazie a un getto d'acqua ad alta pressione, rimuove lo sporco più ostinato e le incrostazioni più profonde da superfici solide di diverso materiale."] },
+      { h: "Criteri di scelta", b: ["Innanzitutto va valutata la pressione, ovvero la forza con cui il getto d'acqua esce dalla macchina e colpisce le superfici. Più il getto è potente, minore sarà la fatica che l'operatore farà per rimuovere le incrostazioni.", "Per portata s'intende la quantità di acqua che l'idropulitrice ad acqua fredda è in grado di pompare in un'ora (l/h). La temperatura del getto d'acqua ha diverse peculiarità: è bene sceglierla considerando il tipo di sporco e di superficie da pulire.", "Infine il motore: potenza e tipologia determinano per cosa e per quanto tempo può essere utilizzata l'idropulitrice ad acqua fredda. Più la superficie da pulire è grande e più sono le ore di lavoro, più l'idropulitrice dovrà avere grandi dimensioni: la grandezza della macchina aiuta il lavoro del motore, senza surriscaldarlo troppo.", "", "Con Socaf non scegli mai da solo: un consulente valuta con te l'idropulitrice giusta per la tua attività e per le tue esigenze."] },
       { h: "Dove si usano", b: ["Si usano nel settore commerciale, industriale e agricolo. La AF PRO 150-9 è pensata anche per chi ha un'alimentazione elettrica limitata o la usa in esterno con un generatore di corrente."] }
     ],
     faq: [
@@ -711,12 +710,12 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/idropulitrici/idropulitrici-alte-prestazioni/": {
     briciola: "Idropulitrici ad alte prestazioni",
-    intro: "Le idropulitrici ad alte prestazioni puliscono ogni giorno macchinari, veicoli ed edifici. Con pressioni fino a 500 bar e portate fino a 1.800 l/h rimuovono anche lo sporco più incrostato.",
+    intro: "Le idropulitrici ad alte prestazioni Socaf sono ideali per la pulizia quotidiana di macchinari, veicoli ed edifici. Grazie alla notevole portata e all'alta pressione rimuovono anche lo sporco più incrostato e sono adatte a tutte le superfici.",
     h2: "Le idropulitrici ad alte prestazioni",
     approfondimento: "Come si sceglie un'idropulitrice ad alte prestazioni",
     sezioni: [
-      { h: "Cosa sono", b: ["Le idropulitrici ad altissima pressione Socaf arrivano fino a 500 bar e sono costruite per impieghi continuativi ad alta intensità, anche in cantiere. I modelli elettrici hanno una struttura a gabbia in tubolare che protegge motore e pompa dagli urti, ruote industriali di grande diametro e attacchi per il sollevamento in quota in sicurezza. I modelli autonomi a benzina sono pensati per i lavori più gravosi nel settore industriale."] },
-      { h: "Criteri di scelta", b: ["Da valutare per prima è la pressione: più il getto è potente, minore è la fatica dell'operatore per rimuovere le incrostazioni. Su queste idropulitrici la pressione va da 200 a 500 bar.", "La portata, cioè l'acqua pompata in un'ora, va da 900 a 1.800 l/h: sui modelli elettrici si sceglie tra alta portata e alta pressione. La qualità dei componenti si sceglie in base all'intensità d'uso e alla superficie.", "Potenza e tipo di motore determinano per cosa e per quanto tempo si usa la macchina. I modelli elettrici a 400 V lavorano oltre 8 ore; quelli a benzina sono pensati per i grandi lavori industriali.", "", "Con Socaf non scegli mai da solo: un consulente valuta con te l'idropulitrice giusta per la tua attività e per le tue esigenze."] },
+      { h: "Cosa sono", b: ["L'idropulitrice è la macchina che, grazie a un getto d'acqua ad alta pressione, rimuove lo sporco più ostinato e le incrostazioni più profonde da superfici solide di diverso materiale."] },
+      { h: "Criteri di scelta", b: ["Innanzitutto va valutata la pressione, ovvero la forza con cui il getto d'acqua esce dalla macchina e colpisce le superfici. Più il getto è potente, minore sarà la fatica che l'operatore farà per rimuovere le incrostazioni.", "Per portata s'intende la quantità di acqua che l'idropulitrice ad alte prestazioni è in grado di pompare in un'ora (l/h). La qualità dei componenti professionali ha diverse peculiarità: è bene sceglierla considerando l'intensità d'uso e la tipologia di superficie da pulire.", "Infine il motore: potenza e tipologia determinano per cosa e per quanto tempo può essere utilizzata l'idropulitrice ad alte prestazioni. Più la superficie da pulire è grande e più sono le ore di lavoro, più l'idropulitrice dovrà avere grandi dimensioni: la robustezza della macchina aiuta il lavoro del motore, senza surriscaldarlo troppo.", "", "Con Socaf non scegli mai da solo: un consulente valuta con te l'idropulitrice giusta per la tua attività e per le tue esigenze."] },
       { h: "Dove si usano", b: ["Si usano in cantiere, con le AF SERIE PRO IND, e nei grandi lavori del settore industriale, con la BLITZ CWP."] }
     ],
     faq: [
@@ -745,13 +744,13 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/idropulitrici/idropulitrici-autonome/": {
-    intro: "Le idropulitrici autonome Socaf, diesel o a benzina, lavorano anche dove manca l'alimentazione elettrica. Con Socaf non scegli mai da solo: un consulente valuta con te il modello giusto per la tua attività e per le tue esigenze.",
+    intro: "Le idropulitrici autonome di Socaf sono selezionate per soddisfare ogni esigenza del cliente nei settori più diversi. Con Socaf non scegli mai da solo: un consulente valuta con te il modello giusto per la tua attività e per le tue esigenze.",
     approfondimento: "Come si sceglie un'idropulitrice autonoma a scoppio",
     sezioni: [
-      { h: "Cosa sono", b: ["Le idropulitrici autonome Socaf rimuovono lo sporco con un getto d'acqua ad alta pressione, azionato da un motore a scoppio diesel o a benzina.", "Si differenziano per il motore, diesel o a benzina, e hanno un telaio robusto, pensato per i cantieri.", ""] },
-      { h: "Sicurezza e consulenza", b: ["Le idropulitrici autonome Socaf hanno sistemi di sicurezza che proteggono la macchina e chi la usa. Una struttura in tubolare d'acciaio ripara motore e pompa dagli urti e permette di sollevarle in quota in sicurezza. Se la pistola resta rilasciata a lungo, una valvola termica immette acqua fresca in bypass per non surriscaldare la pompa; sulla HC PRO 13 l'OIL ALERT spegne il motore se manca l'olio.", "Con Socaf non scegli mai da solo: un consulente valuta con te l'idropulitrice giusta per la tua attività e per le tue esigenze."] },
+      { h: "Cosa sono", b: ["In questa categoria Socaf raccoglie le macchine che per caratteristiche tecniche e funzionalità riescono a soddisfare i bisogni di pulizia più disparati. Sono macchine per la pulizia ideali per la rimozione di sporco e di incrostazioni da superfici di diversa natura, che richiedono l'azione di un getto d'acqua potente.", "Le idropulitrici autonome Socaf si differenziano per il tipo di motore, il telaio robusto e la tipologia di alimentazione.", ""] },
+      { h: "Sicurezza e consulenza", b: ["Le idropulitrici autonome garantiscono la sicurezza che il marchio Socaf ama divulgare ai suoi clienti.", "Con Socaf non scegli mai da solo: un consulente valuta con te l'idropulitrice giusta per la tua attività e per le tue esigenze."] },
       { h: "Dove si usano", b: ["Si usano dove manca l'alimentazione elettrica, come in zone rurali o cantieri edili: le HC PRO sono pensate per i cantieri. Senza rete idrica, la pompa autoadescante consente di alimentarle da una cisternetta o una vasca (HC PRO 10 D con kit opzionale)."] },
-      { h: "Scelta del modello", b: ["Si considerano lo spazio da pulire, il tipo di superficie e le dimensioni della macchina. La pressione va da 180 a 250 bar e la portata da 1.020 a 1.080 l/h."] },
+      { h: "Scelta del modello", b: ["La prima considerazione da fare è sullo spazio da pulire e sul tipo di superficie. Vale sempre la pena considerare la differenza tra l'utilizzo di acqua calda e fredda; inoltre valuta le dimensioni."] },
       { h: "Manutenzione", b: ["Socaf offre la manutenzione programmata delle idropulitrici: nei giorni concordati un tecnico interviene in azienda e verifica tutte le funzioni della macchina. La pompa a bielle e albero a gomiti richiede minor manutenzione; un riduttore abbassa i giri dal motore alla pompa e riduce l'usura dei componenti."] }
     ],
     faq: [
@@ -781,13 +780,13 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/idropulitrici/idropulitrici-impianti-fissi/": {
     briciola: "Idropulitrici a impianto fisso",
-    intro: "Le idropulitrici a impianto fisso Socaf sono pensate per gli utilizzi professionali intensivi e continui. Si installano anche in locali diversi dal punto di lavaggio.",
+    intro: "Le idropulitrici a impianto fisso di Socaf sono progettate e costruite per gli utilizzi professionali più intensivi e continui. Possono essere installate in locali differenti dal punto di lavaggio e gestiscono l'acqua a più alte pressioni e temperature.",
     h2: "Le idropulitrici a impianto fisso",
     approfondimento: "Come si sceglie un'idropulitrice a parete o a impianto fisso",
     sezioni: [
-      { h: "Cosa sono", b: ["Le idropulitrici a impianto fisso Socaf sono macchine ad alta pressione con componentistica di alto livello, per il lavaggio con acqua fredda o calda. Su alcuni modelli ad acqua calda l'acqua è scaldata da una caldaia alimentata a metano, che arriva fino a 99 °C.", "Si installano su cavalletti, a parete oppure in locali diversi dal punto di lavaggio, anche all'esterno, e puliscono superfici di ogni dimensione.", "", "", "", "", ""] },
-      { h: "Come si scelgono", b: ["La scelta parte dal tipo di sporco, che decide tra acqua fredda e acqua calda. Poi contano l'alimentazione elettrica disponibile, monofase o trifase, e il punto di installazione: per l'esterno ci sono modelli con armadio chiuso a chiave. Per l'acqua calda c'è anche la versione con caldaia a metano. Con Socaf non scegli mai da solo: un consulente valuta con te l'impianto giusto per la tua attività e per le tue esigenze."] },
-      { h: "Dove si usano", b: ["Sono per l'ambito professionale con alti carichi di lavoro e utilizzi ripetuti. La PSL è adatta a tutti i settori industriali, in particolare all'alimentare; la HOT MODUS, con armadio coibentato e riscaldato (opzionale), si posiziona all'esterno in inverno."] }
+      { h: "Cosa sono", b: ["Le idropulitrici a impianto fisso di Socaf sono macchine per la pulizia industriale ad alta pressione con componentistica di alto livello, per il lavaggio con acqua fredda oppure con acqua calda, anche con modelli dotati di una caldaia a metano.", "Possono essere installate su cavalletti o fissate a parete oppure posizionate in locali differenti dal punto di lavaggio, anche all'esterno, e puliscono superfici di ogni dimensione.", "", "", "", "", ""] },
+      { h: "Come si scelgono", b: ["Le idropulitrici a impianto fisso sono in grado di gestire l'acqua alle più alte pressioni e a temperatura calda o fredda, a seconda del tipo di sporco. Con Socaf non scegli mai da solo: un consulente valuta con te l'impianto giusto per la tua attività e per le tue esigenze."] },
+      { h: "Dove si usano", b: ["Sono lo strumento più indicato per l'ambito professionale che prevede alti carichi di lavoro e utilizzi ripetuti."] }
     ],
     faq: [
       ["Meglio l'acqua calda o l'acqua fredda?", "Dipende dallo sporco. L'acqua fredda rimuove sporco e incrostazioni nella pulizia quotidiana di macchinari, veicoli ed edifici. L'acqua calda scioglie grasso e olio, igienizza le superfici e riduce i tempi di pulizia: è indicata in officine, industria alimentare e autofficine."],
@@ -824,7 +823,7 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/lavapavimenti/": {
-    intro: "Le lavapavimenti Socaf aspirano i liquidi e lasciano il pavimento asciutto e pulito in una sola passata. Sono macchine professionali progettate per grandi superfici, come magazzini, fabbriche, centri commerciali e altri ambienti industriali: silenziose, efficaci e veloci. Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti giusta per la tua attività e per le tue esigenze.",
+    intro: "Le lavapavimenti industriali Socaf sono macchine professionali progettate per l'uso su piccole e grandi superfici, come magazzini, fabbriche, centri commerciali e altri ambienti industriali. Sono silenziose, efficaci e veloci: aspirano i liquidi e lasciano il pavimento asciutto, lucido e pulito in una sola passata. Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti giusta per la tua attività e per le tue esigenze.",
     piuRichieste: { giallo: "Le lavapavimenti più richieste" },
     usatoTesto: "Prima di far parte del parco usato, le lavapavimenti vengono ricondizionate in tutte le loro parti.",
     /* 17/12/2026 (CLIENTE, file « Risposte domande frequenti », sezione LAVAPAVIMENTI): prime cinque domande e risposte IDENTICHE al file (Sara).
@@ -835,19 +834,19 @@ window.SOCAF_TESTI_PAGINE = {
       ["Si possono usare anche all'esterno?", "Tendenzialmente no. Non si possono usare sull'asfalto. In realtà la regola non la fa lo spazio aperto o chiuso ma il tipo di pavimento"],
       ["Quanto costa una macchina professionale?", "Da 2.000€ a 50.000€. Rispondere a questa domanda è molto difficile, sarebbe come chiedere quanto costa un'automobile. Il prezzo varia in base alle esigenze, per questo facciamo consulenza"],
       ["Che assistenza è compresa?", "Vendita ha garanzia 12 mesi. Nel contratto di full rent è compreso tutto"],
-      ["Conviene comprarla, noleggio o prenderla usata?", "Indipendentemente che sia nuova o usata. La domanda è se noleggiarla o comprarla"],
+      ["Conviene comprarla, noleggiarla o prenderla usata?", "Indipendentemente che sia nuova o usata. La domanda è se noleggiarla o comprarla"],
       ["Batteria o cavo elettrico?", "Dipende da dove lavori. A batteria la lavapavimenti lavora per diverse ore senza cavo né prese ed è adatta agli spazi estesi. A cavo è collegata alla rete elettrica e ha un'alimentazione continua per i lavori prolungati vicino a una presa."],
       ["Quali prodotti chimici si usano?", "Si usano detergenti specifici per lavapavimenti, tra cui alcalini e acidi, sgrassanti e disinfettanti, secondo le istruzioni del produttore e le normative di sicurezza. Nel catalogo Socaf ci sono sgrassanti alcalini e disincrostanti acidi adatti alla lavasciuga."]
     ],
   },
   "/lavapavimenti/lavapavimenti-verticali/": {
     briciola: "Lavapavimenti verticali",
-    intro: "Le lavapavimenti verticali I-MOP uniscono la manovrabilità di un mocio alla potenza di pulizia di una lavapavimenti industriale. Leggere e agili, raggiungono angoli stretti e aree di difficile accesso; il motore a basso consumo e i sistemi di gestione dell'energia riducono al minimo l'uso di acqua e detergenti.",
+    intro: "La famiglia I-MOP consente una rapidità di pulizia maggiore del 70% rispetto al mocio convenzionale e fino al 30% maggiore rispetto alle lavasciuga automatiche tradizionali. La capacità di I-MOP di raggiungere tutti i bordi e di pulire sotto ogni ostacolo consente l'eliminazione pressoché totale delle operazioni manuali necessarie a integrazione dell'uso delle lavasciuga convenzionali.",
     h2: "Le lavapavimenti verticali",
     approfondimento: "Come si sceglie una lavapavimenti verticale",
     sezioni: [
-      { h: "Cosa sono", b: ["La I-MOP è una lavasciuga automatica per le superfici dure degli spazi interni. Pulisce il 70% più rapidamente del mocio e fino al 30% più rapidamente delle lavasciuga tradizionali; raggiunge tutti i bordi e pulisce sotto ogni ostacolo, quindi servono meno rifiniture a mano."] },
-      { h: "Modelli a confronto", b: ["La I-MOP 36 ha una pista di 36 cm e 14 kg di pressione sulle spazzole: è la più piccola e maneggevole. La SOCAF I-MOP e la XL hanno 46 cm e 22,5 kg, per spazi piccoli e medi; la XXL 62 cm e 32 kg, per spazi piccoli e grandi."] },
+      { h: "Cosa sono", b: ["La lavapavimenti I-MOP combina la manovrabilità di un mocio con la potenza di pulizia di una lavapavimenti industriale. Ha un design leggero e agile, grazie al quale raggiunge facilmente angoli stretti, aree di difficile accesso e spazi ristretti. Il sistema di controllo intuitivo e il manico ergonomico permettono all'operatore di manovrarla senza sforzo; il motore a basso consumo e i sistemi di gestione dell'energia riducono al minimo l'uso di acqua e detergenti."] },
+      { h: "Modelli a confronto", b: ["La I-MOP 36 ha una pista di 36 cm e 14 kg di pressione sulle spazzole: è la più piccola e maneggevole. La SOCAF I-MOP e la XL hanno 46 cm e 22,5 kg (la XL per spazi piccoli e medi); la XXL 62 cm e 32 kg, per spazi piccoli e grandi."] },
       { h: "Dove si usano", b: ["Si usano negli spazi interni con pavimenti duri, dai corridoi aperti alle cucine e ai bagni pieni di ostacoli: raggiungono angoli stretti, aree di difficile accesso e spazi ristretti."] }
     ],
     faq: [
@@ -889,11 +888,11 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/lavapavimenti/lavapavimenti-combinate/": {
-    intro: "Le lavapavimenti combinate di Socaf consentono un perfetto spazzamento e lavaggio in un'unica passata! Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti combinata giusta per la tua attività e per le tue esigenze.",
+    intro: "Le lavapavimenti combinate di Socaf consentono un perfetto spazzamento e lavaggio in un'unica passata. Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti combinata giusta per la tua attività e per le tue esigenze.",
     approfondimento: "Come si sceglie una lavapavimenti combinata",
     sezioni: [
-      { h: "Cosa sono", b: ["La lavapavimenti combinata è la scelta quando bisogna spazzare e lavare lo stesso pavimento: lo fa in una sola passata, con un solo operatore alla guida.", "Raccoglie detriti, anche grandi, e polveri su qualsiasi superficie e intanto lava con acqua e detergente. È maneggevole, rapida e sicura.", "", "", ""] },
-      { h: "Come si scelgono", b: ["Negli spazi stretti lavora la LA 700-110 R, grande come una lavapavimenti uomo a terra; negli ambienti interni o esterni molto ampi la GMG COMBINATA."] },
+      { h: "Cosa sono", b: ["Affidabili, maneggevoli, rapide e sicure, le lavapavimenti combinate Socaf spazzano e lavano in un'unica passata, con sistemi rispettosi dell'ambiente a ridotto consumo di acqua e detergenti.", "Utilizzabili da un unico operatore, operano su qualsiasi superficie: raccolgono detriti, anche di grandi dimensioni, e polveri di varia natura, e lavano i pavimenti con una semplice soluzione di acqua e detergente.", "", "", ""] },
+      { h: "Come si scelgono", b: ["Serve una macchina particolarmente potente ad alta efficienza, una soluzione a ridotto consumo d'acqua e di detergente o un macchinario di nuova generazione che sostituisca la tua vecchia lavapavimenti con una sensibile riduzione dei costi? Determinanti nella scelta sono la destinazione finale e l'ambiente di lavoro in cui la macchina deve operare."] },
       { h: "Dove si usano", b: ["Si usano in ambienti di medie e grandi dimensioni: spazi commerciali, supermercati, magazzini, depositi e capannoni industriali, stazioni ferroviarie, aeroporti e parcheggi."] }
     ],
     faq: [
@@ -919,8 +918,8 @@ window.SOCAF_TESTI_PAGINE = {
     intro: "Le lavapavimenti piccole di Socaf, compatte e leggere, sono ideali per la pulizia di aree ristrette e per tutte le tipologie di pavimenti. Le lavasciuga pavimenti piccole sono progettate per la pulizia quotidiana di uffici, hotel e ospedali.",
     approfondimento: "Come si sceglie una lavapavimenti professionale piccola",
     sezioni: [
-      { h: "Pulizia e durata", b: ["", "Le lavapavimenti piccole lasciano asciutte e lucide le superfici, fughe comprese; la pressione elevata rimuove le incrostazioni e lucida i pavimenti diseguali.", "Anche con l'uso quotidiano non richiedono cure particolari: ogni componente è studiato per durare nel tempo."] },
-      { h: "Componenti e scelta", b: ["La scelta dipende da tre fattori: le ore di utilizzo, il tipo di sporco da rimuovere e l'alimentazione. Il modello a cavo lavora senza limiti di autonomia; quelli a batteria si spostano liberamente, senza bisogno di prese elettriche.", "Per pulire sotto i mobili e a filo muro ci sono i modelli a batteria, che lavano e asciugano in una sola passata. Su alcuni modelli la testata rotante integra i tergipavimento e trattiene l'acqua nella spazzola durante la pulizia.", "Nell'uso di tutti i giorni l'impugnatura regolabile rende la macchina facile da manovrare e da spostare, e il cassetto dell'acqua sporca si toglie e si svuota con facilità. Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti giusta per la tua attività e per le tue esigenze.", ""] },
+      { h: "Pulizia e durata", b: ["", "Per pavimenti brillanti e puliti in ambienti di piccole e medie dimensioni, le lavapavimenti piccole Socaf sono studiate per offrire una pulizia immediata: garantiscono superfici asciutte e lucide, facendo splendere perfino le fughe. Pressione elevata e compattezza le rendono ideali per rimuovere incrostazioni e lucidare pavimenti diseguali.", "Nonostante l'utilizzo quotidiano non hanno bisogno di particolari cure, perché ogni componente, di prima qualità, è studiato per durare nel tempo."] },
+      { h: "Componenti e scelta", b: ["L'impugnatura regolabile rende le lavapavimenti piccole maneggevoli e facili da spostare; il cassetto che raccoglie l'acqua sporca è facile da rimuovere e svuotare, per ricominciare subito la pulizia di tutti i tipi di pavimento. I modelli alimentati a batteria consentono di pulire sotto i mobili e a filo muro, lavando e asciugando in tutte le direzioni e in una sola passata.", "Su alcuni modelli la testata rotante integra i tergipavimento e permette di mantenere l'acqua all'interno della spazzola durante le operazioni di pulizia, rendendo la pulizia più veloce e più semplice.", "Scegli il modello più utile considerando le ore di utilizzo, il tipo di sporco da rimuovere e l'alimentazione. Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti giusta per la tua attività e per le tue esigenze.", ""] },
       { h: "Dove si usano", b: ["Si usano in uffici, negozi, ristoranti, hotel e ospedali: puliscono ogni giorno cucine, bagni, corridoi e aree di passaggio, anche negli spazi commerciali più piccoli."] }
     ],
     faq: [
@@ -962,9 +961,9 @@ window.SOCAF_TESTI_PAGINE = {
     intro: "Le lavapavimenti uomo a bordo di Socaf sono lavasciuga pavimenti che possono essere utilizzate in tutte le situazioni di lavaggio e di asciugatura quotidiana. Le lavapavimenti uomo a bordo dispongono di un sistema che consente di regolare con facilità il flusso dell'acqua, del detergente e la pressione sulle spazzole nei casi in cui sia richiesta una maggiore forza lavante.",
     approfondimento: "Come si sceglie una lavapavimenti industriale uomo a bordo",
     sezioni: [
-      { h: "Cosa sono", b: ["La lavapavimenti uomo a bordo unisce la pulizia di una lavapavimenti industriale alla mobilità di un veicolo, con l'operatore seduto alla guida: pulisce ampi spazi in tempi ridotti. Il primo criterio è la superficie: i modelli Socaf, tutti a batteria, vanno dai compatti ai più grandi."] },
-      { h: "Scelta e utilizzo", b: ["Si sceglie tra modelli grandi e compatti: un modello grande aumenta la produttività e il comfort di guida. Le uomo a bordo puliscono in modo veloce anche gli spazi congestionati.", "Tra le dotazioni dei modelli ci sono ruote antiscivolo e antitraccia, controllo elettronico della stabilità e controllo in discesa.", "Tutti i modelli lavorano su superfici delicate e resistenti e sono semplici da usare, da spostare e da manutenere.", ""] },
-      { h: "Dove si usano", b: ["Si usano su grandi superfici interne, anche in spazi congestionati."] }
+      { h: "Cosa sono", b: ["Con una lavapavimenti uomo a bordo puoi pulire ampi spazi in tempi ridotti. La linea di lavapavimenti industriali Socaf è molto ricca: puoi scegliere tra dimensioni e caratteristiche il modello che più risponde alle tue esigenze."] },
+      { h: "Scelta e utilizzo", b: ["Puoi scegliere una lavapavimenti uomo a bordo di grandi dimensioni o una più compatta, magari funzionante a batteria. Una grande macchina ti permette di aumentare la produttività e migliorare il comfort d'utilizzo.", "Si manovrano con agilità e senza bisogno di trascinarle, e questo aiuta ad affrontare anche lavori più lunghi e difficili. Sicure ed efficaci a ogni passaggio, sono ideali per una pulizia veloce ed efficace in spazi congestionati e si possono utilizzare su qualsiasi superficie, dalla più delicata alla più resistente, grazie alla loro versatilità.", "Semplici da utilizzare perché dotate di tecnologia avanzata, sono facili anche da muovere e spostare, consentono una guida sicura e il massimo comfort nella seduta e sono facili da manutenere.", ""] },
+      { h: "Dove si usano", b: ["Si usano in ampi spazi, anche congestionati."] }
     ],
     faq: [
       ["Quanto dura la batteria?", "Dipende dal modello: con una carica completa le lavapavimenti uomo a bordo lavorano da 2 a 7 ore. Su alcuni modelli l'autonomia massima si raggiunge con la modalità ECO. Per scegliere, il dato da confrontare è quante ore al giorno deve lavorare la macchina."],
@@ -1016,9 +1015,9 @@ window.SOCAF_TESTI_PAGINE = {
     intro: "Le lavapavimenti uomo a terra di Socaf sono la soluzione perfetta per la pulizia di superfici di media dimensione ad alto tasso di frequentazione. Le lavapavimenti uomo a terra sono ideali per la pulizia di interni ed esterni di hotel, ristoranti e scuole.",
     approfondimento: "Struttura e caratteristiche delle lavapavimenti uomo a terra",
     sezioni: [
-      { h: "Vantaggi", b: ["Le lavapavimenti uomo a terra Socaf sono progettate per ridurre al minimo manutenzione e costi di esercizio.", "Sono affidabili, durano nel tempo e affrontano lavori gravosi con un alto livello di produttività."] },
-      { h: "Struttura e sicurezza", b: ["Si manovrano con facilità: la distribuzione dei pesi bilancia la macchina e rende il lavaggio leggero anche a serbatoio pieno. Le quattro ruote fanno scorrere la struttura portante, in polietilene antiurto nella maggior parte dei modelli.", "Per proteggere chi le usa e gli oggetti intorno non hanno spigoli vivi né parti fisse in metallo.", "Un'elettrovalvola regola il flusso di acqua e detergente ed evita sprechi: la soluzione arriva al centro della spazzola e si distribuisce in modo uniforme su tutta la superficie di lavaggio.", "", ""] },
-      { h: "Dove si usano", b: ["Puliscono interni ed esterni di hotel, ristoranti e scuole. I modelli compatti lavorano anche negli spazi angusti e ingombri; quelli a doppia spazzola affrontano grandi superfici e sporco pesante."] },
+      { h: "Vantaggi", b: ["Sono affidabili ed efficienti grazie alle componenti scelte, durano nel tempo e sono ideali per affrontare lavori gravosi con un alto livello di produttività.", "Sono macchine tecnologiche che si distinguono per la ricerca delle massime prestazioni e per la riduzione ai minimi livelli di manutenzione e costi di esercizio."] },
+      { h: "Struttura e sicurezza", b: ["Una delle caratteristiche più importanti delle lavapavimenti uomo a terra è la manovrabilità: la distribuzione dei pesi è studiata per un ottimo bilanciamento, che rende il lavaggio leggero anche a serbatoio pieno. Le quattro ruote aiutano lo scivolamento della struttura portante, interamente realizzata in polietilene antiurto nella maggior parte dei modelli.", "Altro aspetto importante è la sicurezza: per l'incolumità di chi le manovra e degli oggetti presenti negli ambienti, sono prive di spigoli vivi e di parti in metallo fisse.", "Erogano acqua e detergente grazie a un'elettrovalvola che comanda il flusso ed evita sprechi. La soluzione è erogata al centro della spazzola, per uniformare la distribuzione dell'acqua su tutta la superficie di lavaggio.", "", ""] },
+      { h: "Dove si usano", b: ["Sono ideali per la pulizia di interni ed esterni di hotel, ristoranti e scuole, su superfici di media dimensione ad alto tasso di frequentazione."] },
       { h: "Differenze tra modelli", b: ["I modelli cambiano per larghezza di lavoro, numero di spazzole, tipo di batteria (ad acido, AGM o agli ioni di litio) e dotazioni. Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti giusta per la tua attività e per le tue esigenze."] },
       { h: "Manutenzione", b: ["Il filtro è lavabile; su LA 430-30 e LA 500-30 l'allestimento semplice facilita la manutenzione. Con la manutenzione programmata Socaf un tecnico viene in azienda nei giorni concordati e verifica tutte le funzioni della macchina."] }
     ],
@@ -1140,7 +1139,7 @@ window.SOCAF_TESTI_PAGINE = {
     ],
     sezioni: [
       { h: "Cosa sono", b: ["Le lavapiatti professionali lavano piatti e stoviglie nelle cucine di hotel, ristoranti e catering. Socaf propone modelli a cappottina e a cappottina doppia."] },
-      { h: "Acqua e detergenti", b: ["Il risultato del lavaggio dipende anche dall'acqua: con acqua dura la lavapiatti si abbina a un addolcitore o a un impianto a osmosi."] },
+      { h: "Acqua e detergenti", b: ["Per le macchine lavastoviglie professionali alimentate con acque dure e molto dure ci sono detergenti specifici e un brillantante che lascia le stoviglie prive di aloni e macchie d'acqua. Per quelle alimentate con acque trattate con sistemi di filtrazione, decarbonatatori, addolcitori a sale e impianti a osmosi inversa ci sono un detergente specifico e, per il ciclo di risciacquo, un additivo."] },
       { h: "Dove si usano", b: ["Si usano nel settore Ho.Re.Ca. (hotel, ristoranti, bar) e nell'industria alimentare."] }
     ],
     faq: [
@@ -1191,7 +1190,7 @@ window.SOCAF_TESTI_PAGINE = {
     intro: "Le lavastoviglie a traino sono lavastoviglie professionali per la ristorazione. Socaf ne cura l'assistenza tecnica, con interventi rapidi, ricambi originali e piani di manutenzione programmata.",
     sezioni: [
       { h: "Cosa sono", b: [{ giallo: "Su socaf.it non c'è un testo per « Cosa sono »: da scrivere con Socaf." }] },
-      { h: "Acqua e detergenti", b: ["Il risultato del lavaggio dipende anche dall'acqua: con acqua dura la lavastoviglie si abbina a un addolcitore o a un impianto a osmosi."] },
+      { h: "Acqua e detergenti", b: ["Per le macchine lavastoviglie professionali alimentate con acque dure e molto dure ci sono detergenti specifici e un brillantante che lascia le stoviglie prive di aloni e macchie d'acqua. Per quelle alimentate con acque trattate con sistemi di filtrazione, decarbonatatori, addolcitori a sale e impianti a osmosi inversa ci sono un detergente specifico e, per il ciclo di risciacquo, un additivo."] },
       { h: "Dove si usano", b: [{ giallo: "Su socaf.it non c'è un testo per « Dove si usano »: da scrivere con Socaf." }] }
     ],
     faq: [
@@ -1210,7 +1209,7 @@ window.SOCAF_TESTI_PAGINE = {
   "/lavastoviglie/trattamento-acqua/": {
     sezioni: [
       { h: "Cosa sono", b: ["Sistemi di filtrazione, decarbonatatori, addolcitori a sale e impianti a osmosi inversa trattano l'acqua che alimenta le lavastoviglie professionali."] },
-      { h: "Quale sistema", b: ["Il sistema si sceglie in base alla durezza dell'acqua e alla macchina da alimentare. Filtri e decarbonatatori trattano l'acqua in ingresso; gli addolcitori a sale, anche a doppia vasca, ne riducono la durezza; gli impianti a osmosi inversa sono dedicati a lavastoviglie e lavabicchieri."] },
+      { h: "Quale sistema", b: [{ giallo: "Su socaf.it e nelle altre fonti non c'è un testo per « Quale sistema »: da scrivere con Socaf." }] },
       { h: "Dove si usano", b: ["Trattano l'acqua di lavastoviglie e lavabicchieri professionali, anche nell'industria alimentare."] }
     ],
     faq: [
@@ -1256,13 +1255,16 @@ window.SOCAF_TESTI_PAGINE = {
     ritocchi: [
       ["SPAN","Retail",0,["Ho.Re.Ca."],0]
     ],
-    intro: "Socaf è partner tecnico delle lavanderie industriali: fornisce lavatrici, lavacentrifughe ed essiccatoi professionali, in vendita e a noleggio, con attrezzature e prodotti, installa gli impianti e fa assistenza sulle macchine presso i clienti.",
+    intro: "Socaf è partner di lavanderie, case di riposo, imprese e molto altro. Fornisce lavatrici, lavacentrifughe ed essiccatoi professionali in vendita e a noleggio. Grazie alla sua esperienza Socaf installa centraline di dosaggio per la detergenza e crea programmi personalizzabili su misura per i propri clienti.",
     piuRichieste: { giallo: "Le lavatrici più richieste" },
     sezioni: [
-      { h: "Cosa sono", b: ["Le lavatrici professionali lavano i tessuti in profondità, con un'azione delicata, e rimuovono le macchie più ostinate. Gli essiccatoi uniscono efficienza energetica e prestazioni: riducono i tempi di asciugatura e le pieghe sui capi."] },
+      { h: "Cosa sono", b: ["Sono macchine ad alta resistenza progettate per cicli di lavaggio intensivi e continuativi, molto più pesanti e capienti rispetto a quelle domestiche."] },
       { h: "Consulenza", b: ["Con Socaf non scegli mai da solo: un consulente valuta con te la lavatrice giusta per la tua attività e per le tue esigenze."] },
       { h: "Per quali ambienti", b: ["Lavatrici ed essiccatoi professionali si usano nelle lavanderie industriali, nel settore Ho.Re.Ca. (hotel, ristoranti e catering) e negli ambienti sanitari."] },
-      { h: "Consumi e costi", b: ["Per il settore Ho.Re.Ca. Socaf offre una consulenza continua per ottimizzare i processi di lavaggio, ridurre i costi operativi e migliorare l'efficienza energetica."] }
+      { h: "Consumi e costi", b: ["Per ogni settore Socaf offre una consulenza continua per ottimizzare i processi di lavaggio, ridurre i costi operativi e migliorare l'efficienza energetica."] },
+      /* 21/12/2026 (CLIENTE, REWORK SITO 4, «Potremmo aggiungere»): due linguette nuove, testi del cliente identici; occupano i due posti di « Tipi a confronto » e « Manutenzione » */
+      { h: "Come si svolge il processo di acquisto e installazione di una lavatrice?", tab: "Acquisto e installazione", b: ["Il processo inizia con un sopralluogo per analizzare gli ambienti e valutare la tipologia e la quantità di tessuti da lavare. Sulla base di queste informazioni, Socaf individua la macchina più adatta alle esigenze del cliente. Seguono l'installazione della lavatrice e della centralina di dosaggio, la programmazione dei cicli di lavaggio e il collaudo finale."] },
+      { h: "Come funziona la centralina di dosaggio dei detergenti?", tab: "Centralina di dosaggio", b: ["Socaf installa una centralina di dosaggio in comodato d'uso, collegata alla lavatrice, con le taniche dei detergenti posizionate dietro la macchina. Il sistema viene programmato per prelevare automaticamente i prodotti necessari, nelle quantità corrette e nei momenti previsti dal ciclo di lavaggio. La centralina è programmabile da remoto e non richiede manutenzione. Anche le lavatrici possono essere collegate da remoto."] }
     ],
     faq: [
       ["Come si sceglie la dimensione giusta?", "Dipende dai volumi di lavaggio. Con Socaf non scegli mai da solo: un consulente valuta con te la lavatrice giusta per la tua attività e per le tue esigenze."],
@@ -1313,7 +1315,7 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/lavatrici/fx/": {
-    intro: "Le lavatrici professionali FX integrano il sistema EcoPower, che ottimizza l'uso di acqua ed energia. Alcuni modelli hanno cicli programmabili e centrifuga ad alta velocità.",
+    intro: "Le lavatrici professionali Socaf ottimizzano l'uso dell'acqua ed energia. Alcuni modelli hanno cicli programmabili e centrifuga ad alta velocità.",
     approfondimento: "Come si sceglie una lavatrice professionale FX",
     sezioni: [
       { h: "Cosa sono", b: ["Sono lavatrici centrifughe professionali; alcuni modelli hanno tamburo in acciaio inox e centrifuga ad alta velocità, che riduce i tempi di asciugatura."] },
@@ -1347,8 +1349,8 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/lavatrici/lavacentrifughe/": {
-    intro: "Le lavacentrifughe professionali Socaf lavano e centrifugano la biancheria.",
-    approfondimento: "Come si sceglie una lavacentrifuga professionale",
+    intro: "Le lavacentrifughe industriali Socaf ottimizzano l'uso dell'acqua ed energia. Alcuni modelli hanno cicli programmabili e centrifuga ad alta velocità.",
+    approfondimento: "Come si sceglie una lavacentrifuga industriale",
     sezioni: [
       { h: "Cosa sono", b: ["Sono lavatrici centrifughe industriali: ottimizzano l'uso di acqua, energia e prodotti chimici e si programmano in modo semplice."] },
       { h: "Come si scelgono", b: ["Con Socaf non scegli mai da solo: un consulente valuta con te la lavacentrifuga giusta per la tua attività e per le tue esigenze."] },
@@ -1645,11 +1647,11 @@ window.SOCAF_TESTI_PAGINE = {
     piuRichieste: { giallo: "I robot più richiesti" },
     approfondimento: "Vantaggi dei robot per la pulizia industriale",
     sezioni: [
-      { h: "Perché un robot", b: ["I robot Socaf portano in azienda tre vantaggi: più tecnologia, più tempo per le attività strategiche e più prestigio per l'immagine aziendale.", "Nelle aziende manifatturiere e nelle imprese di servizi la pulizia robotizzata riduce i margini di errore e si svolge anche quando il personale non è presente, senza interrompere la produzione."] },
-      { h: "Attività strategiche", b: ["Il robot spazzatrice pulisce oltre 40.000 m² in una notte e riduce il lavoro manuale.", "Molte aziende riducono i costi non legati direttamente alla produzione: affidare ai robot la pulizia degli ambienti permette al personale di dedicarsi ad attività più remunerative."] },
-      { h: "Immagine e impieghi", b: ["Le soluzioni robotiche aumentano il valore di innovazione e l'immagine dell'azienda.", "I robot lavapavimenti e spazzatrici Socaf offrono vantaggi in termini di tempo, costi e sicurezza. Sono indicati dove si pulisce di frequente e il traffico pedonale è alto: ospedali, industrie, logistica, scuole e istituti, aeroporti, retail e centri commerciali."] },
-      { h: "Programmazione e sicurezza", b: ["La programmazione è facile e intuitiva e si fa direttamente a bordo macchina. L'utilizzo è duplice, automatico o manuale, e si regolano tutti i parametri di pulizia, tra cui pressione e rotazione delle spazzole, quantità d'acqua e velocità di avanzamento.", "Il riciclo dell'acqua ne riduce il consumo e l'interconnessione con i sistemi di fabbrica permette di ricevere input da remoto, secondo i criteri dell'industria 4.0.", "Gli ECOBOT si muovono in piena sicurezza, senza rischio di urtare mezzi o persone."] },
-      { h: "PHANTAS all-in-one", b: ["PHANTAS è un robot lavapavimenti all-in-one per ambienti da 400 a 700 m², con 4 modalità di pulizia. Riconosce pavimenti, ostacoli e macchie di sporco e torna da solo alla base di ricarica."] },
+      { h: "Perché un robot", b: ["In ottica 4.0 i robot Socaf dimostrano l'interesse per l'innovazione tecnologica. Inoltre, per chi si affaccia sul mercato della pulizia con macchine nuove, i vantaggi fiscali sono sempre più una realtà di cui approfittare.", "Sia per aziende manifatturiere che per imprese di servizi, la pulizia robotizzata diventa più veloce e più precisa: riduce i margini di errore e si può effettuare in orari in cui il personale non è presente, senza interrompere la fase produttiva."] },
+      { h: "Attività strategiche", b: ["I robot hanno assunto un ruolo sempre più attivo nelle fasi dei processi produttivi o di movimentazione. Molti clienti hanno compreso che i costi non direttamente legati alla produzione vanno ridotti: affidare ai robot la pulizia degli ambienti permette alla forza lavoro di dedicarsi ad attività più remunerative."] },
+      { h: "Immagine e impieghi", b: ["Utilizzare soluzioni robotiche consente di aumentare il valore di innovazione e l'immagine dell'azienda. Alcuni clienti sono alla ricerca di soluzioni di lavaggio che consentano anche di veicolare messaggi a chi le guarda muoversi.", "Tra le macchine presenti nel parco Socaf ci sono gli ECOBOT lavapavimenti: adatti a molteplici applicazioni, offrono vantaggi in termini di tempo, denaro e sicurezza. Sono ideali dove è necessario pulire frequentemente, in spazi e superfici maggiori di 1.000 m² e dove il traffico pedonale è alto: ospedali, industrie, logistiche, scuole e istituti, aeroporti, retail, centri commerciali."] },
+      { h: "Programmazione e sicurezza", b: ["La programmazione è facile e intuitiva e si fa direttamente a bordo macchina. L'utilizzo è duplice, automatico o manuale, e si regolano tutti i parametri di pulizia, tra cui pressione e rotazione delle spazzole, quantità d'acqua e velocità di avanzamento.", "Il riciclo dell'acqua ne riduce il consumo e l'interconnessione con i sistemi di fabbrica permette di ricevere input da remoto, secondo i criteri dell'industria 4.0.", "Gli ECOBOT sono la soluzione ideale per le aree ad alto traffico pedonale, perché si muovono in piena sicurezza, senza rischio di urtare mezzi o persone."] },
+      { h: "PHANTAS all-in-one", b: ["PHANTAS è il robot lavapavimenti all-in-one con 4 modalità di pulizia."] },
       { h: "Robot lavapavimenti PHANTAS all-in-one", b: ["Phantas è un robot agile e dal design compatto: pulisce in spazi stretti, in punti difficili da raggiungere e lungo i bordi.", "Con la tecnologia \"deep learning\" identifica i tipi di pavimento e riconosce gli ostacoli lungo il percorso. La funzione \"spot cleaning\" rileva in autonomia le macchie di sporco.", "Con workstation e IoT l'intervento umano si riduce al minimo."] }
     ],
     faq: [
@@ -1667,14 +1669,14 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/robot/robot-lavapavimenti/": {
     briciola: "Robot lavapavimenti",
-    intro: "I robot lavapavimenti Socaf lavorano in ambienti trafficati grazie ai sensori; l'ultima generazione anche su pavimenti molto sporchi.",
+    intro: "Socaf propone una gamma di robot lavapavimenti efficaci e sicuri, che possono operare in ambienti trafficati grazie alla loro tecnologia dotata di sensori. L'ultima generazione ha migliorato le performance di lavaggio, rendendo la macchina utilizzabile anche su pavimenti molto sporchi: i nuovi robot sono perciò utili anche per la pulizia di superfici industriali e di produzione.",
     h2: "I robot lavapavimenti",
     approfondimento: "Come si sceglie un robot lavapavimenti professionale",
     sezioni: [
-      { h: "Cosa sono", b: ["I robot lavapavimenti sono lavasciuga autonome: lavano i pavimenti da sole, senza un operatore alla guida, e grazie ai sensori si muovono in sicurezza anche negli ambienti trafficati. L'ultima generazione pulisce anche i pavimenti molto sporchi ed è adatta alle superfici industriali e di produzione.", "Negli ultimi anni Socaf li ha aggiunti al proprio parco macchine."] },
-      { h: "Vantaggi", b: ["Il primo vantaggio è il tempo: il robot pulisce mentre il personale si dedica ad altre attività e il lavoro si pianifica in anticipo. La pulizia si programma anche negli orari in cui l'azienda è chiusa, senza fermare la produzione, ed elimina la fatica del lavaggio manuale. Il robot mantiene lo stesso livello di pulizia in spazi molto ampi, anche con ingombri e ostacoli. Su alcuni modelli il sistema di riciclo filtra e riusa l'acqua: con un uso quotidiano si risparmiano fino a 6.000 litri d'acqua al mese."] },
+      { h: "Cosa sono", b: ["Autonomi e veloci, i robot lavapavimenti svolgono una pulizia sempre di qualità con il vantaggio di bastare a se stessi: non hanno bisogno di guida e forza umana per agire, sanno cosa fare e come farlo.", "Negli ultimi anni Socaf ha completato il proprio parco macchine con nuove lavapavimenti robotizzate."] },
+      { h: "Vantaggi", b: ["I robot lavapavimenti sanno raggiungere ottimi risultati lavorando in spazi molto ampi, anche in presenza di ingombri e impedimenti. Affidarsi a una pulizia robotizzata fa risparmiare tempo: poter fare più attività nello stesso momento consente di pianificare le azioni e raggiungere la meta in tempi molto più brevi. Inoltre, se la lavapavimenti accorciava i tempi di lavoro, il robot elimina anche la fatica della pulizia fatta con il mop."] },
       { h: "Dove si usano", b: ["I modelli per le grandi superfici lavorano su aree oltre i 1.000 m², pulite spesso e con molto traffico pedonale: ospedali, industrie, logistica, scuole, aeroporti, retail e centri commerciali. I modelli compatti puliscono ambienti piccoli e medi, anche negli spazi ristretti e lungo i bordi."] },
-      { h: "Differenze tra modelli", b: ["I modelli si differenziano per dimensioni, larghezza di lavoro e capacità dei serbatoi: i più compatti sono pensati per gli spazi ristretti, i più grandi per l'uso industriale. Con Socaf non scegli mai da solo: un consulente valuta con te il robot giusto per la tua attività e per le tue esigenze."] },
+      { h: "Differenze tra modelli", b: ["Esistono robot lavapavimenti di diverse categorie, proprio per soddisfare le esigenze di tutti: dai più «piccoli» ai più robusti, raggiungono lo stesso livello di pulizia e quindi di sicurezza. Con Socaf non scegli mai da solo: un consulente valuta con te il robot giusto per la tua attività e per le tue esigenze."] },
       { h: "Manutenzione", b: ["Con la manutenzione programmata Socaf, un tecnico viene in azienda nel giorno programmato e verifica tutte le funzioni del robot. PHANTAS si collega da solo a una piattaforma cloud, che gli invia gli aggiornamenti software e ne fa la diagnostica da remoto."] }
     ],
     faq: [
@@ -1707,13 +1709,13 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/robot/robot-spazzatrici/": {
     briciola: "Robot spazzatrici",
-    intro: "I robot spazzatrici Socaf spazzano e aspirano da soli le grandi superfici industriali: magazzini, fabbriche e grandi strutture.",
+    intro: "Le necessità di pulizia e spazzamento degli ambienti di lavoro stanno evolvendo e con esse Socaf propone macchinari adatti al tempo che stiamo vivendo. Le spazzatrici autonome di Socaf sono sicure, efficienti ed ecologiche: la gamma può soddisfare tutte le esigenze di cleaning.",
     h2: "I robot spazzatrici",
     approfondimento: "Come si sceglie un robot spazzatrice industriale",
     sezioni: [
-      { h: "Cosa sono", b: ["I robot spazzatrici sono macchine professionali automatiche, adatte alla pulizia di pavimenti di grandi superfici commerciali e industriali.", "Le necessità di pulizia, igienizzazione e spazzamento degli ambienti di lavoro evolvono: per questo Socaf ha introdotto macchinari robotizzati nella sua fornitura.", "Lavorano da soli, senza bisogno dell'intervento umano, e riducono i costi di manodopera. Si programmano dall'ampio display integrato con una semplice applicazione software, senza alcun supporto esterno.", "Sono adatti sia alle pavimentazioni dure sia a moquette e tessuti.", ""] },
-      { h: "Come si scelgono", b: ["Socaf valuta l'area, il tipo e la quantità di sporco e il tempo di utilizzo, poi conferma la scelta con un sopralluogo e un test in azienda. Con Socaf non scegli mai da solo: un consulente valuta con te il robot spazzatrice giusto per la tua attività e per le tue esigenze."] },
-      { h: "Dove si usano", b: ["Si usano in magazzini, fabbriche e strutture di grandi dimensioni. La BEETLE lavora anche con scarsa illuminazione, in aree con attività frequenti e in vasti spazi aperti."] }
+      { h: "Cosa sono", b: ["I robot spazzatrici sono macchine professionali automatiche, particolarmente adatte alla pulizia di pavimenti di grandi superfici commerciali e industriali.", "Sono in grado di operare in solitudine, senza bisogno dell'intervento umano. Grazie alla loro completa autonomia riducono i costi di manodopera necessari con una pulizia di tipo tradizionale e prevedono un consumo ridotto di acqua e detersivi. Le macchine, aspiranti e spazzanti, si programmano dall'ampio display integrato con una semplice applicazione software, facile da gestire e ispezionare, senza alcun supporto esterno.", "Sono adatti alla pulizia di pavimenti di grandi superfici, sia nel caso di pavimentazioni dure sia nel caso di moquette o tessuti."] },
+      { h: "Come si scelgono", b: [{ giallo: "Su socaf.it non c'è un testo per « Come si scelgono »: da scrivere con Socaf." }, "Con Socaf non scegli mai da solo: un consulente valuta con te il robot spazzatrice giusto per la tua attività e per le tue esigenze."] },
+      { h: "Dove si usano", b: ["Oltre che nelle grandi superfici commerciali e industriali, i robot spazzatrici sono la soluzione in ambienti come hotel, uffici, ospedali, case di riposo, scuole e istituti, tribunali ed edifici pubblici, mense o negozi della grande distribuzione."] }
     ],
     faq: [
       ["Quanto dura la batteria?", "Da 4 a 8 ore con una carica. Il robot spazzatrice ha una batteria LFP e una docking station per la ricarica autonoma, che gli permette di lavorare 24 ore su 24, 7 giorni su 7."],
@@ -2037,12 +2039,12 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/spazzatrici/spazzatrici-uomo-terra/": {
-    intro: "Le spazzatrici uomo a terra di Socaf, a batteria, benzina o diesel, sono pensate per la pulizia giornaliera di superfici medio-piccole interne ed esterne, per risparmiare tempo e fatica. Con Socaf non scegli mai da solo: un consulente valuta con te la spazzatrice giusta per la tua attività e per le tue esigenze.",
+    intro: "Le spazzatrici uomo a terra di Socaf, a batteria, benzina o diesel, sono pensate per la pulizia giornaliera di superfici di dimensioni medio-piccole, interne ed esterne, in modo da risparmiare tempo e forze. Con Socaf non scegli mai da solo: un consulente valuta con te la spazzatrice giusta per la tua attività e per le tue esigenze.",
     approfondimento: "Come si sceglie una spazzatrice uomo a terra",
     sezioni: [
-      { h: "Cosa sono", b: ["Manuali o elettriche, raccolgono polveri e detriti con una spazzola centrale e una laterale; un filtro a pannello trattiene le polveri sottili.", "La scelta parte dalla superficie: la versione manuale è indicata per spazi piccoli e medi, i modelli elettrici per ambienti medi e medio‑grandi."] },
-      { h: "Perché sceglierle", b: ["Le spazzatrici manuali permettono di spazzare riducendo al minimo gli sforzi e perfezionando il risultato finale. Le spazzatrici uomo a terra Socaf sono facili da manovrare e silenziose. Si differenziano per i rifiuti che raccolgono, dalla carta alle foglie e ai detriti da strada fino ai rifiuti meccanici, e per la superficie da spazzare.", ""] },
-      { h: "Uso e spazzole", b: ["Per peso e dimensioni la spazzatrice manuale è detta anche «a spinta»: si direziona con facilità e pulisce anche gli spazi più difficili. Usarla è facile e richiede poco impegno fisico. Per l'efficacia della pulizia conta soprattutto la qualità delle spazzole: si sceglie tra fibra naturale, polipropilene e acciaio, e per i pavimenti più levigati vanno bene spazzole delicate."] }
+      { h: "Cosa sono", b: ["Socaf ha pensato a diverse soluzioni per offrire una gamma di spazzatrici uomo a terra per la pulizia professionale: spazzatrici manuali alimentate a batteria, a benzina o a diesel."] },
+      { h: "Perché sceglierle", b: ["Il grande valore aggiunto delle spazzatrici manuali è che permettono di spazzare minimizzando gli sforzi e perfezionando il risultato finale. Le spazzatrici uomo a terra Socaf sono facilmente manovrabili e silenziose. Si differenziano per la tipologia di rifiuti che raccolgono, dalla carta alle foglie e ai detriti da strada fino ai rifiuti meccanici, per i quali esistono modelli specializzati, e si distinguono anche per la metratura della superficie da spazzare. Ogni spazzatrice uomo a terra Socaf si rivela così ottimale per una particolare esigenza."] },
+      { h: "Uso e spazzole", b: ["Una spazzatrice manuale ha peso e dimensioni tali da poter essere definita anche «a spinta». Questo consente di direzionarla in modo eccellente, spazzando e pulendo anche gli spazi più difficili. Per un operatore lavorare con una spazzatrice a spinta è facile e non richiede molto impegno fisico: grazie alla potenza del suo motore basta una minima forza esterna. Ciò che conta di più per l'efficacia della pulizia è la qualità delle spazzole."] }
     ],
     faq: [
       ["Quanto dura la batteria?", "Dipende dal modello: la spazzatrice manuale lavora senza batteria, mentre i modelli elettrici funzionano a batteria."],
@@ -2168,7 +2170,9 @@ window.SOCAF_TESTI_PAGINE = {
       /* 17/12/2026 (CLIENTE, file « Risposte domande frequenti », riga 19) */
       { h: "Quando conviene", b: ["La spazzatrice usata conviene soprattutto per il risparmio: una macchina ricondizionata è garantita e costa meno di una nuova.", "È adatta anche a chi non ha mai avuto una spazzatrice e vuole acquistarne una spendendo meno."] },
       /* 17/12/2026 (CLIENTE, riga 21): tolta la linguetta « Usato o noleggio » (criteri per scegliere tra usato, noleggio e nuovo) */
-      { h: "Come sceglierla", b: ["Tipologia: uomo a terra per la pulizia giornaliera di superfici medio-piccole, uomo a bordo per aree interne ed esterne, stradali per strade e spazi pubblici.", ["Pavimento e area: la spazzatrice deve essere adatta al tipo di pavimento (cemento, piastrelle, asfalto o altro). Le dimensioni dell'area da pulire influenzano la larghezza di lavoro.", "Raccolta: su aree molto grandi o molto sporche, una capacità di raccolta maggiore riduce la frequenza di svuotamento.", "Alimentazione: nei modelli a batteria l'autonomia deve coprire l'intera area senza ricariche frequenti. Esistono anche modelli elettrici, a benzina o diesel.", "Spazzole e filtri: le spazzole devono essere adatte al tipo di pavimento; i filtri trattengono le particelle di polvere.", "Guida: la spazzatrice deve essere facile da guidare, con regolazioni di altezza, sterzata agevole e comandi intuitivi.", ""], ""] }
+      { h: "Come sceglierla", b: ["Tipologia: uomo a terra per la pulizia giornaliera di superfici medio-piccole, uomo a bordo per aree interne ed esterne, stradali per strade e spazi pubblici.", ["Pavimento e area: la spazzatrice deve essere adatta al tipo di pavimento (cemento, piastrelle, asfalto o altro). Le dimensioni dell'area da pulire influenzano la larghezza di lavoro.", "Raccolta: su aree molto grandi o molto sporche, una capacità di raccolta maggiore riduce la frequenza di svuotamento.", "Alimentazione: nei modelli a batteria l'autonomia deve coprire l'intera area senza ricariche frequenti. Esistono anche modelli elettrici, a benzina o diesel.", "Spazzole e filtri: le spazzole devono essere adatte al tipo di pavimento; i filtri trattengono le particelle di polvere.", "Guida: la spazzatrice deve essere facile da guidare, con regolazioni di altezza, sterzata agevole e comandi intuitivi.", ""], ""] },
+      /* 21/12/2026 (CLIENTE, file « Risposte domande frequenti », riga 20, nota « chiedere ad Antonio »: conferma attesa) + socaf.it/servizi/usato/ e /usato/spazzatrici-usate/ */
+      { h: "Controlli sull'usato", b: ["Prima di entrare nell'usato Socaf, ogni spazzatrice viene controllata e ricondizionata in tutte le sue parti. Si verificano spazzole, filtri, batteria, tubi, flap e lamine; i materiali di consumo, come spazzole e lamine, vengono sostituiti se serve.", "La parte meccanica viene ripristinata in tutte le sue funzionalità, come su una macchina nuova. In molti casi la spazzatrice viene ripristinata anche nell'aspetto: le parti in acciaio e i serbatoi, al bisogno, vengono riverniciati."] }
     ],
     faq: [
       ["Come trovo la spazzatrice usata adatta alla mia attività?", "Con Socaf non scegli mai da solo: un consulente valuta con te la spazzatrice usata giusta per la tua attività e per le tue esigenze."],
