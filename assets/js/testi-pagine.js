@@ -600,7 +600,7 @@ window.SOCAF_TESTI_PAGINE = {
     paginaModulo: "Acconsento a che i miei dati personali vengano utilizzati in accordo con la privacy e cookie policy. *",
   },
   "/idropulitrici/": {
-    piuRichieste: { giallo: "Le idropulitrici più richieste" },
+    piuRichieste: "Le idropulitrici più richieste",
     usatoTesto: "Le idropulitrici usate Socaf sono controllate, ricondizionate in ogni parte e in pronta consegna.",
     faq: [
       ["Come si sceglie la dimensione giusta?", "Dipende dalla superficie e dalle ore di utilizzo previste: si va da modelli pensati per un utilizzo fino a 3 ore a modelli per oltre 8 ore. Superfici ampie e turni lunghi richiedono macchine più grandi; per scegliere, il dato da confrontare è per quante ore deve lavorare la macchina."],
@@ -824,17 +824,18 @@ window.SOCAF_TESTI_PAGINE = {
   },
   "/lavapavimenti/": {
     intro: "Le lavapavimenti industriali Socaf sono macchine professionali progettate per l'uso su piccole e grandi superfici, come magazzini, fabbriche, centri commerciali e altri ambienti industriali. Sono silenziose, efficaci e veloci: aspirano i liquidi e lasciano il pavimento asciutto, lucido e pulito in una sola passata. Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti giusta per la tua attività e per le tue esigenze.",
-    piuRichieste: { giallo: "Le lavapavimenti più richieste" },
+    piuRichieste: "Le lavapavimenti più richieste",
     usatoTesto: "Prima di far parte del parco usato, le lavapavimenti vengono ricondizionate in tutte le loro parti.",
     /* 17/12/2026 (CLIENTE, file « Risposte domande frequenti », sezione LAVAPAVIMENTI): prime cinque domande e risposte IDENTICHE al file (Sara).
        Corretti solo errori di battitura: « quetsa » → « questa », « quan to » → « quanto », « un automobile » → « un'automobile », « realta » → « realtà »;
+       22/12/2026 (copy): le cinque risposte sono state sistemate nella forma, quinta domanda senza « usata »;
        aggiunti il punto di domanda e la maiuscola iniziale. Tenute « Batteria o cavo » e « Prodotti chimici », che nel file non ci sono. */
     faq: [
-      ["Come si sceglie la dimensione giusta?", "Valutare la superficie da lavare realmente (non superficie del capannone, ma superficie realmente da lavare), il numero di volte settimanali e confrontarlo con la produttività oraria dei vari modelli"],
-      ["Si possono usare anche all'esterno?", "Tendenzialmente no. Non si possono usare sull'asfalto. In realtà la regola non la fa lo spazio aperto o chiuso ma il tipo di pavimento"],
-      ["Quanto costa una macchina professionale?", "Da 2.000€ a 50.000€. Rispondere a questa domanda è molto difficile, sarebbe come chiedere quanto costa un'automobile. Il prezzo varia in base alle esigenze, per questo facciamo consulenza"],
-      ["Che assistenza è compresa?", "Vendita ha garanzia 12 mesi. Nel contratto di full rent è compreso tutto"],
-      ["Conviene comprarla, noleggiarla o prenderla usata?", "Indipendentemente che sia nuova o usata. La domanda è se noleggiarla o comprarla"],
+      ["Come si sceglie la dimensione giusta?", "Si valuta la superficie da lavare realmente, che è diversa da quella del capannone, e quante volte a settimana va lavata. Poi si confrontano questi dati con la produttività oraria dei vari modelli."],
+      ["Si possono usare anche all'esterno?", "Tendenzialmente no, e mai sull'asfalto. Conta il tipo di pavimento, sia all'aperto sia al chiuso."],
+      ["Quanto costa una macchina professionale?", "Da 2.000 € a 50.000 €. Il prezzo varia in base alle esigenze: per questo Socaf offre una consulenza."],
+      ["Che assistenza è compresa?", "Sulla vendita c'è una garanzia di 12 mesi. Nel contratto Full Rent è compreso tutto."],
+      ["Conviene comprarla o noleggiarla?", "La scelta è tra acquisto e noleggio, che la macchina sia nuova o usata. L'acquisto conviene a chi ha una necessità costante di pulizia, il noleggio a chi ne ha bisogno per periodi limitati o preferisce evitare l'onere di manutenzione e riparazioni. Il noleggio è a breve termine, da 1 giorno a 6 mesi, o a lungo termine, da 24 a 60 mesi. Un consulente valuta con te la formula giusta per la tua attività."],
       ["Batteria o cavo elettrico?", "Dipende da dove lavori. A batteria la lavapavimenti lavora per diverse ore senza cavo né prese ed è adatta agli spazi estesi. A cavo è collegata alla rete elettrica e ha un'alimentazione continua per i lavori prolungati vicino a una presa."],
       ["Quali prodotti chimici si usano?", "Si usano detergenti specifici per lavapavimenti, tra cui alcalini e acidi, sgrassanti e disinfettanti, secondo le istruzioni del produttore e le normative di sicurezza. Nel catalogo Socaf ci sono sgrassanti alcalini e disincrostanti acidi adatti alla lavasciuga."]
     ],
@@ -1012,12 +1013,12 @@ window.SOCAF_TESTI_PAGINE = {
     ],
   },
   "/lavapavimenti/lavapavimenti-uomo-terra/": {
-    intro: "Le lavapavimenti uomo a terra di Socaf sono la soluzione perfetta per la pulizia di superfici di media dimensione ad alto tasso di frequentazione. Le lavapavimenti uomo a terra sono ideali per la pulizia di interni ed esterni di hotel, ristoranti e scuole.",
+    intro: "Le lavapavimenti uomo a terra di Socaf sono la soluzione perfetta per la pulizia di superfici di media dimensione ad alto tasso di frequentazione. Le lavapavimenti uomo a terra sono ideali per la pulizia di hotel, ristoranti e scuole.",
     approfondimento: "Struttura e caratteristiche delle lavapavimenti uomo a terra",
     sezioni: [
       { h: "Vantaggi", b: ["Sono affidabili ed efficienti grazie alle componenti scelte, durano nel tempo e sono ideali per affrontare lavori gravosi con un alto livello di produttività.", "Sono macchine tecnologiche che si distinguono per la ricerca delle massime prestazioni e per la riduzione ai minimi livelli di manutenzione e costi di esercizio."] },
       { h: "Struttura e sicurezza", b: ["Una delle caratteristiche più importanti delle lavapavimenti uomo a terra è la manovrabilità: la distribuzione dei pesi è studiata per un ottimo bilanciamento, che rende il lavaggio leggero anche a serbatoio pieno. Le quattro ruote aiutano lo scivolamento della struttura portante, interamente realizzata in polietilene antiurto nella maggior parte dei modelli.", "Altro aspetto importante è la sicurezza: per l'incolumità di chi le manovra e degli oggetti presenti negli ambienti, sono prive di spigoli vivi e di parti in metallo fisse.", "Erogano acqua e detergente grazie a un'elettrovalvola che comanda il flusso ed evita sprechi. La soluzione è erogata al centro della spazzola, per uniformare la distribuzione dell'acqua su tutta la superficie di lavaggio.", "", ""] },
-      { h: "Dove si usano", b: ["Sono ideali per la pulizia di interni ed esterni di hotel, ristoranti e scuole, su superfici di media dimensione ad alto tasso di frequentazione."] },
+      { h: "Dove si usano", b: ["Sono ideali per la pulizia di hotel, ristoranti e scuole, su superfici di media dimensione ad alto tasso di frequentazione."] },
       { h: "Differenze tra modelli", b: ["I modelli cambiano per larghezza di lavoro, numero di spazzole, tipo di batteria (ad acido, AGM o agli ioni di litio) e dotazioni. Con Socaf non scegli mai da solo: un consulente valuta con te la lavapavimenti giusta per la tua attività e per le tue esigenze."] },
       { h: "Manutenzione", b: ["Il filtro è lavabile; su LA 430-30 e LA 500-30 l'allestimento semplice facilita la manutenzione. Con la manutenzione programmata Socaf un tecnico viene in azienda nei giorni concordati e verifica tutte le funzioni della macchina."] }
     ],
@@ -1056,32 +1057,32 @@ window.SOCAF_TESTI_PAGINE = {
       ["SPAN","Retail",0,["Ho.Re.Ca."],0],
       ["P","A cappottina. Scheda in arrivo: contenuti da Socaf.",0,["A cappottina."],1]
     ],
-    piuRichieste: { giallo: "Le lavastoviglie più richieste" },
+    piuRichieste: "Le lavastoviglie più richieste",
     sezioni: [
       { h: "Cosa sono", b: ["Le lavastoviglie professionali lavano stoviglie, bicchieri e vetreria in hotel, ristoranti, bar e catering. La gamma comprende lavabicchieri, lavapiatti anche a cappottina, lavaoggetti, lavastoviglie a traino e i sistemi che trattano l'acqua in ingresso, come addolcitori e impianti a osmosi."] },
-      { h: "Come si scelgono", b: ["Si parte da che cosa si lava: bicchieri, piatti, vassoi o utensili. Contano poi l'altezza utile di passaggio, che nella serie AS arriva a 40 cm per vassoi e piatti pizza, e la durezza dell'acqua di rete, che incide sui dosaggi di detergente."] },
-      { h: "Tipi a confronto", b: ["Le lavapiatti della serie AS hanno un'altezza utile di passaggio fino a 40 cm, per lavare vassoi, piatti pizza e bicchieri alti. Alcune lavabicchieri hanno l'osmosi inversa integrata. I sistemi di trattamento acqua (filtrazione, decarbonatatori, addolcitori a sale e osmosi inversa) trattano l'acqua che alimenta la lavastoviglie."] },
+      { h: "Come si scelgono", b: ["Si parte da che cosa si lava: bicchieri, piatti, vassoi o utensili. Contano poi l'altezza utile di lavaggio e la durezza dell'acqua di rete, che incide sui dosaggi di detergente."] },
+      { h: "Tipi a confronto", b: ["Le lavapiatti della serie AS sono in acciaio inox: la carrozzeria a doppia parete le rende silenziose e termicamente isolate. Alcune lavabicchieri hanno l'osmosi inversa integrata. I sistemi di trattamento acqua (filtrazione, decarbonatatori, addolcitori a sale e osmosi inversa) trattano l'acqua che alimenta la lavastoviglie."] },
       { h: "Per quali ambienti", b: ["Le lavastoviglie professionali si usano nel settore Ho.Re.Ca. e nell'industria alimentare, anche in strutture con alti volumi di lavoro. Le lavabicchieri sono indicate per bar, caffetterie, gelaterie e piccola ristorazione."] },
-      { h: "Costi indicativi", b: ["[DA DEFINIRE CON SOCAF: fattori che incidono sul costo e formule disponibili, acquisto o noleggio]"] },
+      { h: "Costi indicativi", b: ["Il prezzo varia in base alle esigenze. Socaf vende le lavastoviglie e le noleggia a breve termine, da 1 giorno a 6 mesi, o a lungo termine, da 24 a 60 mesi. Con Socaf non scegli mai da solo: un consulente valuta con te la lavastoviglie giusta per la tua attività e per le tue esigenze."] },
       { h: "Manutenzione", b: ["Socaf offre piani di manutenzione programmata per lavastoviglie e lavabicchieri, per prevenire guasti, migliorare le prestazioni e ridurre i consumi energetici. In caso di guasto i tecnici intervengono in tempi rapidi, con ricambi originali e strumenti diagnostici."] }
     ],
     faq: [
       ["Che differenza c'è tra lavabicchieri e lavapiatti?", "La lavabicchieri è compatta, con un cestello pensato per bicchieri e tazze. Tra le lavapiatti ci sono modelli a cappottina con un'altezza di passaggio fino a 56 cm e versioni con PowerWash per pentole e oggetti ingombranti."],
       ["Serve un sistema di trattamento dell'acqua?", "Dipende dall'acqua della zona. L'acqua dura lascia patine su stoviglie, bicchieri e vetreria e richiede più detergente: addolcitori e impianti a osmosi la trattano prima che entri in lavastoviglie e lavabicchieri."],
-      ["Quanto costa una lavastoviglie professionale?", null],
+      ["Quanto costa una lavastoviglie professionale?", "Il prezzo varia in base alle esigenze: un consulente Socaf le valuta con te e ti prepara un preventivo personalizzato."],
       ["Le lavastoviglie professionali si noleggiano?", "Sì: come tutte le macchine Socaf, si noleggiano a breve termine, da 1 giorno a 6 mesi, o a lungo termine, da 24 a 60 mesi. Formazione all'uso e assistenza tecnica sono incluse in entrambe le formule; consegna e manutenzione nel lungo termine."],
       ["Che assistenza è compresa?", "Presso il tuo locale i tecnici Socaf installano lavastoviglie e lavabicchieri, ne curano la manutenzione e tarano i dosatori di detergente e brillantante. Formano gli operatori e garantiscono il pronto intervento entro 48 ore dalla chiamata."]
     ],
   },
   "/lavastoviglie/lavabicchieri/": {
     sezioni: [
-      { h: "Cosa sono", b: ["Le lavabicchieri sono lavastoviglie compatte per bicchieri e tazze, usate in bar, ristoranti, hotel e strutture con alti volumi di lavoro. Su alcuni modelli il cestello misura 400x300 mm, il risciacquo è a temperatura controllata e la filtrazione mantiene pulita l'acqua."] },
+      { h: "Cosa sono", b: ["Le lavabicchieri sono lavastoviglie compatte per bicchieri e tazze, usate in bar, ristoranti, hotel e strutture con alti volumi di lavoro. Su alcuni modelli il cestello misura 400 × 400 mm, il risciacquo è a temperatura controllata e la filtrazione mantiene pulita l'acqua."] },
       { h: "Acqua e detergenti", b: ["Per la lavabicchieri ci sono impianti a osmosi e addolcitori. Con acque dure si usano anche detergenti specifici, che evitano le patine su bicchieri e vetreria."] },
       { h: "Dove si usano", b: ["Si usano in bar, ristoranti, hotel e altre strutture di ristorazione."] }
     ],
     faq: [
       ["Che differenza c'è tra lavabicchieri e lavapiatti?", "La lavabicchieri è compatta, con un cestello pensato per bicchieri e tazze. La lavapiatti lava piatti e stoviglie nelle cucine professionali, anche con modelli a cappottina e a cappottina doppia."],
-      ["Quanti cesti lava in un'ora?", "Dipende dal modello: su alcuni modelli il ciclo di lavaggio da 120 secondi arriva a 30 cesti all'ora, con 2 litri d'acqua per ciclo."],
+      ["Quanti cesti lava in un'ora?", "Dipende dal modello e dal ciclo. AS40.30 lava fino a 40 cesti all'ora con il ciclo da 90 secondi e fino a 30 con quello da 120, con 2 litri d'acqua per ciclo."],
       ["Serve un addolcitore per l'acqua?", "Con acqua dura sì: l'addolcitore o l'impianto a osmosi trattano l'acqua prima che entri nella lavabicchieri."],
       ["Quali detergenti e brillantanti usare?", "Dipende dall'acqua: con acque dure e molto dure si usano detergenti specifici e un brillantante per il risciacquo, con acque trattate un additivo dedicato. Il dosaggio cresce con la durezza dell'acqua."],
       ["Chi installa la macchina e ne cura la manutenzione?", "I tecnici Socaf installano lavastoviglie e lavabicchieri presso il cliente, ne curano la manutenzione, anche programmata, e tarano i dosatori di detergente e brillantante."]
@@ -1107,7 +1108,7 @@ window.SOCAF_TESTI_PAGINE = {
     ],
     faq: [
       ["Che differenza c'è tra lavaoggetti e lavapiatti?", "La lavapiatti lava piatti, bicchieri e stoviglie. La lavaoggetti, o lavapentole, lava pentole, teglie e utensili, anche con sporco incrostato. Il dosaggio del detergente è più alto: con lo stesso prodotto, da 1,1 a 2 g/L contro 0,8-1,2 g/L, secondo la durezza dell'acqua."],
-      ["Quali oggetti si possono lavare?", null],
+      ["Quali oggetti si possono lavare?", "Pentole, teglie da forno, utensili, cassette, vassoi, contenitori, cesti e mattarelli. LP1 S5 PLUS accoglie vassoi EURONORM da 600 × 400 mm."],
       ["Serve l'ammollo prima del lavaggio?", "Con lo sporco incrostato o essiccato sì: 10 minuti in acqua calda, a 40-50 °C, con un detergente sgrassante a bassa schiuma, poi il lavaggio in lavaoggetti."],
       ["Quali detergenti usare con acque dure?", "Detergenti specifici per acque dure e molto dure, in polvere o liquidi, dosati con dosatori automatici nella vasca di lavaggio, a 45-60 °C. Il dosaggio cresce con la durezza dell'acqua."],
       ["Chi installa la macchina e ne cura la manutenzione?", "I tecnici Socaf installano impianti industriali per le cucine e fanno assistenza alle lavastoviglie presso il cliente, con piani di manutenzione programmata. I dosatori automatici dei detergenti vanno installati da personale tecnico qualificato."]
@@ -1134,8 +1135,7 @@ window.SOCAF_TESTI_PAGINE = {
   "/lavastoviglie/lavapiatti/": {
     /* toppe del copywriter: cercano questo testo esatto nella pagina; se non lo trovano la console avvisa */
     ritocchi: [
-      ["P","A cappottina. Scheda in arrivo: contenuti da Socaf.",0,["A cappottina."],1],
-      ["P","A cappottina doppia. Scheda in arrivo: contenuti da Socaf.",0,["A cappottina doppia."],1]
+      ["P","A cappottina. Scheda in arrivo: contenuti da Socaf.",0,["A cappottina."],1]
     ],
     sezioni: [
       { h: "Cosa sono", b: ["Le lavapiatti professionali lavano piatti e stoviglie nelle cucine di hotel, ristoranti e catering. Socaf propone modelli a cappottina e a cappottina doppia."] },
@@ -1144,8 +1144,8 @@ window.SOCAF_TESTI_PAGINE = {
     ],
     faq: [
       ["Quando conviene una lavapiatti a cappottina?", "Quando si lavano oggetti alti: ci sono modelli a cappottina progettati per elevate altezze di carico, disponibili anche con la funzione PowerWash per lavare pentole e oggetti ingombranti."],
-      ["Che cosa cambia tra cesto singolo e doppio?", null],
-      ["Quanti cesti lava in un'ora?", null],
+      ["Che cosa cambia tra cesto singolo e doppio?", "Cambiano i cesti lavati a ogni ciclo. UPSTER H500 lava un cesto e arriva a 40 cesti all'ora. M-ICLEAN HXL ne lava due insieme e, con il ciclo da 60 secondi, arriva a 120."],
+      ["Quanti cesti lava in un'ora?", "Dipende dal modello e dal programma: UPSTER U 500 e UPSTER H500 arrivano a 40 cesti all'ora, M-ICLEAN HXL a 120."],
       ["Quali detergenti e brillantanti servono?", "Dipende dall'acqua: con acque dure e molto dure si usano detergenti specifici e un brillantante per il risciacquo, con acque trattate un additivo dedicato. Il dosaggio cresce con la durezza dell'acqua."],
       ["Chi installa la macchina e regola i dosatori?", "I tecnici Socaf installano la macchina, tarano i sistemi di dosaggio del detergente e del brillantante e formano gli operatori. Socaf offre anche piani di manutenzione programmata."]
     ],
@@ -1189,14 +1189,14 @@ window.SOCAF_TESTI_PAGINE = {
   "/lavastoviglie/lavastoviglie-a-traino/": {
     intro: "Le lavastoviglie a traino sono lavastoviglie professionali per la ristorazione. Socaf ne cura l'assistenza tecnica, con interventi rapidi, ricambi originali e piani di manutenzione programmata.",
     sezioni: [
-      { h: "Cosa sono", b: [{ giallo: "Su socaf.it non c'è un testo per « Cosa sono »: da scrivere con Socaf." }] },
+      { h: "Cosa sono", b: ["Sono lavastoviglie con trasporto a cestelli. UPSTER K-M 280 lava fino a 210 cesti all'ora. La sua struttura è modulare e si progetta in base allo spazio disponibile."] },
       { h: "Acqua e detergenti", b: ["Per le macchine lavastoviglie professionali alimentate con acque dure e molto dure ci sono detergenti specifici e un brillantante che lascia le stoviglie prive di aloni e macchie d'acqua. Per quelle alimentate con acque trattate con sistemi di filtrazione, decarbonatatori, addolcitori a sale e impianti a osmosi inversa ci sono un detergente specifico e, per il ciclo di risciacquo, un additivo."] },
-      { h: "Dove si usano", b: [{ giallo: "Su socaf.it non c'è un testo per « Dove si usano »: da scrivere con Socaf." }] }
+      { h: "Dove si usano", b: ["Nelle cucine della ristorazione. La camera di lavaggio contiene anche utensili da cucina: contenitori Gastronorm, vassoi, recipienti e teglie da forno."] }
     ],
     faq: [
-      ["Come funziona una lavastoviglie a traino?", null],
+      ["Come funziona una lavastoviglie a traino?", "I cestelli attraversano la macchina, che li lava e li risciacqua. UPSTER K-M 280 lava fino a 210 cesti all'ora."],
       ["Per quanti coperti è indicata?", null],
-      ["Quanto spazio serve per installarla?", null],
+      ["Quanto spazio serve per installarla?", "UPSTER K-M 280 è lunga 2.350 mm. La struttura è modulare: la macchina si progetta in base allo spazio disponibile."],
       ["Quali detergenti e brillantanti usare?", "Dipende dall'acqua: con acque dure e molto dure si usano detergenti specifici e un brillantante per il risciacquo, con acque trattate un additivo dedicato. Il dosaggio cresce con la durezza dell'acqua."],
       ["Che assistenza è compresa?", "Con il noleggio, a breve e a lungo termine, l'assistenza tecnica è inclusa. Per i guasti i tecnici Socaf intervengono entro 48 ore dalla chiamata, con ricambi originali, e offrono piani di manutenzione programmata."]
     ],
@@ -1209,14 +1209,14 @@ window.SOCAF_TESTI_PAGINE = {
   "/lavastoviglie/trattamento-acqua/": {
     sezioni: [
       { h: "Cosa sono", b: ["Sistemi di filtrazione, decarbonatatori, addolcitori a sale e impianti a osmosi inversa trattano l'acqua che alimenta le lavastoviglie professionali."] },
-      { h: "Quale sistema", b: [{ giallo: "Su socaf.it e nelle altre fonti non c'è un testo per « Quale sistema »: da scrivere con Socaf." }] },
+      { h: "Quale sistema", b: ["Dipende dall'acqua. L'addolcitore toglie calcio e magnesio dall'acqua dura. PURITY CLEAN si usa quando la durezza carbonatica è elevata, PURITY CLEAN EXTRA quando l'acqua contiene molti minerali. L'osmosi inversa produce un'acqua in gran parte desalinizzata."] },
       { h: "Dove si usano", b: ["Trattano l'acqua di lavastoviglie e lavabicchieri professionali, anche nell'industria alimentare."] }
     ],
     faq: [
       ["Quando serve un addolcitore?", "Quando l'acqua della zona è dura. L'acqua dura lascia patine su stoviglie, bicchieri e vetreria e richiede più detergente: addolcitori e impianti a osmosi la trattano prima che entri in lavastoviglie e lavabicchieri."],
-      ["Che differenza c'è tra addolcitore e osmosi inversa?", null],
-      ["Ogni quanto si sostituisce la cartuccia del filtro?", null],
-      ["Il trattamento acqua cambia il dosaggio del detergente?", "Sì. Il dosaggio del detergente dipende dalla durezza dell'acqua. Con lo stesso detergente si va, per esempio, da 0,8 g/L con acqua dolce (0-15 °F) a 1,2 g/L con acqua dura (oltre 25 °F). Con acque trattate, nel risciacquo si usa un additivo specifico."],
+      ["Che differenza c'è tra addolcitore e osmosi inversa?", "L'addolcitore scambia calcio e magnesio con sodio: toglie la durezza e previene i depositi di calcare. L'osmosi inversa produce un'acqua in gran parte desalinizzata."],
+      ["Ogni quanto si sostituisce la cartuccia del filtro?", "Dipende dalla durezza dell'acqua e da quanta ne usi. A 10 °dH di durezza carbonatica la cartuccia di PURITY CLEAN tratta 12.000 litri; a 10 °dH di durezza totale quella di PURITY CLEAN EXTRA ne tratta 5.000."],
+      ["Il trattamento acqua cambia il dosaggio del detergente?", "Sì. Il dosaggio del detergente dipende dalla durezza dell'acqua. Con lo stesso detergente si va, per esempio, da 0,8 g/L con acqua dolce (0-15 gradi francesi) a 1,2 g/L con acqua dura (oltre 25 gradi francesi). Con acque trattate, nel risciacquo si usa un additivo specifico."],
       ["Chi installa il sistema e ne cura la manutenzione?", null]
     ],
   },
@@ -1260,7 +1260,7 @@ window.SOCAF_TESTI_PAGINE = {
     sezioni: [
       { h: "Cosa sono", b: ["Sono macchine ad alta resistenza progettate per cicli di lavaggio intensivi e continuativi, molto più pesanti e capienti rispetto a quelle domestiche."] },
       { h: "Consulenza", b: ["Con Socaf non scegli mai da solo: un consulente valuta con te la lavatrice giusta per la tua attività e per le tue esigenze."] },
-      { h: "Per quali ambienti", b: ["Lavatrici ed essiccatoi professionali si usano nelle lavanderie industriali, nel settore Ho.Re.Ca. (hotel, ristoranti e catering) e negli ambienti sanitari."] },
+      { h: "Per quali ambienti", b: ["Lavatrici ed essiccatoi professionali si usano nelle lavanderie industriali, nel settore Ho.Re.Ca. (hotel, ristoranti e catering) e negli ambienti sanitari.", "Per imprese di pulizia e case di riposo, Socaf propone programmi specifici per il lavaggio e la disinfezione di mop e frange, con certificazione di disinfezione dei tessili. Il ciclo comprende anche una fase finale di pre-impregnazione con detergente e disinfettante, così da avere i mop già pronti all'uso al termine del lavaggio."] },
       { h: "Consumi e costi", b: ["Per ogni settore Socaf offre una consulenza continua per ottimizzare i processi di lavaggio, ridurre i costi operativi e migliorare l'efficienza energetica."] },
       /* 21/12/2026 (CLIENTE, REWORK SITO 4, «Potremmo aggiungere»): due linguette nuove, testi del cliente identici; occupano i due posti di « Tipi a confronto » e « Manutenzione » */
       { h: "Come si svolge il processo di acquisto e installazione di una lavatrice?", tab: "Acquisto e installazione", b: ["Il processo inizia con un sopralluogo per analizzare gli ambienti e valutare la tipologia e la quantità di tessuti da lavare. Sulla base di queste informazioni, Socaf individua la macchina più adatta alle esigenze del cliente. Seguono l'installazione della lavatrice e della centralina di dosaggio, la programmazione dei cicli di lavaggio e il collaudo finale."] },
@@ -1358,7 +1358,7 @@ window.SOCAF_TESTI_PAGINE = {
     ],
     faq: [
       ["Quanto dura la batteria?", null],
-      ["A cosa serve la centrifuga ad alta velocità?", "A ridurre i tempi di asciugatura: alcuni modelli arrivano a 1.000 giri/min, con un fattore di oltre 350-400 G."],
+      ["A cosa serve la centrifuga ad alta velocità?", "A ridurre i tempi di asciugatura: FX 105, per esempio, arriva a 1.200 giri/min, con un fattore di 500 G."],
       ["Serve fissarla a pavimento?", "Dipende dal modello: alcuni sono free-standing e non hanno bisogno di nessun ancoraggio."],
       ["Richiedono molta manutenzione?", "No: sono progettate per una manutenzione ridotta. Socaf offre comunque piani di manutenzione programmata e assistenza presso il cliente."],
       ["Conviene comprarla o noleggiarla?", "Dipende da quanto usi la macchina. Socaf vende e noleggia lavatrici ed essiccatoi: a breve termine, da 1 giorno a 6 mesi, o a lungo termine, da 24 a 60 mesi."]
@@ -1379,7 +1379,7 @@ window.SOCAF_TESTI_PAGINE = {
     sezioni: [
       { h: "Cosa sono", b: ["Il fabbricatore di ghiaccio CP 20.6 è una macchina professionale per la produzione continua di ghiaccio: i cubetti sono compatti, cristallini e puri e rinfrescano le bevande senza alterarne il gusto."] },
       { h: "Dati tecnici", b: ["Il CP 20.6 produce fino a 20 kg di ghiaccio al giorno e ne conserva fino a 6 kg, per gestire i picchi di richiesta. Il raffreddamento ad aria o ad acqua permette un funzionamento costante anche in condizioni ambientali difficili; l'interfaccia è semplice e il design compatto ne consente l'installazione anche in spazi ristretti."] },
-      { h: { giallo: "Tipi a confronto" }, b: [{ giallo: "I fabbricatori a cubetti producono ghiaccio pieno o vuoto. Quelli a scaglie producono ghiaccio granulare, indicato per granite e cocktail, per esporre pesce e frutta e per laboratori di ricerca e ospedali." }] },
+      { h: "Tipi a confronto", b: ["I fabbricatori a cubetti producono ghiaccio pieno o vuoto. Quelli a scaglie producono ghiaccio granulare, indicato per granite e cocktail, per esporre pesce e frutta e per laboratori di ricerca e ospedali."] },
       { h: "Per quali ambienti", b: ["Il CP 20.6 è progettato per ambienti come bar, ristoranti, hotel e locali con alti volumi di lavoro."] },
       /* tolta la voce vuota (costi): la pagina sottocategoria ha 5 sezioni; i costi restano nella FAQ « Quanto costa » */
       { h: "Manutenzione", b: ["Il CP 20.6 è in acciaio inossidabile AISI 304, resistente alla corrosione e facile da pulire. Il sistema di autodiagnosi monitora il funzionamento e riduce i tempi di manutenzione."] }
@@ -1387,7 +1387,7 @@ window.SOCAF_TESTI_PAGINE = {
     faq: [
       ["Come si sceglie la dimensione giusta?", "Dipende da quanto ghiaccio serve ogni giorno e da quanto ne va tenuto di scorta per i picchi. Ci sono modelli compatti da 20 kg di ghiaccio al giorno, con 6 kg di stoccaggio, e modelli da 100 kg in 24 ore, con 15 kg di stoccaggio."],
       ["Che tipo di ghiaccio producono?", "Ghiaccio pieno o vuoto, oppure ghiaccio granulare. Il ghiaccio in granuli è indicato per granite e cocktail e per esporre cibi come pesce e frutta. Il raffreddamento è ad aria o ad acqua."],
-      ["Quanto costa una macchina professionale?", null],
+      ["Quanto costa una macchina professionale?", "Il prezzo varia in base alle esigenze: un consulente Socaf le valuta con te e ti prepara un preventivo personalizzato."],
       ["Conviene comprarla o noleggiarla?", "Le macchine del ghiaccio si acquistano o si noleggiano: a breve termine, da 1 giorno a 6 mesi, o a lungo termine, da 24 a 60 mesi. Formazione all'uso e assistenza tecnica sono incluse in entrambe le formule; consegna e manutenzione nel lungo termine."],
       ["Che assistenza è compresa?", "Il pronto intervento Socaf arriva entro 48 ore dalla chiamata, con officine mobili e ricambi originali. L'assistenza tecnica è inclusa in entrambe le formule di noleggio."]
     ],
@@ -1447,7 +1447,37 @@ window.SOCAF_TESTI_PAGINE = {
       ["Chi forma gli operatori all'uso della macchina?", "Socaf: la formazione all'uso è compresa in entrambe le formule di noleggio ed è personalizzata."],
       ["Posso prolungare il noleggio?", "Sì, entro la durata della formula: il noleggio a breve termine arriva fino a 6 mesi, quello a lungo termine fino a 60 mesi. A fine noleggio restituisci la lavapavimenti, senza obbligo di acquisto."]
     ],
-    catalogo: "Il catalogo comprende 23 lavapavimenti, divise in 5 tipologie.",
+    catalogo: "Il catalogo comprende 22 lavapavimenti, divise in 5 tipologie.",
+  },
+  "/noleggio/aspiratori/": {
+    /* 22/12/2026 (copy) */
+    senzaApprofondimenti: true,
+    faq: [
+      ["Posso provare un aspiratore prima di comprarlo?", "Sì: l'aspiratore si prova gratis nel tuo ambiente di lavoro, senza obbligo d'acquisto, e il trasferimento è a carico di Socaf. Con il noleggio lo provi prima di impegnarti in un acquisto. È utile quando non hai esperienza con una macchina o una tecnologia."],
+      ["Da cosa dipende il canone di noleggio?", "Dipende dal tipo di macchina, dalle sue dimensioni e dalla durata del noleggio. Un consulente Socaf valuta le tue esigenze e ti prepara un preventivo personalizzato."],
+      ["Chi forma gli operatori all'uso della macchina?", "Socaf: la formazione all'uso è compresa in entrambe le formule di noleggio."],
+      ["Gli aspiratori a noleggio sono pronti all'uso?", "Sì: tutti gli aspiratori a noleggio sono ben mantenuti e pronti all'uso quando ne hai bisogno."]
+    ],
+  },
+  "/noleggio/lavastoviglie/": {
+    /* 22/12/2026 (copy) */
+    senzaApprofondimenti: true,
+    faq: [
+      ["Posso provare una lavastoviglie prima di comprarla?", "Sì: con il noleggio la provi prima di impegnarti in un acquisto. È utile quando non hai esperienza con una macchina o una tecnologia."],
+      ["Da cosa dipende il canone di noleggio?", "Dipende dal tipo di macchina, dalle sue dimensioni e dalla durata del noleggio. Un consulente Socaf valuta le tue esigenze e ti prepara un preventivo personalizzato."],
+      ["Chi forma gli operatori all'uso della macchina?", "Socaf: la formazione all'uso è compresa in entrambe le formule di noleggio."],
+      ["Le lavastoviglie a noleggio sono ben mantenute?", "Sì: Socaf garantisce che tutte le macchine a noleggio siano ben mantenute."]
+    ],
+  },
+  "/noleggio/lavatrici/": {
+    /* 22/12/2026 (copy) */
+    senzaApprofondimenti: true,
+    faq: [
+      ["Posso provare una lavatrice prima di comprarla?", "Sì: con il noleggio la provi prima di impegnarti in un acquisto. È utile quando non hai esperienza con una macchina o una tecnologia."],
+      ["Da cosa dipende il canone di noleggio?", "Dipende dal tipo di macchina, dalle sue dimensioni e dalla durata del noleggio. Un consulente Socaf valuta le tue esigenze e ti prepara un preventivo personalizzato."],
+      ["Chi forma gli operatori all'uso della macchina?", "Socaf: la formazione all'uso è compresa in entrambe le formule di noleggio."],
+      ["Le lavatrici a noleggio sono ben mantenute?", "Sì: Socaf garantisce che tutte le macchine a noleggio siano ben mantenute."]
+    ],
   },
   "/noleggio/spazzatrici/": {
     /* toppe del copywriter: cercano questo testo esatto nella pagina; se non lo trovano la console avvisa */
@@ -1498,6 +1528,12 @@ window.SOCAF_TESTI_PAGINE = {
       ["P","Detergenti professionali e prodotti in carta: 45 detergenti in 8 linee e 5 articoli in carta.",0,["La gamma Bclean comprende 9 linee: 8 di detergenti, con 45 prodotti, e la linea Carta, con 5 articoli."],0]
     ],
     h1: "Bclean",
+    faq: [
+      ["Che detergente si usa sul gres porcellanato?", "Per la pulizia di fondo del gres porcellanato si usa F4, un detergente alcalino specifico. Per la pulizia ordinaria di ceramica, gres e marmo c'è PAVITEC Muschio bianco, a schiuma frenata."],
+      ["Come si pulisce un pavimento in marmo senza rovinarlo?", "Si lava con detergenti adatti anche al marmo, senza disincrostanti acidi, che non vanno usati su marmi e graniti."],
+      ["Un detergente normale va bene nella lavasciuga?", "No: nella lavasciuga si usano detergenti sviluppati per queste macchine, che non fanno schiuma o sono a schiuma frenata e proteggono la superficie trattata."],
+      ["Che diluizione si usa per lavare i pavimenti?", "Dipende dal prodotto e dallo sporco. PAVITEC Muschio bianco si diluisce all'1-2% in acqua, meglio se tiepida, e non serve risciacquare."]
+    ],
   },
   "/prodotti-per-la-pulizia/carrelli-per-pulizie/": {
     faq: [
@@ -1714,7 +1750,7 @@ window.SOCAF_TESTI_PAGINE = {
     approfondimento: "Come si sceglie un robot spazzatrice industriale",
     sezioni: [
       { h: "Cosa sono", b: ["I robot spazzatrici sono macchine professionali automatiche, particolarmente adatte alla pulizia di pavimenti di grandi superfici commerciali e industriali.", "Sono in grado di operare in solitudine, senza bisogno dell'intervento umano. Grazie alla loro completa autonomia riducono i costi di manodopera necessari con una pulizia di tipo tradizionale e prevedono un consumo ridotto di acqua e detersivi. Le macchine, aspiranti e spazzanti, si programmano dall'ampio display integrato con una semplice applicazione software, facile da gestire e ispezionare, senza alcun supporto esterno.", "Sono adatti alla pulizia di pavimenti di grandi superfici, sia nel caso di pavimentazioni dure sia nel caso di moquette o tessuti."] },
-      { h: "Come si scelgono", b: [{ giallo: "Su socaf.it non c'è un testo per « Come si scelgono »: da scrivere con Socaf." }, "Con Socaf non scegli mai da solo: un consulente valuta con te il robot spazzatrice giusto per la tua attività e per le tue esigenze."] },
+      { h: "Come si scelgono", b: ["La scelta parte dagli spazi da pulire. BEETLE è adatto a magazzini, fabbriche e strutture di grandi dimensioni e si muove nei corridoi stretti, con una luce di passaggio di 750 mm. Con Socaf non scegli mai da solo: un consulente valuta con te il robot spazzatrice giusto per la tua attività e per le tue esigenze."] },
       { h: "Dove si usano", b: ["Oltre che nelle grandi superfici commerciali e industriali, i robot spazzatrici sono la soluzione in ambienti come hotel, uffici, ospedali, case di riposo, scuole e istituti, tribunali ed edifici pubblici, mense o negozi della grande distribuzione."] }
     ],
     faq: [
@@ -1904,7 +1940,7 @@ window.SOCAF_TESTI_PAGINE = {
     prodotti: { giallo: "I prodotti più usati nel retail" },
   },
   "/spazzatrici/": {
-    piuRichieste: { giallo: "Le spazzatrici più richieste" },
+    piuRichieste: "Le spazzatrici più richieste",
     approfondimento: "Caratteristiche delle spazzatrici industriali",
     usatoTesto: "Prima di entrare a far parte dell'usato Socaf, le spazzatrici sono controllate e ricondizionate.",
     faq: [
@@ -1925,7 +1961,7 @@ window.SOCAF_TESTI_PAGINE = {
     approfondimento: "Spazzatrici stradali: caratteristiche",
     faq: [
       ["Quanto dura la batteria?", "Dipende dall'alimentazione. I modelli elettrici lavorano da 8 a 10 ore con una carica; i modelli diesel funzionano senza batteria. Per scegliere, il dato da confrontare è quante ore al giorno deve lavorare la macchina."],
-      ["Quanto è grande il contenitore dei rifiuti?", "Dipende dal modello: le motoscope M10, MACRO M40 e MACRO M60 hanno contenitori fino a 1.000, 4.000 e 6.000 kg; la spazzatrice aspirante MC 250 ha un contenitore da 2,5 m³."],
+      ["Quanto è grande il contenitore dei rifiuti?", { giallo: "Dipende dal modello: MACRO M10 ha un contenitore da 1.000 litri, MACRO M40 e MACRO M60 fino a 4.000 e 6.000 kg; la spazzatrice aspirante MC 250 ha un contenitore da 2,5 m³." }],
       ["Si usano in ogni stagione?", "Sì: sono macchine multiuso da esterno, che si usano in qualsiasi stagione."],
       ["Ogni quanto vanno sostituiti i materiali di consumo?", "Le spazzole si sostituiscono quando sono usurate e il filtro d'aspirazione quando è sporco o intasato, seguendo il piano di manutenzione del produttore."],
       ["Conviene usata o nuova?", "Dipende da quanto usi la macchina. La spazzatrice usata conviene per usi regolari ma non intensivi, quando vuoi contenere l'investimento iniziale. Le spazzatrici usate Socaf sono controllate e ricondizionate e sono garantite da 3 a 12 mesi."]
@@ -2160,6 +2196,36 @@ window.SOCAF_TESTI_PAGINE = {
     ],
     domandaUsato: "Come trovo la lavapavimenti usata adatta alla mia attività?",
   },
+  "/usato/lavastoviglie-usate/": {
+    /* 22/12/2026 (copy): in giallo le parti in attesa della conferma di Socaf */
+    sezioni: [
+      { h: "Quando conviene", b: [{ giallo: "[DA SOCAF: confermare che garanzia da 3 a 12 mesi, ricondizionamento e ritiro valgono anche per le lavastoviglie usate]" }] },
+      { h: "Il ricondizionamento", b: [{ giallo: "[DA SOCAF: confermare che garanzia da 3 a 12 mesi, ricondizionamento e ritiro valgono anche per le lavastoviglie usate]" }] },
+      { h: "Le tipologie", b: ["Sono macchine ritirate, quindi le tipologie disponibili cambiano nel tempo. L'usato Socaf riguarda ogni tipo di macchina, comprese lavabicchieri, lavapiatti e lavaoggetti."] }
+    ],
+    faq: [
+      ["Come trovo la lavastoviglie usata adatta alla mia attività?", "Con Socaf non scegli mai da solo: un consulente valuta con te la lavastoviglie usata giusta per la tua attività e per le tue esigenze."],
+      ["Socaf ritira la mia vecchia lavastoviglie?", { giallo: "[DA SOCAF: confermare che garanzia da 3 a 12 mesi, ricondizionamento e ritiro valgono anche per le lavastoviglie usate]" }],
+      ["Si trovano i ricambi per le lavastoviglie usate?", "Sì: l'assistenza tecnica Socaf usa ricambi originali."],
+      ["Posso provare una lavastoviglie prima di comprarla?", "Sì: con il noleggio a breve termine, da 1 giorno a 6 mesi, provi il modello prima di impegnarti nell'acquisto."]
+    ],
+    domandaUsato: "Come trovo la lavastoviglie usata adatta alla mia attività?",
+  },
+  "/usato/lavatrici-usate/": {
+    /* 22/12/2026 (copy): in giallo le parti in attesa della conferma di Socaf */
+    sezioni: [
+      { h: "Quando conviene", b: [{ giallo: "[DA SOCAF: confermare che garanzia da 3 a 12 mesi, ricondizionamento e ritiro valgono anche per le lavatrici usate]" }] },
+      { h: "Il ricondizionamento", b: [{ giallo: "[DA SOCAF: confermare che garanzia da 3 a 12 mesi, ricondizionamento e ritiro valgono anche per le lavatrici usate]" }] },
+      { h: "Le tipologie", b: ["Sono macchine ritirate, quindi le tipologie disponibili cambiano nel tempo. L'usato Socaf riguarda ogni tipo di macchina, comprese lavatrici, lavacentrifughe ed essiccatoi."] }
+    ],
+    faq: [
+      ["Come trovo la lavatrice usata adatta alla mia attività?", "Con Socaf non scegli mai da solo: un consulente valuta con te la lavatrice usata giusta per la tua attività e per le tue esigenze."],
+      ["Socaf ritira la mia vecchia lavatrice?", { giallo: "[DA SOCAF: confermare che garanzia da 3 a 12 mesi, ricondizionamento e ritiro valgono anche per le lavatrici usate]" }],
+      ["Si trovano i ricambi per le lavatrici usate?", "Sì: l'assistenza tecnica Socaf usa ricambi originali."],
+      ["Posso provare una lavatrice prima di comprarla?", "Sì: con il noleggio a breve termine, da 1 giorno a 6 mesi, provi il modello prima di impegnarti nell'acquisto."]
+    ],
+    domandaUsato: "Come trovo la lavatrice usata adatta alla mia attività?",
+  },
   "/usato/spazzatrici-usate/": {
     catalogoNuovo: "Il catalogo ha {n} spazzatrici nuove, in {t} tipologie.",
     /* toppe del copywriter: cercano questo testo esatto nella pagina; se non lo trovano la console avvisa */
@@ -2189,8 +2255,8 @@ window.SOCAF_TESTI_PAGINE = {
     crumbFamiglia: "Bclean",
     /* toppe del copywriter: cercano questo testo esatto nella pagina; se non lo trovano la console avvisa */
     ritocchi: [
-      ["P","",0,0,1],
-      ["SPAN","[DESCRIZIONE DA FORNIRE dal cliente: impieghi e modalità d'uso]",0,["[DA SOCAF: a cosa serve il prodotto e dove si usa]"],0],
+      ["P","",0,["Sgrassante concentrato con azione deodorante, attivo su ogni tipo di sporco. Lascia le superfici brillanti e non richiede risciacquo. È adatto alla pulizia di manutenzione quotidiana."],0],
+      ["SPAN","[DESCRIZIONE DA FORNIRE dal cliente: impieghi e modalità d'uso]",0,[""],0],
       ["SECTION","",2,0,1],
       ["SPAN","Scheda tecnica e scheda di sicurezza",0,[""],0],
       ["SPAN","PDF",0,["PDF Scheda tecnica e scheda di sicurezza [DA SOCAF: file PDF]"],0],
@@ -2246,23 +2312,19 @@ window.SOCAF_TESTI_PAGINE = {
   "/sedi/pordenone/": {
     /* toppe del copywriter: cercano questo testo esatto nella pagina; se non lo trovano la console avvisa */
     ritocchi: [
-      ["TD","[DA CONFERMARE]",0,0,1],
-      ["TD","[DA CONFERMARE]",1,0,1],
       ["TD","[DA CONFERMARE]",2,0,1],
       ["P","[NOME REFERENTE]",0,0,1],
-      ["TD","[DA CONFERMARE]",0,["8.00–13.00 e 14.00–19.00"],1],
-      ["TD","[DA CONFERMARE]",1,["8.00–13.00 e 14.00–19.00"],1]
+      ["TD","[DA CONFERMARE]",0,["8.00–13.00 e 14.00–19.00"],0],
+      ["TD","[DA CONFERMARE]",1,["8.00–13.00 e 14.00–19.00"],0]
     ],
   },
   "/sedi/verona/": {
     /* toppe del copywriter: cercano questo testo esatto nella pagina; se non lo trovano la console avvisa */
     ritocchi: [
-      ["TD","[DA CONFERMARE]",0,0,1],
-      ["TD","[DA CONFERMARE]",1,0,1],
       ["TD","[DA CONFERMARE]",2,0,1],
       ["P","[NOME REFERENTE]",0,0,1],
-      ["TD","[DA CONFERMARE]",0,["8.30–12.30 e 14.00–18.00"],1],
-      ["TD","[DA CONFERMARE]",1,["8.30–12.30 e 14.00–18.00"],1]
+      ["TD","[DA CONFERMARE]",0,["8.30–12.30 e 14.00–18.00"],0],
+      ["TD","[DA CONFERMARE]",1,["8.30–12.30 e 14.00–18.00"],0]
     ],
   },
   "/azienda/": {

@@ -36,8 +36,8 @@
     "I pistoni in ceramica integrale riducono l'usura e mantengono costanti le prestazioni."
    ],
    [
-    "Cofano inox",
-    "Il cofano in acciaio inox satinato è robusto e facile da pulire."
+    "Cofano antiurto",
+    "Il cofano stampato a iniezione resiste agli impatti e all'usura prolungata."
    ],
    [
     "Total Stop 24 V",
@@ -99,7 +99,7 @@
    ],
    [
     "Peso kg",
-    "36"
+    "37"
    ],
    [
     "Dimensioni (Lu x La x H) mm",
@@ -214,8 +214,9 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": [
@@ -225,15 +226,15 @@
   ]
  },
  "/lavastoviglie/lavabicchieri/aristarco-as40-30-epi-prs-sd/": {
-  "paragrafo": "Il sistema PRS (Pressure Reduction System) ottimizza i consumi di acqua ed energia e mantiene inalterate le prestazioni di lavaggio. L'acciaio inox AISI 304 resiste alla corrosione.",
+  "paragrafo": "Il sistema PRS, con boiler atmosferico integrato e pompa di risciacquo, mantiene costanti pressione e temperatura per tutta la fase di risciacquo. L'acciaio inox AISI 304 resiste alla corrosione.",
   "punti": [
    [
     "Consumo d'acqua",
     "Ogni ciclo consuma 2 litri d'acqua."
    ],
    [
-    "Ciclo da 120 secondi",
-    "Il ciclo di lavaggio da 120 secondi permette di lavare fino a 30 cesti all'ora."
+    "Quattro cicli",
+    "Durano 90, 120 e 180 secondi e 9 minuti. Con il più breve la macchina lava fino a 40 cesti all'ora."
    ],
    [
     "Risciacquo controllato",
@@ -244,21 +245,58 @@
     "Il sistema di filtrazione mantiene l'acqua sempre pulita."
    ],
    [
-    "Cestello 400 × 300 mm",
-    "Il cestello da 400 × 300 mm accoglie bicchieri e tazze di diversi formati."
+    "Cestello 40 × 40 cm",
+    "Il cestello da 40 × 40 cm accoglie bicchieri e tazze di diversi formati."
    ]
   ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività cesti/h",
+    "40 / 30 / 20 / 7"
+   ],
+   [
+    "Durata cicli",
+    "90 s / 120 s / 180 s / 9 min"
+   ],
+   [
+    "Cesto mm",
+    "400 × 400"
+   ],
+   [
+    "Altezza utile di lavaggio mm",
+    "290"
+   ],
+   [
+    "Dimensioni (L × P × A) mm",
+    "483 × 550 × 700"
+   ],
+   [
+    "Potenza totale kW",
+    "5,73 (8,13 in versione HD)"
+   ],
+   [
+    "Consumo d'acqua l/ciclo",
+    "2"
+   ],
+   [
+    "Capacità vasca l",
+    "12"
+   ],
+   [
+    "Capacità boiler l",
+    "4"
+   ],
+   [
+    "Peso netto kg",
+    "49"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
    }
   ],
   "approfondimenti": []
@@ -275,20 +313,52 @@
     "Il pannello comandi elettronico mostra i diversi stadi di funzionamento della lavastoviglie."
    ],
    [
-    "Passaggio fino a 40 cm",
-    "L'altezza utile di passaggio fino a 40 cm permette di lavare vassoi, piatti pizza e i bicchieri più alti."
+    "Pompa di scarico",
+    "Si attiva prima del risciacquo e mantiene pulita l'acqua in vasca."
    ]
   ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività cesti/h",
+    "40 / 30 / 20 / 7"
+   ],
+   [
+    "Durata cicli",
+    "90 s / 120 s / 180 s / 9 min"
+   ],
+   [
+    "Cesto mm",
+    "500 × 500"
+   ],
+   [
+    "Altezza utile di lavaggio mm",
+    "340"
+   ],
+   [
+    "Dimensioni (L × P × A) mm",
+    "600 × 633 × 814"
+   ],
+   [
+    "Potenza totale kW",
+    "6,55 (8,95 in versione HD)"
+   ],
+   [
+    "Consumo d'acqua l/ciclo",
+    "2"
+   ],
+   [
+    "Capacità vasca l",
+    "20"
+   ],
+   [
+    "Capacità boiler l",
+    "5,5"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -1219,7 +1289,7 @@
   "specifiche": [
    [
     "Modello",
-    "DA SOCAF"
+    "DM 3 CLEAR-AUT · DM 3 CLEAR-AUT ENDLESS BAG"
    ],
    [
     "Alimentazione V - Hz",
@@ -1518,7 +1588,7 @@
   ],
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    },
@@ -1560,8 +1630,72 @@
   ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Alimentazione V - Hz",
+    "400 - 50 (IF) · 230 - 50 (MPI)"
+   ],
+   [
+    "Potenza installata W",
+    "3.000 (IF) · 3.450 (MPI)"
+   ],
+   [
+    "Motori n. / tipo",
+    "1 / turbina (IF) · 3 / by-pass (MPI)"
+   ],
+   [
+    "Depressione max mm H₂O",
+    "3.000 (IF) · 2.500 (MPI)"
+   ],
+   [
+    "Portata d'aria max. m³/h",
+    "318 (IF) · 540 (MPI)"
+   ],
+   [
+    "Bocchettone ingresso Ø mm",
+    "50"
+   ],
+   [
+    "Capacità cestello solidi l",
+    "40"
+   ],
+   [
+    "Capacità fusto liquidi l",
+    "220"
+   ],
+   [
+    "Galleggiante",
+    "Meccanico (IF) · elettrico (MPI)"
+   ],
+   [
+    "Sistema filtrante",
+    "3D SUPERWEB in polipropilene"
+   ],
+   [
+    "Filtrazione micron",
+    "20"
+   ],
+   [
+    "Sistema di scarico",
+    "Inversione di flusso (IF) · pompa (MPI)"
+   ],
+   [
+    "Portata di scarico l/min",
+    "200 (IF) · 160 (MPI)"
+   ],
+   [
+    "Aspirazione e scarico in continuo",
+    "No (IF) · sì (MPI)"
+   ],
+   [
+    "Rumorosità dB(A)",
+    "78 (IF) · 77 (MPI)"
+   ],
+   [
+    "Dimensioni (Lu × La × H) cm",
+    "145 × 72 × 175 (IF) · 145 × 72 × 147 (MPI)"
+   ],
+   [
+    "Peso kg",
+    "185 (IF) · 165 (MPI)"
    ]
   ],
   "pdf": [
@@ -1570,9 +1704,9 @@
   ],
   "settori": [
    {
-    "nome": "Officine e metalmeccanica",
-    "url": "/settori/officine-metalmeccanica/",
-    "s": "officine-metalmeccanica"
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": [
@@ -2014,8 +2148,9 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": [
@@ -2123,8 +2258,9 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": [
@@ -2549,7 +2685,7 @@
   ],
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    },
@@ -2646,11 +2782,64 @@
  },
  "/aspiratori/battitappeti/battitappeto-sebo/": {
   "paragrafo": "Il battitappeto SEBO BS 360 / 460 ha le caratteristiche ECO e il filtraggio con materiale HEPA. Elettrospazzola comfort, tubo di aspirazione manuale telescopico e sistema filtrante lo rendono conforme al secondo grado delle direttive UE sull'emissione di polvere degli aspirapolvere.",
-  "punti": "DA SOCAF",
+  "punti": [
+   [
+    "Forma piatta",
+    "Assume una forma piatta e aspira anche sotto letti e mobili."
+   ],
+   [
+    "Spazzola regolabile",
+    "L'elettrospazzola si regola su quattro posizioni e si spegne da sola in caso di blocco."
+   ],
+   [
+    "Listelli sostituibili",
+    "La lista setolata si cambia senza attrezzi, con una pressione sullo sportello."
+   ],
+   [
+    "Canale ispezionabile",
+    "Uno sportello dà accesso al canale di aspirazione in caso di occlusioni."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Potenza nominale W",
+    "875"
+   ],
+   [
+    "Pista utile di lavoro cm",
+    "36 (BS 360) - 46 (BS 460)"
+   ],
+   [
+    "Sacchetto filtro l",
+    "5 · carta a 3 strati"
+   ],
+   [
+    "Lunghezza cavo m",
+    "12"
+   ],
+   [
+    "Classe di efficienza energetica",
+    "A (BS 360) - A+ (BS 460)"
+   ],
+   [
+    "Consumo energetico annuale kWh",
+    "27,8 (BS 360) - 21,8 (BS 460)"
+   ],
+   [
+    "Classe di pulizia moquette",
+    "B (BS 360) - A (BS 460)"
+   ],
+   [
+    "Classe di emissione polvere",
+    "A"
+   ],
+   [
+    "Rumorosità dB",
+    "79"
+   ],
+   [
+    "Peso kg",
+    "8,8 (BS 360) - 9,4 (BS 460)"
    ]
   ],
   "pdf": [
@@ -2666,37 +2855,137 @@
   "approfondimenti": []
  },
  "/lavastoviglie/trattamento-acqua/brita-purity-clean-extra/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "PURITY CLEAN EXTRA demineralizza del tutto l'acqua. Si usa quando l'acqua ha un elevato contenuto di minerali.",
+  "punti": [
+   [
+    "Senza lucidatura",
+    "Bicchieri, stoviglie bianche e posate escono senza striature e macchie: non serve lucidarli a mano."
+   ],
+   [
+    "Calcare e gesso",
+    "Riduce gli ioni che causano calcare, depositi di gesso e corrosione."
+   ],
+   [
+    "Cartuccia di ricambio",
+    "La cartuccia esaurita si sostituisce con quella di ricambio PURITY."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Tecnologia",
+    "Demineralizzazione totale"
+   ],
+   [
+    "Capacità a 10 °dH di durezza totale l",
+    "5.000"
+   ],
+   [
+    "Pressione massima bar",
+    "6"
+   ],
+   [
+    "Temperatura dell'acqua °C",
+    "4-60"
+   ],
+   [
+    "Flusso nominale l/h",
+    "300"
+   ],
+   [
+    "Portata a 1 bar l/h",
+    "850"
+   ],
+   [
+    "Dimensioni (A / L) mm",
+    "550 / 288"
+   ],
+   [
+    "Peso secco / bagnato kg",
+    "18 / 24"
+   ],
+   [
+    "Connessioni ingresso / uscita",
+    "G 1\" / G 3/4\""
+   ],
+   [
+    "Posizione",
+    "Orizzontale e verticale"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
    }
   ],
   "approfondimenti": []
  },
  "/lavastoviglie/trattamento-acqua/brita-purity-clean/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "PURITY CLEAN demineralizza in parte l'acqua. Si usa quando la durezza carbonatica è elevata e non serve togliere altri minerali.",
+  "punti": [
+   [
+    "Senza lucidatura",
+    "Bicchieri, stoviglie bianche e posate escono puliti e senza macchie: non serve lucidarli a mano."
+   ],
+   [
+    "Meno calcare",
+    "Riduce calcio e magnesio e protegge la lavastoviglie dai depositi."
+   ],
+   [
+    "Cartuccia di ricambio",
+    "La cartuccia esaurita si sostituisce con quella di ricambio PURITY."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Tecnologia",
+    "Demineralizzazione parziale"
+   ],
+   [
+    "Capacità a 10 °dH di durezza carbonatica l",
+    "12.000"
+   ],
+   [
+    "Pressione massima bar",
+    "6"
+   ],
+   [
+    "Temperatura dell'acqua °C",
+    "4-60"
+   ],
+   [
+    "Flusso nominale l/h",
+    "300"
+   ],
+   [
+    "Portata a 1 bar l/h",
+    "850"
+   ],
+   [
+    "Dimensioni (A / L) mm",
+    "550 / 288"
+   ],
+   [
+    "Peso secco / bagnato kg",
+    "18 / 24"
+   ],
+   [
+    "Connessioni ingresso / uscita",
+    "G 1\" / G 3/4\""
+   ],
+   [
+    "Posizione",
+    "Orizzontale e verticale"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
    }
   ],
   "approfondimenti": []
@@ -2713,7 +3002,7 @@
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -2721,37 +3010,191 @@
   "approfondimenti": []
  },
  "/lavastoviglie/lavaoggetti/dihr-lp1-800/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "LP1 800 è una lavaoggetti per ristorazione, laboratori di pasticceria e industrie, con un'altezza utile di carico di 805 mm. La carrozzeria è in acciaio inox AISI 304, con porta a doppia parete.",
+  "punti": [
+   [
+    "4 cicli",
+    "I quattro cicli di lavaggio sono personalizzabili."
+   ],
+   [
+    "Pannello a LED",
+    "Mostra le temperature e regola i programmi e il dosaggio dei prodotti chimici. I dosatori sono opzionali."
+   ],
+   [
+    "Autopulizia",
+    "Un ciclo dedicato pulisce la macchina."
+   ],
+   [
+    "Doppio filtro",
+    "La vasca ha un filtro in due parti e la pompa ha il suo filtro."
+   ],
+   [
+    "Bracci di lavaggio",
+    "I bracci di lavaggio e risciacquo sono in acciaio inox."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività cesti/h (acqua in ingresso a 55 °C)",
+    "30 / 15 / 10 / 8"
+   ],
+   [
+    "Durata cicli min",
+    "2 / 4 / 6 / 8"
+   ],
+   [
+    "Cesto mm",
+    "500 × 665"
+   ],
+   [
+    "Altezza utile di carico mm",
+    "805"
+   ],
+   [
+    "Larghezza mm",
+    "650"
+   ],
+   [
+    "Profondità mm",
+    "750"
+   ],
+   [
+    "Altezza mm",
+    "1.690 / 2.060 (porta aperta)"
+   ],
+   [
+    "Alimentazione",
+    "380-415 V 3N 50 Hz"
+   ],
+   [
+    "Potenza totale kW",
+    "8"
+   ],
+   [
+    "Consumo d'acqua l/ciclo",
+    "4,7"
+   ],
+   [
+    "Capacità vasca l",
+    "35"
+   ],
+   [
+    "Capacità boiler l",
+    "10"
+   ],
+   [
+    "Rumorosità dB(A)",
+    "72,5"
+   ],
+   [
+    "Peso kg",
+    "110"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
+   },
+   {
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": []
  },
  "/lavastoviglie/lavaoggetti/dihr-lp1-s5-plus/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "LP1 S5 PLUS è una lavaoggetti per ristorazione, laboratori di pasticceria e industrie, con elevata capienza e ingombro ridotto. La carrozzeria è a doppia parete, in acciaio inox AISI 304.",
+  "punti": [
+   [
+    "Sistema PLUS",
+    "Il boiler atmosferico e la pompa di risciacquo mantengono costante il risciacquo."
+   ],
+   [
+    "Vassoi EURONORM",
+    "Accoglie vassoi EURONORM da 600 × 400 mm e, con la griglia dedicata, ceste alte 400 mm."
+   ],
+   [
+    "4 cicli",
+    "I quattro cicli di lavaggio sono personalizzabili."
+   ],
+   [
+    "Autopulizia",
+    "Un ciclo dedicato pulisce la macchina."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività cesti/h (acqua in ingresso a 55 °C)",
+    "60 / 30 / 20 / 12"
+   ],
+   [
+    "Durata cicli s",
+    "60 / 120 / 180 / 300"
+   ],
+   [
+    "Cesto mm",
+    "500 × 610"
+   ],
+   [
+    "Altezza utile cesta mm",
+    "440"
+   ],
+   [
+    "Larghezza mm",
+    "600"
+   ],
+   [
+    "Profondità mm",
+    "700"
+   ],
+   [
+    "Altezza mm",
+    "1.380"
+   ],
+   [
+    "Alimentazione",
+    "380-415 V 3N 50 Hz"
+   ],
+   [
+    "Potenza totale kW",
+    "10,12"
+   ],
+   [
+    "Consumo d'acqua l/ciclo",
+    "2,6"
+   ],
+   [
+    "Capacità vasca l",
+    "25"
+   ],
+   [
+    "Capacità boiler l",
+    "15"
+   ],
+   [
+    "Rumorosità dB(A)",
+    "< 70"
+   ],
+   [
+    "Peso kg",
+    "85"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
+   },
+   {
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": []
@@ -2783,7 +3226,7 @@
    ],
    [
     "Larghezza pista lavata mm",
-    "DA SOCAF"
+    "460 (spazzola a disco) - 406 (spazzola a rullo)"
    ],
    [
     "Autonomia spolveratura h",
@@ -2943,18 +3386,79 @@
   ]
  },
  "/lavatrici/fx/fx-105/": {
-  "paragrafo": "Il sistema EcoPower, integrato in tutte le lavatrici della serie FX, ottimizza l'uso di acqua ed energia.",
-  "punti": "DA SOCAF",
+  "paragrafo": "FX 105 è una lavacentrifuga da 12 kg che si installa senza fissaggio a pavimento. Il sistema EcoPower, integrato in tutte le lavatrici della serie FX, ottimizza l'uso di acqua ed energia.",
+  "punti": [
+   [
+    "Cestello a cascata",
+    "La superficie interna a cascata aumenta l'azione meccanica del lavaggio."
+   ],
+   [
+    "Comando touch",
+    "È disponibile il comando touch da 7\", in 34 lingue."
+   ],
+   [
+    "Accesso frontale",
+    "Tutti i componenti principali si raggiungono dalla parte anteriore."
+   ],
+   [
+    "Monitoraggio a distanza",
+    "La piattaforma cloud permette di seguire il bucato da qualsiasi luogo."
+   ],
+   [
+    "Acciaio inox",
+    "Piano, cestello e vasca sono in acciaio inox."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Capacità (rapporto 1:9) kg",
+    "12"
+   ],
+   [
+    "Capacità (rapporto 1:10) kg",
+    "10,5"
+   ],
+   [
+    "Volume cestello l",
+    "105"
+   ],
+   [
+    "Diametro cestello mm",
+    "620"
+   ],
+   [
+    "Velocità di lavaggio giri/min",
+    "49"
+   ],
+   [
+    "Velocità di centrifuga giri/min",
+    "1.200"
+   ],
+   [
+    "Fattore G",
+    "500"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "3-12"
+   ],
+   [
+    "Rumorosità dB(A)",
+    "< 65"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.245 × 795 × 795"
+   ],
+   [
+    "Peso netto kg",
+    "210"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -2962,18 +3466,79 @@
   "approfondimenti": []
  },
  "/lavatrici/fx/fx-135/": {
-  "paragrafo": "Il sistema EcoPower, integrato in tutte le lavatrici della serie FX, ottimizza l'uso di acqua ed energia.",
-  "punti": "DA SOCAF",
+  "paragrafo": "FX 135 è una lavacentrifuga da 15 kg che si installa senza fissaggio a pavimento. Il sistema EcoPower, integrato in tutte le lavatrici della serie FX, ottimizza l'uso di acqua ed energia.",
+  "punti": [
+   [
+    "Cestello a cascata",
+    "La superficie interna a cascata aumenta l'azione meccanica del lavaggio."
+   ],
+   [
+    "Comando touch",
+    "È disponibile il comando touch da 7\", in 34 lingue."
+   ],
+   [
+    "Accesso frontale",
+    "Tutti i componenti principali si raggiungono dalla parte anteriore."
+   ],
+   [
+    "Monitoraggio a distanza",
+    "La piattaforma cloud permette di seguire il bucato da qualsiasi luogo."
+   ],
+   [
+    "Acciaio inox",
+    "Piano, cestello e vasca sono in acciaio inox."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Capacità (rapporto 1:9) kg",
+    "15"
+   ],
+   [
+    "Capacità (rapporto 1:10) kg",
+    "13,5"
+   ],
+   [
+    "Volume cestello l",
+    "135"
+   ],
+   [
+    "Diametro cestello mm",
+    "620"
+   ],
+   [
+    "Velocità di lavaggio giri/min",
+    "49"
+   ],
+   [
+    "Velocità di centrifuga giri/min",
+    "1.151"
+   ],
+   [
+    "Fattore G",
+    "460"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "3-13,8"
+   ],
+   [
+    "Rumorosità dB(A)",
+    "< 65"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.245 × 795 × 945"
+   ],
+   [
+    "Peso netto kg",
+    "255"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -2981,18 +3546,79 @@
   "approfondimenti": []
  },
  "/lavatrici/fx/fx-180/": {
-  "paragrafo": "Il sistema EcoPower, integrato in tutte le lavatrici della serie FX, ottimizza l'uso di acqua ed energia.",
-  "punti": "DA SOCAF",
+  "paragrafo": "FX 180 è una lavacentrifuga da 20 kg che si installa senza fissaggio a pavimento. Il sistema EcoPower, integrato in tutte le lavatrici della serie FX, ottimizza l'uso di acqua ed energia.",
+  "punti": [
+   [
+    "Cestello a cascata",
+    "La superficie interna a cascata aumenta l'azione meccanica del lavaggio."
+   ],
+   [
+    "Comando touch",
+    "È disponibile il comando touch da 7\", in 34 lingue."
+   ],
+   [
+    "Accesso frontale",
+    "Tutti i componenti principali si raggiungono dalla parte anteriore."
+   ],
+   [
+    "Monitoraggio a distanza",
+    "La piattaforma cloud permette di seguire il bucato da qualsiasi luogo."
+   ],
+   [
+    "Acciaio inox",
+    "Piano, cestello e vasca sono in acciaio inox."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Capacità (rapporto 1:9) kg",
+    "20"
+   ],
+   [
+    "Capacità (rapporto 1:10) kg",
+    "18"
+   ],
+   [
+    "Volume cestello l",
+    "180"
+   ],
+   [
+    "Diametro cestello mm",
+    "750"
+   ],
+   [
+    "Velocità di lavaggio giri/min",
+    "42"
+   ],
+   [
+    "Velocità di centrifuga giri/min",
+    "1.047"
+   ],
+   [
+    "Fattore G",
+    "460"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "12-18"
+   ],
+   [
+    "Rumorosità dB(A)",
+    "< 65"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.430 × 970 × 970"
+   ],
+   [
+    "Peso netto kg",
+    "380"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -3000,18 +3626,87 @@
   "approfondimenti": []
  },
  "/lavatrici/essiccatoi/gd450/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "GD450 è un essiccatoio rotativo professionale da 18 kg. Due sonde di temperatura regolano il calore e la durata del ciclo in base al peso della biancheria e all'umidità dei tessuti.",
+  "punti": [
+   [
+    "Comando Wavy",
+    "Il touch screen da 7\" gestisce un numero illimitato di programmi."
+   ],
+   [
+    "Controllo a distanza",
+    "La connessione Wi-Fi permette di seguire e gestire la macchina da remoto."
+   ],
+   [
+    "Oblò da 612 mm",
+    "L'oblò si apre fino a 180° e facilita il carico e lo scarico."
+   ],
+   [
+    "Riscaldamento a scelta",
+    "È disponibile con riscaldamento elettrico, a gas o a vapore."
+   ],
+   [
+    "Filtro frontale",
+    "Il filtro anti-lanugine, in rete di acciaio inox, si raggiunge dalla parte frontale."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Capacità (rapporto 1:25) kg",
+    "18"
+   ],
+   [
+    "Capacità (rapporto 1:20) kg",
+    "22,5"
+   ],
+   [
+    "Capacità (rapporto 1:18) kg",
+    "25"
+   ],
+   [
+    "Volume cestello l",
+    "450"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "21 / 30 (doppio stadio)"
+   ],
+   [
+    "Riscaldamento a gas kW",
+    "16-24 (doppio stadio)"
+   ],
+   [
+    "Riscaldamento a vapore kW",
+    "25"
+   ],
+   [
+    "Aspirazione m³/h",
+    "1.200"
+   ],
+   [
+    "Diametro oblò mm",
+    "612"
+   ],
+   [
+    "Rumorosità dB",
+    "< 55"
+   ],
+   [
+    "Alimentazione",
+    "230-240 V 3~ · 380-415 V 3N · 440-480 V 3~"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.810 × 970 × 990"
+   ],
+   [
+    "Peso netto kg",
+    "286,5"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -3037,18 +3732,87 @@
   "approfondimenti": []
  },
  "/lavatrici/essiccatoi/gdz-275/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "GDZ 275 è un essiccatoio rotativo professionale da 11 kg. È adatto a chi lavora con programmi di asciugatura predefiniti.",
+  "punti": [
+   [
+    "Comando G-Wiz",
+    "Il display con pulsantiera ha 10 programmi predefiniti."
+   ],
+   [
+    "Oblò da 612 mm",
+    "L'oblò si apre fino a 180° e facilita il carico e lo scarico."
+   ],
+   [
+    "Riscaldamento a scelta",
+    "È disponibile con riscaldamento elettrico, a gas o a vapore."
+   ],
+   [
+    "Isolamento",
+    "La vasca coibentata con 25 mm di fibra ceramica riduce le dispersioni di calore."
+   ],
+   [
+    "Filtro frontale",
+    "Il filtro anti-lanugine, in rete di acciaio inox, si raggiunge dalla parte frontale."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Capacità (rapporto 1:25) kg",
+    "11"
+   ],
+   [
+    "Capacità (rapporto 1:20) kg",
+    "14"
+   ],
+   [
+    "Capacità (rapporto 1:18) kg",
+    "15,3"
+   ],
+   [
+    "Volume cestello l",
+    "275"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "10,5 / 15"
+   ],
+   [
+    "Riscaldamento a gas kW",
+    "13-18 (doppio stadio)"
+   ],
+   [
+    "Riscaldamento a vapore kW",
+    "15"
+   ],
+   [
+    "Aspirazione m³/h",
+    "800"
+   ],
+   [
+    "Diametro oblò mm",
+    "612"
+   ],
+   [
+    "Rumorosità dB",
+    "< 55"
+   ],
+   [
+    "Alimentazione",
+    "220-240 V 1~ · 230-240 V 3~ · 380-415 V 3N · 440-480 V 3~"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.590 × 795 × 920"
+   ],
+   [
+    "Peso netto kg",
+    "205"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -3056,18 +3820,83 @@
   "approfondimenti": []
  },
  "/lavatrici/essiccatoi/gdz-350/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "GDZ 350 è un essiccatoio rotativo professionale da 14 kg. È adatto a chi lavora con programmi di asciugatura predefiniti.",
+  "punti": [
+   [
+    "Comando G-Wiz",
+    "Il display con pulsantiera ha 10 programmi predefiniti."
+   ],
+   [
+    "Oblò da 612 mm",
+    "L'oblò si apre fino a 180° e facilita il carico e lo scarico."
+   ],
+   [
+    "Riscaldamento a scelta",
+    "È disponibile con riscaldamento elettrico, a gas o a vapore."
+   ],
+   [
+    "Isolamento",
+    "La vasca coibentata con 25 mm di fibra ceramica riduce le dispersioni di calore."
+   ],
+   [
+    "Filtro frontale",
+    "Il filtro anti-lanugine, in rete di acciaio inox, si raggiunge dalla parte frontale."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Capacità (rapporto 1:25) kg",
+    "14"
+   ],
+   [
+    "Capacità (rapporto 1:20) kg",
+    "17,5"
+   ],
+   [
+    "Capacità (rapporto 1:18) kg",
+    "19,5"
+   ],
+   [
+    "Volume cestello l",
+    "350"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "10,5 / 15"
+   ],
+   [
+    "Riscaldamento a gas kW",
+    "13-18 (doppio stadio)"
+   ],
+   [
+    "Riscaldamento a vapore kW",
+    "15"
+   ],
+   [
+    "Aspirazione m³/h",
+    "900"
+   ],
+   [
+    "Diametro oblò mm",
+    "612"
+   ],
+   [
+    "Rumorosità dB",
+    "< 55"
+   ],
+   [
+    "Alimentazione",
+    "220-240 V 1~ · 230-240 V 3~ · 380-415 V 3N · 440-480 V 3~"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.590 × 795 × 1.085"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -3075,18 +3904,87 @@
   "approfondimenti": []
  },
  "/lavatrici/essiccatoi/gdz-600/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "GDZ 600 è un essiccatoio rotativo professionale da 24 kg. È adatto a chi lavora con programmi di asciugatura predefiniti.",
+  "punti": [
+   [
+    "Comando G-Wiz",
+    "Il display con pulsantiera ha 10 programmi predefiniti."
+   ],
+   [
+    "Oblò da 612 mm",
+    "L'oblò si apre fino a 180° e facilita il carico e lo scarico."
+   ],
+   [
+    "Riscaldamento a scelta",
+    "È disponibile con riscaldamento elettrico, a gas o a vapore."
+   ],
+   [
+    "Isolamento",
+    "La vasca coibentata con 25 mm di fibra ceramica riduce le dispersioni di calore."
+   ],
+   [
+    "Filtro frontale",
+    "Il filtro anti-lanugine, in rete di acciaio inox, si raggiunge dalla parte frontale."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Capacità (rapporto 1:25) kg",
+    "24"
+   ],
+   [
+    "Capacità (rapporto 1:20) kg",
+    "30"
+   ],
+   [
+    "Capacità (rapporto 1:18) kg",
+    "33,3"
+   ],
+   [
+    "Volume cestello l",
+    "600"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "21 / 30 (doppio stadio)"
+   ],
+   [
+    "Riscaldamento a gas kW",
+    "16-24 (doppio stadio)"
+   ],
+   [
+    "Riscaldamento a vapore kW",
+    "25"
+   ],
+   [
+    "Aspirazione m³/h",
+    "1.500"
+   ],
+   [
+    "Diametro oblò mm",
+    "612"
+   ],
+   [
+    "Rumorosità dB",
+    "< 55"
+   ],
+   [
+    "Alimentazione",
+    "230-240 V 3~ · 380-415 V 3N · 440-480 V 3~"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.810 × 970 × 1.205"
+   ],
+   [
+    "Peso netto kg",
+    "296"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -3162,19 +4060,40 @@
  },
  "/altri-macchinari/generatori-di-vapore/generatore-di-vapore-eco-air-plus/": {
   "paragrafo": "ECO AIR PLUS è un generatore di vapore professionale con il minimo ingombro: la carica automatica permette l'utilizzo illimitato necessario per le grandi superfici. Pulisce e disinfetta le superfici negli ambienti industriali, in particolare dove si manipolano cibi e bevande, dalle grandi industrie ai piccoli laboratori artigianali.",
-  "punti": "DA SOCAF",
+  "punti": [
+   [
+    "Aspirazione",
+    "Il motore a due stadi aspira e la vasca di recupero filtra le polveri ad acqua."
+   ],
+   [
+    "Vapore regolabile",
+    "Una manopola regola il vapore."
+   ],
+   [
+    "Detergente",
+    "Esce dal serbatoio integrato, con sistema Venturi."
+   ],
+   [
+    "Sicurezze",
+    "Manometro, pressostato, due termostati e sonda di mancanza d'acqua controllano la macchina."
+   ],
+   [
+    "Accessori",
+    "La gamma di accessori è in dotazione."
+   ]
+  ],
   "specifiche": [
    [
     "Alimentazione elettrica V/Hz",
-    "DA SOCAF"
+    "230 / 50"
    ],
    [
     "Resistenza caldaia n./Watt",
-    "DA SOCAF"
+    "doppia / 2.000"
    ],
    [
     "Caldaia",
-    "DA SOCAF"
+    "INOX 304 a doppia resistenza"
    ],
    [
     "Sensore livello acqua",
@@ -3517,7 +4436,28 @@
  },
  "/altri-macchinari/generatori-di-vapore/generatore-di-vapore-vapor-3000-plus/": {
   "paragrafo": "VAPOR 3000 A PLUS è una macchina professionale per la pulizia industriale. La ricarica automatica della caldaia ne permette l'uso illimitato. Le funzioni di vaporizzazione e aspirazione si usano anche separatamente.",
-  "punti": "DA SOCAF",
+  "punti": [
+   [
+    "Uso continuo",
+    "Lavora in continuo per oltre 8 ore."
+   ],
+   [
+    "Vapore regolabile",
+    "Una manopola regola il vapore."
+   ],
+   [
+    "Aspirazione",
+    "Il motore a due stadi aspira i residui e la vasca di recupero filtra le polveri ad acqua."
+   ],
+   [
+    "Sicurezze",
+    "Manometro, pressostato, due termostati e sonda di mancanza d'acqua controllano la macchina."
+   ],
+   [
+    "Scocca in inox",
+    "La scocca in INOX AISI 304 è inattaccabile dalla corrosione."
+   ]
+  ],
   "specifiche": [
    [
     "Alimentazione elettrica V/Hz",
@@ -3603,7 +4543,28 @@
  },
  "/altri-macchinari/generatori-di-vapore/generatore-di-vapore-vapor-9000/": {
   "paragrafo": "Il vapore è generato a pressione costante e pulisce senza prodotti chimici inquinanti. Le funzioni di vaporizzazione e aspirazione si usano anche separatamente. La scocca è in INOX AISI 304, inattaccabile dalla corrosione. Gli accessori sono tutti in dotazione.",
-  "punti": "DA SOCAF",
+  "punti": [
+   [
+    "Uso continuo",
+    "Lavora in continuo per oltre 8 ore."
+   ],
+   [
+    "Vapore regolabile",
+    "Una manopola regola il vapore."
+   ],
+   [
+    "Aspirazione",
+    "Il motore a due stadi aspira i residui e la vasca di recupero filtra le polveri ad acqua."
+   ],
+   [
+    "Sicurezze",
+    "Manometro, pressostato, due termostati e sonda di mancanza d'acqua controllano la macchina."
+   ],
+   [
+    "Detergente",
+    "Esce da un serbatoio esterno, con sistema Venturi."
+   ]
+  ],
   "specifiche": [
    [
     "Alimentazione elettrica V/Hz",
@@ -4112,8 +5073,9 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": [
@@ -4406,8 +5368,9 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": [
@@ -4899,8 +5862,9 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": [
@@ -4965,8 +5929,9 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": [
@@ -5035,8 +6000,9 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": [
@@ -5462,7 +6428,7 @@
   "approfondimenti": []
  },
  "/lavapavimenti/lavapavimenti-combinate/lavapavimenti-combinata-uomo-a-bordo-gmg/": {
-  "paragrafo": "GMG Combinata unisce una spazzatrice e una lavapavimenti uomo a bordo. È progettata per ambienti interni o esterni molto ampi: impianti produttivi, centri logistici, magazzini, parcheggi, stazioni ferroviarie, aeroporti e centri commerciali. L'autonomia arriva fino a 7 ore.",
+  "paragrafo": "GMG Combinata unisce una spazzatrice e una lavapavimenti uomo a bordo. È progettata per ambienti molto ampi: impianti produttivi, centri logistici, magazzini, parcheggi, stazioni ferroviarie, aeroporti e centri commerciali. L'autonomia arriva fino a 7 ore.",
   "punti": [
    [
     "30% più veloce",
@@ -5617,8 +6583,19 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
+   },
+   {
+    "nome": "Logistica",
+    "url": "/settori/logistica/",
+    "s": "logistica"
+   },
+   {
+    "nome": "Retail",
+    "url": "/settori/retail/",
+    "s": "retail"
    }
   ],
   "approfondimenti": [
@@ -5759,7 +6736,7 @@
   ],
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    },
@@ -6193,7 +7170,7 @@
   ],
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    },
@@ -7093,7 +8070,7 @@
   ],
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    },
@@ -8189,7 +9166,7 @@
   ],
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    },
@@ -8348,7 +9325,20 @@
  },
  "/altri-macchinari/lavatappezzeria/lavatessuti-aspirolava-lava/": {
   "paragrafo": "LAVA si usa anche come aspirapolvere e aspiraliquidi. Lava a iniezione-estrazione o a vapore e pulisce i tessuti con la spazzolatura. Funziona con acqua e detergente e sanifica e igienizza le superfici.",
-  "punti": "DA SOCAF",
+  "punti": [
+   [
+    "Superfici",
+    "Lava moquette, tappeti, tendaggi, interni di auto, poltrone, pavimenti e pareti."
+   ],
+   [
+    "Serbatoio detergente",
+    "Il serbatoio del detergente è da 6,2 litri."
+   ],
+   [
+    "Fusto da 27 litri",
+    "Il fusto ha una capacità totale di 27 litri."
+   ]
+  ],
   "specifiche": [
    [
     "Motore by-pass W",
@@ -8393,18 +9383,92 @@
   ]
  },
  "/lavastoviglie/lavapiatti/meiko-m-iclean-hxl/": {
-  "paragrafo": "La serie M-ICLEAN H riduce i tempi di lavaggio e migliora il clima nell'area di lavaggio.",
-  "punti": "DA SOCAF",
+  "paragrafo": "M-ICLEAN HXL lava due cesti da 500 × 500 mm sotto un'unica cappottina, fino a 120 cesti all'ora con il programma da 60 secondi. L'altezza di passaggio è di 505 mm.",
+  "punti": [
+   [
+    "Cappottina automatica",
+    "Si abbassa premendo un tasto o con un tocco leggero e si riapre da sola a fine ciclo."
+   ],
+   [
+    "Posizione del display",
+    "Il display in vetro si installa a destra, a sinistra o dove serve, ad altezza degli occhi."
+   ],
+   [
+    "Acciaio inox",
+    "Tubazioni di dosaggio e bracci di lavaggio e risciacquo sono in acciaio inox."
+   ],
+   [
+    "Recupero di calore",
+    "AirConcept, opzionale, recupera il calore delle fumane e lo riporta nel circuito dell'acqua."
+   ],
+   [
+    "Avvio automatico",
+    "Con il riconoscimento del cesto, opzionale, la cappottina si chiude e il programma parte da solo."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività teorica cesti/h",
+    "120 / 80 / 34"
+   ],
+   [
+    "Durata programmi s",
+    "60 / 90 / 210"
+   ],
+   [
+    "Cesto mm",
+    "2 × 500 × 500, fino a 540 × 500"
+   ],
+   [
+    "Altezza di passaggio mm",
+    "505"
+   ],
+   [
+    "Dimensioni (L × A × P) mm",
+    "1.180 × 1.520 × 750 (con manico 1.270 × 1.520 × 800)"
+   ],
+   [
+    "Alimentazione",
+    "400 V trifase 50 Hz"
+   ],
+   [
+    "Potenza nominale kW",
+    "20,1"
+   ],
+   [
+    "Risciacquo finale l/ciclo",
+    "4,8"
+   ],
+   [
+    "Capacità boiler l",
+    "18"
+   ],
+   [
+    "Capacità vasca l",
+    "54"
+   ],
+   [
+    "Rumorosità dB",
+    "67"
+   ],
+   [
+    "Classe di protezione",
+    "IP X5"
+   ],
+   [
+    "Peso netto kg",
+    "210"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
+   },
+   {
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -8412,15 +9476,19 @@
   "approfondimenti": []
  },
  "/lavastoviglie/lavapiatti/meiko-m-iclean-um/": {
-  "paragrafo": "DA SOCAF",
+  "paragrafo": "M-ICLEAN UM si installa sottobanco: è larga e profonda 600 mm. L'altezza di passaggio è di 315 mm.",
   "punti": [
    [
-    "Risparmio energetico",
-    "Il MODULO GiO integrato fa risparmiare fino al 21% di energia."
+    "Recupero di calore",
+    "ComfortAir, opzionale, fa risparmiare fino al 21% di energia e riduce il vapore fino all'80%."
+   ],
+   [
+    "Osmosi integrata",
+    "Il MODULO GiO, opzionale, è un'osmosi inversa integrata che desalinizza l'acqua. Non servono installazioni preliminari."
    ],
    [
     "Comandi semplici",
-    "I comandi sono semplici e intuitivi."
+    "I comandi sono semplici e intuitivi. L'impugnatura a LED è blu a macchina pronta, verde durante il lavaggio, rossa in caso di avviso."
    ],
    [
     "Private Label",
@@ -8433,14 +9501,67 @@
   ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività teorica cesti/h",
+    "40 / 30 / 20"
+   ],
+   [
+    "Durata programmi s",
+    "90 / 120 / 180"
+   ],
+   [
+    "Cesto mm",
+    "500 × 500"
+   ],
+   [
+    "Altezza di passaggio mm",
+    "315"
+   ],
+   [
+    "Dimensioni (L × A × P) mm",
+    "600 × 700 × 600"
+   ],
+   [
+    "Alimentazione",
+    "400 V trifase 50 Hz"
+   ],
+   [
+    "Potenza nominale kW",
+    "6,7"
+   ],
+   [
+    "Risciacquo finale l/ciclo",
+    "2,4"
+   ],
+   [
+    "Capacità boiler l",
+    "7,9"
+   ],
+   [
+    "Capacità vasca l",
+    "11"
+   ],
+   [
+    "Rumorosità dB",
+    "60"
+   ],
+   [
+    "Classe di protezione",
+    "IP X4"
+   ],
+   [
+    "Peso netto kg",
+    "63"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
+   },
+   {
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -8448,15 +9569,19 @@
   "approfondimenti": []
  },
  "/lavastoviglie/lavabicchieri/meiko-m-iclean-us/": {
-  "paragrafo": "DA SOCAF",
+  "paragrafo": "M-ICLEAN US è una lavabicchieri sottobanco per la ristorazione. L'altezza di passaggio di 315 mm la rende adatta anche ai boccali da birra più grandi.",
   "punti": [
    [
-    "Risparmio energetico",
-    "Il MODULO GiO integrato fa risparmiare fino al 21% di energia."
+    "Recupero di calore",
+    "ComfortAir, opzionale, fa risparmiare fino al 21% di energia e riduce il vapore fino all'80%."
+   ],
+   [
+    "Osmosi integrata",
+    "Il MODULO GiO, opzionale, è un'osmosi inversa integrata che desalinizza l'acqua. Non servono installazioni preliminari."
    ],
    [
     "Comandi semplici",
-    "I comandi sono semplici e intuitivi."
+    "I comandi sono semplici e intuitivi. L'impugnatura a LED è blu a macchina pronta, verde durante il lavaggio, rossa in caso di avviso."
    ],
    [
     "Private Label",
@@ -8469,50 +9594,231 @@
   ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività teorica cesti/h",
+    "40 / 30 / 20"
+   ],
+   [
+    "Durata programmi s",
+    "90 / 120 / 180"
+   ],
+   [
+    "Cesto mm",
+    "400 × 400"
+   ],
+   [
+    "Altezza di passaggio mm",
+    "315"
+   ],
+   [
+    "Dimensioni (L × A × P) mm",
+    "460 × 700 × 600"
+   ],
+   [
+    "Alimentazione",
+    "400 V trifase 50 Hz"
+   ],
+   [
+    "Potenza nominale kW",
+    "6,7"
+   ],
+   [
+    "Risciacquo finale l/ciclo",
+    "1,9"
+   ],
+   [
+    "Capacità boiler l",
+    "7"
+   ],
+   [
+    "Capacità vasca l",
+    "7,5"
+   ],
+   [
+    "Rumorosità dB",
+    "58"
+   ],
+   [
+    "Classe di protezione",
+    "IP X4"
+   ],
+   [
+    "Peso netto kg",
+    "56"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
    }
   ],
   "approfondimenti": []
  },
  "/lavastoviglie/lavaoggetti/meiko-premium-class-m-iclean-pf-s/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "M-ICLEAN PF-S è una lavaoggetti compatta: occupa meno di 1 m² e lava anche utensili ingombranti, cesti e mattarelli.",
+  "punti": [
+   [
+    "Sporco ostinato",
+    "L'elevata pressione di lavaggio elimina lo sporco ostinato."
+   ],
+   [
+    "Porta ribaltabile",
+    "La porta si abbassa e lascia libero l'accesso alla camera di lavaggio."
+   ],
+   [
+    "Programma breve",
+    "Con stoviglie poco sporche il programma breve fa risparmiare acqua, energia e prodotti chimici."
+   ],
+   [
+    "Griglia integrata",
+    "La griglia anti-ribaltamento, opzionale, tiene ferme le stoviglie leggere."
+   ],
+   [
+    "Recupero di calore",
+    "AirConcept, opzionale, recupera il calore delle fumane e lo riporta nel circuito dell'acqua."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività teorica cesti/h",
+    "30 / 15 / 10"
+   ],
+   [
+    "Durata programmi s",
+    "120 / 240 / 360 (con AirConcept 60 s in più)"
+   ],
+   [
+    "Cesto mm",
+    "608 × 700"
+   ],
+   [
+    "Altezza di passaggio mm",
+    "830"
+   ],
+   [
+    "Dimensioni (L × A × P) mm",
+    "775 × 1.868 × 898 (con AirConcept 775 × 2.271 × 898)"
+   ],
+   [
+    "Potenza totale kW",
+    "8,6 / 10,6 / 11,5 / 17,6 (con fusibili da 16 / 20 / 25 / 32 A)"
+   ],
+   [
+    "Acqua di risciacquo l/ciclo (variabile)",
+    "4,5"
+   ],
+   [
+    "Capacità vasca l",
+    "66"
+   ],
+   [
+    "Capacità boiler l",
+    "20"
+   ],
+   [
+    "Alimentazione",
+    "400 V trifase 50 Hz"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
+   },
+   {
+    "nome": "Retail",
+    "url": "/settori/retail/",
+    "s": "retail"
    }
   ],
   "approfondimenti": []
  },
  "/lavastoviglie/lavapiatti/meiko-upster-h500/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "UPSTER H500 è una lavastoviglie a cappottina che si carica di lato, anche con stoviglie alte o di grandi dimensioni. Abbassando la barra della cappottina il lavaggio parte in automatico.",
+  "punti": [
+   [
+    "Fumane dal retro",
+    "All'apertura le fumane escono dal retro, sul lato opposto al personale."
+   ],
+   [
+    "Consumo d'acqua",
+    "Ogni ciclo usa 2,6 litri di acqua pulita. Il sistema AktivPlus filtra più volte l'acqua della vasca, che resta pulita più a lungo."
+   ],
+   [
+    "In linea o ad angolo",
+    "Si installa in linea o ad angolo, con tavoli in diverse configurazioni."
+   ],
+   [
+    "Autopulizia",
+    "È automatica e comprende lo svuotamento della vasca."
+   ],
+   [
+    "Recupero di calore",
+    "AirConcept, opzionale, fa risparmiare fino al 18% di energia e riduce il vapore fino all'80%."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività teorica cesti/h",
+    "40 / 24 / 17"
+   ],
+   [
+    "Durata programmi s",
+    "90 / 150 / 210"
+   ],
+   [
+    "Cesto mm",
+    "500 × 500, fino a 540 × 500"
+   ],
+   [
+    "Altezza di passaggio mm",
+    "440"
+   ],
+   [
+    "Dimensioni (L × A × P) mm",
+    "635 × 1.470 × 750 (con maniglione 687 × 1.470 × 850)"
+   ],
+   [
+    "Alimentazione",
+    "400 V trifase 50 Hz"
+   ],
+   [
+    "Potenza nominale kW",
+    "10,6"
+   ],
+   [
+    "Risciacquo finale l/ciclo",
+    "2,6"
+   ],
+   [
+    "Capacità boiler l",
+    "10,5"
+   ],
+   [
+    "Capacità vasca l",
+    "22"
+   ],
+   [
+    "Rumorosità dB",
+    "67"
+   ],
+   [
+    "Classe di protezione",
+    "IP X4"
+   ],
+   [
+    "Peso netto kg",
+    "113"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -8520,36 +9826,151 @@
   "approfondimenti": []
  },
  "/lavastoviglie/lavastoviglie-a-traino/meiko-upster-k-m-280/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "UPSTER K-M 280 è una lavastoviglie a traino per la ristorazione. L'altezza di passaggio di 508 mm la rende adatta anche alle stoviglie ingombranti.",
+  "punti": [
+   [
+    "Recupero di calore",
+    "È integrato. Se il locale è aerato e ventilato, non serve un collegamento separato per l'aria di scarico."
+   ],
+   [
+    "Struttura modulare",
+    "La macchina si progetta in funzione dello spazio disponibile."
+   ],
+   [
+    "Utensili da cucina",
+    "La camera di lavaggio contiene anche contenitori Gastronorm, vassoi, recipienti e teglie da forno."
+   ],
+   [
+    "Display in vetro",
+    "Il display touch è ad altezza degli occhi e si usa anche con i guanti di gomma."
+   ],
+   [
+    "Parti blu",
+    "Il blu indica i componenti che il personale tocca, aziona o pulisce."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività cesti/h",
+    "140 (secondo DIN) / 180 / 210"
+   ],
+   [
+    "Cesto mm",
+    "500 × 500"
+   ],
+   [
+    "Altezza di passaggio mm",
+    "508"
+   ],
+   [
+    "Larghezza di passaggio mm",
+    "510"
+   ],
+   [
+    "Risciacquo finale l/h",
+    "160"
+   ],
+   [
+    "Potenza totale kW",
+    "23,5"
+   ],
+   [
+    "Lunghezza macchina mm",
+    "2.350"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
    }
   ],
   "approfondimenti": []
  },
  "/lavastoviglie/lavapiatti/meiko-upster-u-500/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "UPSTER U 500 è una lavastoviglie sottobanco con tre programmi, da 90, 120 e 240 secondi. La struttura a doppia parete isola la camera di lavaggio: la temperatura resta costante e il funzionamento è silenzioso.",
+  "punti": [
+   [
+    "Consumo d'acqua",
+    "Ogni ciclo usa 2,6 litri di acqua pulita. Il sistema AktivPlus filtra più volte l'acqua della vasca, che resta pulita più a lungo."
+   ],
+   [
+    "Avviamento delicato",
+    "L'avviamento delicato delle pompe protegge anche i bicchieri a stelo."
+   ],
+   [
+    "Autopulizia",
+    "A fine turno la macchina si pulisce da sé, con l'acqua già presente nella vasca. A mano si puliscono solo le zone segnate in blu."
+   ],
+   [
+    "Parti blu",
+    "Il blu indica i componenti che il personale tocca, aziona o pulisce."
+   ],
+   [
+    "Installazione",
+    "Il kit di raccordo per acqua, scarico e corrente e la pompa di scarico sono compresi nella macchina."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produttività teorica cesti/h",
+    "40 / 30 / 15"
+   ],
+   [
+    "Durata programmi s",
+    "90 / 120 / 240"
+   ],
+   [
+    "Cesto mm",
+    "500 × 500, fino a 540 × 500"
+   ],
+   [
+    "Altezza di passaggio mm",
+    "420"
+   ],
+   [
+    "Dimensioni (L × A × P) mm",
+    "600 × 820 × 600"
+   ],
+   [
+    "Alimentazione",
+    "400 V trifase 50 Hz, predisposta anche per 230 V monofase"
+   ],
+   [
+    "Potenza nominale kW",
+    "6,9"
+   ],
+   [
+    "Risciacquo finale l/ciclo",
+    "2,6"
+   ],
+   [
+    "Capacità boiler l",
+    "7"
+   ],
+   [
+    "Capacità vasca l",
+    "11"
+   ],
+   [
+    "Rumorosità dB",
+    "63"
+   ],
+   [
+    "Classe di protezione",
+    "IP X4"
+   ],
+   [
+    "Peso netto kg",
+    "72"
    ]
   ],
   "pdf": null,
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    }
@@ -8578,8 +9999,40 @@
   ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Motore HP max",
+    "2,5 - 4 (due versioni)"
+   ],
+   [
+    "Alimentazione V",
+    "220"
+   ],
+   [
+    "Frequenza Hz",
+    "50/60"
+   ],
+   [
+    "Velocità motore giri/min",
+    "155"
+   ],
+   [
+    "Larghezza di lavoro mm",
+    "450"
+   ],
+   [
+    "Utensili mm",
+    "3 × 140"
+   ],
+   [
+    "Serbatoio acqua l",
+    "20"
+   ],
+   [
+    "Dimensioni (L × A × P) cm",
+    "65 × 135 × 49"
+   ],
+   [
+    "Peso kg",
+    "71 (2,5 HP) - 88 (4 HP)"
    ]
   ],
   "pdf": [
@@ -8690,8 +10143,20 @@
   ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Capacità in acciaio verniciato l",
+    "24 / 50"
+   ],
+   [
+    "Pressione dell'aria bar",
+    "6-8"
+   ],
+   [
+    "Altra versione",
+    "Acciaio inox, 24 l"
+   ],
+   [
+    "In dotazione",
+    "Indicatore di livello, imbuto antiriflusso, pistola nebulizzatrice"
    ]
   ],
   "pdf": [
@@ -8700,8 +10165,9 @@
   ],
   "settori": [
    {
-    "nome": "DA SOCAF: settori",
-    "da_socaf": 1
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
    }
   ],
   "approfondimenti": []
@@ -11665,8 +13131,25 @@
   "approfondimenti": []
  },
  "/altri-macchinari/vasche-lavapezzi/vasca-lavapezzi-top-cleaner-1200-top-cleaner-1200-power/": {
-  "paragrafo": "DA SOCAF",
-  "punti": "DA SOCAF",
+  "paragrafo": "TOP CLEANER 1200 è una vasca manuale a freddo, in acciaio inox, con pennello a setole rigide. TOP CLEANER 1200 POWER lavora con acqua e detergente riscaldato.",
+  "punti": [
+   [
+    "Carico fino a 200 kg",
+    "La struttura sostiene fino a 200 kg."
+   ],
+   [
+    "Pezzi pesanti",
+    "Nella versione POWER i pezzi pesanti si caricano dall'alto con sistemi di trasporto."
+   ],
+   [
+    "Acciaio inox",
+    "Entrambi i modelli sono in acciaio inox."
+   ],
+   [
+    "Pennello",
+    "Il pennello a setole rigide dà l'azione meccanica di pulizia."
+   ]
+  ],
   "specifiche": [
    [
     "Modello",
@@ -11748,7 +13231,20 @@
  },
  "/altri-macchinari/vasche-lavapezzi/vasca-lavapezzi-top-cleaner-90-power/": {
   "paragrafo": "La pompa pneumatica a pescaggio alimenta il pennello erogatore: l'azione meccanica di sfregamento si unisce all'azione pulente del detergente riscaldato.",
-  "punti": "DA SOCAF",
+  "punti": [
+   [
+    "Lavaggio a caldo",
+    "Il lavaggio è manuale, con acqua e detergente riscaldati fino a 60 °C."
+   ],
+   [
+    "Zona di ammollo",
+    "Una sezione della vasca è dedicata all'ammollo dei pezzi."
+   ],
+   [
+    "Carico",
+    "Il carico sostenibile è di 30 kg."
+   ]
+  ],
   "specifiche": [
    [
     "Profondità",
@@ -12054,12 +13550,20 @@
   "approfondimenti": []
  },
  "/lavastoviglie/trattamento-acqua/walo-addolcitore-b8020066-av5c/": {
-  "paragrafo": "DA SOCAF",
+  "paragrafo": "AV5C è un addolcitore cabinato da 5 litri, a controllo crono-volumetrico. Scambia calcio e magnesio con sodio.",
   "punti": "DA SOCAF",
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Tipo",
+    "Crono-volumetrico, cabinato"
+   ],
+   [
+    "Capacità l",
+    "5"
+   ],
+   [
+    "Dimensioni cm",
+    "23 × 43,5 × 50"
    ]
   ],
   "pdf": null,
@@ -12073,11 +13577,36 @@
  },
  "/lavastoviglie/trattamento-acqua/walo-colibri-150-p/": {
   "paragrafo": "Impianto di trattamento acqua a osmosi inversa con produzione di 150 l/h, vaso di espansione da 12 l a 5 bar e filtro a carboni attivi incluso. Il tasto by-pass permette il servizio con acqua di rete.",
-  "punti": "DA SOCAF",
+  "punti": [
+   [
+    "Accesso frontale",
+    "Le membrane si estraggono frontalmente e i loro contenitori sono in acciaio inox."
+   ],
+   [
+    "Carboni attivi",
+    "Il filtro a carboni attivi è incluso."
+   ],
+   [
+    "Rubinetto di miscelazione",
+    "L'impianto ha un rubinetto per miscelare l'acqua."
+   ],
+   [
+    "Tre vani separati",
+    "Parte idraulica, ispezione e comandi elettrici sono in vani distinti."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produzione l/h",
+    "150"
+   ],
+   [
+    "Vaso di espansione",
+    "12 l a 5 bar"
+   ],
+   [
+    "Dimensioni cm",
+    "28 × 56 × 59,3"
    ]
   ],
   "pdf": null,
@@ -12090,12 +13619,25 @@
   "approfondimenti": []
  },
  "/lavastoviglie/trattamento-acqua/walo-colibri-c-150-a-compact/": {
-  "paragrafo": "Impianto di trattamento acqua a osmosi inversa con produzione di 150 l/h, vaso di espansione da 12 l a 5 bar e filtro a carboni attivi incluso. Il tasto by-pass permette il servizio con acqua di rete.",
-  "punti": "DA SOCAF",
+  "paragrafo": "COLIBRI C 150 A COMPACT produce 150 litri all'ora di acqua trattata a osmosi inversa. Misura 20 × 45,2 × 41,5 cm.",
+  "punti": [
+   [
+    "Acciaio inox",
+    "I contenitori delle membrane sono in acciaio inox."
+   ],
+   [
+    "By-pass",
+    "Un tasto permette il servizio con acqua di rete."
+   ]
+  ],
   "specifiche": [
    [
-    "DA SOCAF",
-    "dati tecnici della macchina"
+    "Produzione l/h",
+    "150"
+   ],
+   [
+    "Dimensioni cm",
+    "20 × 45,2 × 41,5"
    ]
   ],
   "pdf": null,
@@ -12187,7 +13729,7 @@
   ],
   "settori": [
    {
-    "nome": "Assistenza sociosanitaria",
+    "nome": "Sanità",
     "url": "/settori/assistenza-sociosanitaria/",
     "s": "assistenza-sociosanitaria"
    },
@@ -12202,6 +13744,441 @@
    "Il migliore aspirapolvere professionale per edilizia",
    "Per il tuo aspiratore la manutenzione si fa con 10 regole d’oro"
   ]
+ },
+ "/lavatrici/lavatrici-professionali/sp-10/": {
+  "paragrafo": "SP 10 è una lavatrice professionale compatta da 10 kg, per piccole strutture che fanno lavaggi frequenti: hotel, ristoranti, centri benessere e lavanderie self-service.",
+  "punti": [
+   [
+    "Tamburo inox",
+    "Il tamburo in acciaio inossidabile resiste all'usura e alla corrosione."
+   ],
+   [
+    "Centrifuga",
+    "Arriva a 1.200 giri/min e riduce i tempi di asciugatura."
+   ],
+   [
+    "Bilanciamento",
+    "Il sistema di bilanciamento gestisce i carichi sbilanciati e riduce vibrazioni e rumore."
+   ],
+   [
+    "SoftWash",
+    "La tecnologia SoftWash tratta i tessuti con delicatezza."
+   ]
+  ],
+  "specifiche": [
+   [
+    "Capacità kg",
+    "10"
+   ],
+   [
+    "Velocità di centrifuga giri/min",
+    "1.200"
+   ]
+  ],
+  "pdf": null,
+  "settori": [
+   {
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
+   }
+  ],
+  "approfondimenti": []
+ },
+ "/lavatrici/lavatrici-professionali/topline-9240/": {
+  "paragrafo": "TOPLINE 9240 è una lavatrice professionale da 8 kg. Ha 94 programmi pronti e 24 programmi liberi da impostare.",
+  "punti": [
+   [
+    "Cestello 3D",
+    "Il lavaggio 3D regola l'azione meccanica in base al tipo di biancheria, al carico e allo sporco."
+   ],
+   [
+    "Display da 4,3\"",
+    "Il display è grande e a colori."
+   ],
+   [
+    "Porta reversibile",
+    "La porta si apre a destra o a sinistra."
+   ],
+   [
+    "Collegamento al PC",
+    "L'interfaccia USB collega la lavatrice al software per PC."
+   ]
+  ],
+  "specifiche": [
+   [
+    "Capacità kg",
+    "8"
+   ],
+   [
+    "Volume cestello l",
+    "70"
+   ],
+   [
+    "Velocità di centrifuga giri/min",
+    "1.600"
+   ],
+   [
+    "Fattore G",
+    "690"
+   ],
+   [
+    "Umidità residua %",
+    "43"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "900 × 630 × 720 (profondità compresa la distanza dal muro)"
+   ],
+   [
+    "Peso kg",
+    "102"
+   ]
+  ],
+  "pdf": null,
+  "settori": [],
+  "approfondimenti": []
+ },
+ "/lavatrici/lavacentrifughe/gwh-105/": {
+  "paragrafo": "GWH 105 è una lavacentrifuga professionale da 12 kg. La centrifuga fino a 400 G lascia meno umidità nella biancheria e fa risparmiare nelle fasi di asciugatura e stiratura.",
+  "punti": [
+   [
+    "Pesatura dinamica",
+    "Il sistema brevettato DWS pesa il carico. Con la valvola di scarico da 3\" e la miscelazione dell'acqua fa risparmiare acqua e detergente."
+   ],
+   [
+    "Cesto a semisfere",
+    "Il cesto in acciaio inox ha una struttura a semisfere che protegge i capi dall'attrito."
+   ],
+   [
+    "Oblò a 180°",
+    "L'oblò si apre fino a 180° e agevola l'uso del carrello portabiancheria."
+   ],
+   [
+    "Display da 7\"",
+    "Il display si usa anche con i guanti."
+   ],
+   [
+    "Meno vibrazioni",
+    "Molle e ammortizzatori riducono le vibrazioni e il rumore in centrifuga."
+   ]
+  ],
+  "specifiche": [
+   [
+    "Capacità (rapporto 1:9) kg",
+    "6-12"
+   ],
+   [
+    "Capacità (rapporto 1:10) kg",
+    "5,3-10,5"
+   ],
+   [
+    "Volume cestello l",
+    "105"
+   ],
+   [
+    "Velocità di centrifuga giri/min",
+    "1.075"
+   ],
+   [
+    "Fattore G",
+    "400"
+   ],
+   [
+    "Umidità residua %",
+    "43-47"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "6 / 9 / 12"
+   ],
+   [
+    "Rumorosità dB",
+    "< 65"
+   ],
+   [
+    "Diametro oblò mm",
+    "410"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.225 × 795 × 763"
+   ],
+   [
+    "Peso netto kg",
+    "215"
+   ]
+  ],
+  "pdf": null,
+  "settori": [
+   {
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
+   },
+   {
+    "nome": "Sanità",
+    "url": "/settori/assistenza-sociosanitaria/",
+    "s": "assistenza-sociosanitaria"
+   }
+  ],
+  "approfondimenti": []
+ },
+ "/lavatrici/lavacentrifughe/gwh-135/": {
+  "paragrafo": "GWH 135 è una lavacentrifuga professionale da 15 kg. La centrifuga fino a 400 G lascia meno umidità nella biancheria e fa risparmiare nelle fasi di asciugatura e stiratura.",
+  "punti": [
+   [
+    "Pesatura dinamica",
+    "Il sistema brevettato DWS pesa il carico. Con la valvola di scarico da 3\" e la miscelazione dell'acqua fa risparmiare acqua e detergente."
+   ],
+   [
+    "Cesto a semisfere",
+    "Il cesto in acciaio inox ha una struttura a semisfere che protegge i capi dall'attrito."
+   ],
+   [
+    "Oblò a 180°",
+    "L'oblò si apre fino a 180° e agevola l'uso del carrello portabiancheria."
+   ],
+   [
+    "Display da 7\"",
+    "Il display si usa anche con i guanti."
+   ],
+   [
+    "Meno vibrazioni",
+    "Molle e ammortizzatori riducono le vibrazioni e il rumore in centrifuga."
+   ]
+  ],
+  "specifiche": [
+   [
+    "Capacità (rapporto 1:9) kg",
+    "7,5-15"
+   ],
+   [
+    "Capacità (rapporto 1:10) kg",
+    "6,75-13,5"
+   ],
+   [
+    "Volume cestello l",
+    "135"
+   ],
+   [
+    "Velocità di centrifuga giri/min",
+    "1.075"
+   ],
+   [
+    "Fattore G",
+    "400"
+   ],
+   [
+    "Umidità residua %",
+    "43-47"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "9 / 12"
+   ],
+   [
+    "Rumorosità dB",
+    "< 65"
+   ],
+   [
+    "Diametro oblò mm",
+    "410"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.225 × 795 × 903"
+   ],
+   [
+    "Peso netto kg",
+    "260"
+   ]
+  ],
+  "pdf": null,
+  "settori": [
+   {
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
+   },
+   {
+    "nome": "Sanità",
+    "url": "/settori/assistenza-sociosanitaria/",
+    "s": "assistenza-sociosanitaria"
+   }
+  ],
+  "approfondimenti": []
+ },
+ "/lavatrici/lavacentrifughe/gwh-240/": {
+  "paragrafo": "GWH 240 è una lavacentrifuga professionale da 27 kg. La centrifuga fino a 400 G lascia meno umidità nella biancheria e fa risparmiare nelle fasi di asciugatura e stiratura.",
+  "punti": [
+   [
+    "Pesatura dinamica",
+    "Il sistema brevettato DWS pesa il carico. Con la valvola di scarico da 3\" e la miscelazione dell'acqua fa risparmiare acqua e detergente."
+   ],
+   [
+    "Cesto a semisfere",
+    "Il cesto in acciaio inox ha una struttura a semisfere che protegge i capi dall'attrito."
+   ],
+   [
+    "Oblò a 180°",
+    "L'oblò si apre fino a 180° e agevola l'uso del carrello portabiancheria."
+   ],
+   [
+    "Display da 7\"",
+    "Il display si usa anche con i guanti."
+   ],
+   [
+    "Meno vibrazioni",
+    "Molle e ammortizzatori riducono le vibrazioni e il rumore in centrifuga."
+   ]
+  ],
+  "specifiche": [
+   [
+    "Capacità (rapporto 1:9) kg",
+    "13,5-27"
+   ],
+   [
+    "Capacità (rapporto 1:10) kg",
+    "12-24"
+   ],
+   [
+    "Volume cestello l",
+    "240"
+   ],
+   [
+    "Velocità di centrifuga giri/min",
+    "980"
+   ],
+   [
+    "Fattore G",
+    "400"
+   ],
+   [
+    "Umidità residua %",
+    "43-47"
+   ],
+   [
+    "Riscaldamento elettrico kW",
+    "18"
+   ],
+   [
+    "Rumorosità dB",
+    "< 65"
+   ],
+   [
+    "Diametro oblò mm",
+    "460"
+   ],
+   [
+    "Dimensioni (A × L × P) mm",
+    "1.432 × 970 × 1.081"
+   ],
+   [
+    "Peso netto kg",
+    "435"
+   ]
+  ],
+  "pdf": null,
+  "settori": [
+   {
+    "nome": "Ho.Re.Ca.",
+    "url": "/settori/horeca/",
+    "s": "horeca"
+   },
+   {
+    "nome": "Sanità",
+    "url": "/settori/assistenza-sociosanitaria/",
+    "s": "assistenza-sociosanitaria"
+   }
+  ],
+  "approfondimenti": []
+ },
+ "/lavapavimenti/lavapavimenti-uomo-terra/maxima-55-bt-pro/": {
+  "paragrafo": "MAXIMA 55 BT PRO è una lavapavimenti robusta, adatta a supermercati, magazzini, reparti di produzione, palestre, autosaloni e officine. Il corpo macchina protegge i componenti in caso di urti accidentali.",
+  "punti": [
+   [
+    "Comandi e programmi",
+    "Il pannello di controllo ha comandi soft touch e programmi a zona."
+   ],
+   [
+    "Eco Mode",
+    "Nella pulizia di manutenzione riduce l'uso di soluzione detergente fino al 50% e di energia fino al 61%, rispetto all'uso senza Eco Mode."
+   ],
+   [
+    "Start&Stop",
+    "Nelle soste momentanee la spazzola, la trazione e il flusso dell'acqua si spengono da soli."
+   ],
+   [
+    "Spazzola automatica",
+    "La spazzola si aggancia e si sgancia in automatico."
+   ],
+   [
+    "Manutenzione semplice",
+    "Le parti da pulire a fine turno si riconoscono dal colore giallo."
+   ]
+  ],
+  "specifiche": [
+   [
+    "Produttività teorica fino a m²/h",
+    "2.035"
+   ],
+   [
+    "Larghezza lavoro mm",
+    "550"
+   ],
+   [
+    "Pressione sulle spazzole (min. - max) kg",
+    "21 - 45"
+   ],
+   [
+    "Serbatoio soluzione / recupero l",
+    "60 / 65"
+   ],
+   [
+    "Alimentazione/Trazione V",
+    "24 / aut."
+   ],
+   [
+    "Autonomia batterie fino a h",
+    "3,2"
+   ],
+   [
+    "Dimensioni macchina L x h x l mm",
+    "1.299 x 1.097 x 558"
+   ],
+   [
+    "Larghezza tergipavimento mm",
+    "712"
+   ],
+   [
+    "Peso macchina in lavoro (GVW) kg",
+    "247"
+   ],
+   [
+    "Livello acustico dB(A)",
+    "66,8 (60,2 in Eco Mode)"
+   ]
+  ],
+  "pdf": null,
+  "settori": [
+   {
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
+   },
+   {
+    "nome": "Logistica",
+    "url": "/settori/logistica/",
+    "s": "logistica"
+   },
+   {
+    "nome": "Retail",
+    "url": "/settori/retail/",
+    "s": "retail"
+   }
+  ],
+  "approfondimenti": []
  }
 };
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }

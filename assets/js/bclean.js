@@ -135,9 +135,9 @@ window.SOCAF_BCLEAN = {
        ]
       },
       "scheda": {
-       "lede": "[DA SOCAF: tipo di prodotto]",
+       "lede": "Detergente neutro profumato in gel per il bagno",
        "gialli": [
-        "lede"
+
        ]
       }
      }
@@ -215,9 +215,9 @@ window.SOCAF_BCLEAN = {
        ]
       },
       "scheda": {
-       "lede": "[DA SOCAF: tipo di prodotto]",
+       "lede": "Detergente per vetri e cristalli",
        "gialli": [
-        "lede"
+
        ]
       }
      }
@@ -312,9 +312,9 @@ window.SOCAF_BCLEAN = {
        ]
       },
       "scheda": {
-       "lede": "[DA SOCAF: tipo di prodotto e impiego di CLOR PRESS]",
+       "lede": "Cloro attivo in compresse effervescenti",
        "gialli": [
-        "lede"
+
        ]
       }
      }
@@ -473,9 +473,9 @@ window.SOCAF_BCLEAN = {
        ]
       },
       "scheda": {
-       "lede": "[DA SOCAF: tipo di prodotto]",
+       "lede": "Detergente per pavimenti",
        "gialli": [
-        "lede"
+
        ]
       }
      }
@@ -493,9 +493,9 @@ window.SOCAF_BCLEAN = {
        ]
       },
       "scheda": {
-       "lede": "[DA SOCAF: tipo di prodotto]",
+       "lede": "Detergente per pavimenti",
        "gialli": [
-        "lede"
+
        ]
       }
      }
@@ -726,7 +726,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -738,12 +738,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE <span class=\"todo\">[DA SOCAF: numero di licenza]</span>",
-         1
+         "Ecolabel UE, licenza IT/020/032"
         ],
         [
          "Composizione e dati tecnici",
-         "<span class=\"todo\">[DA FORNIRE]</span>"
+         "Base alcolica. Per vetri, cristalli, specchi, parti cromate, scrivanie, schermi, laminati, ceramiche e acciaio inox. Non lascia aloni."
         ]
        ]
       }
@@ -826,7 +825,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -838,12 +837,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE <span class=\"todo\">[DA SOCAF: numero di licenza]</span>",
-         1
+         "Ecolabel UE, licenza IT/020/032"
         ],
         [
          "Composizione e dati tecnici",
-         "<span class=\"todo\">[DA FORNIRE]</span>"
+         "A base di acido citrico, per la pulizia quotidiana del bagno. Rimuove sporco, residui di sapone, velature calcaree e macchie d'acqua senza intaccare le cromature."
         ]
        ]
       }
@@ -926,7 +924,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -938,12 +936,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE <span class=\"todo\">[DA SOCAF: numero di licenza]</span>",
-         1
+         "Ecolabel UE, licenza IT/020/032"
         ],
         [
-         "Composizione e dati tecnici",
-         "<span class=\"todo\">[DA FORNIRE]</span>"
+         "Utilizzo",
+         "A base di acido citrico e acido lattico. Rimuove residui calcarei e tartaro dalle superfici dure."
         ]
        ]
       }
@@ -1025,7 +1022,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -1037,12 +1034,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE <span class=\"todo\">[DA SOCAF: numero di licenza]</span>",
-         1
+         "Ecolabel UE, licenza IT/020/032"
         ],
         [
-         "Composizione e dati tecnici",
-         "<span class=\"todo\">[DA FORNIRE]</span>"
+         "Utilizzo",
+         "In gel, per la tazza WC. Rimuove sporco e calcare e aderisce alle superfici. Profumo di pino e larice."
         ]
        ]
       }
@@ -1095,7 +1091,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -1107,12 +1103,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE, licenza [DA SOCAF: numero di licenza di questo prodotto] <span class=\"todo\"></span>",
-         1
+         "Ecolabel UE, licenza IT/020/032"
         ],
         [
-         "Composizione e dati tecnici",
-         "<span class=\"todo\">[DA FORNIRE]</span>"
+         "Utilizzo",
+         "Sgrassante concentrato con azione deodorante, per la manutenzione quotidiana. Senza risciacquo."
         ]
        ]
       }
@@ -1148,7 +1143,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -1160,13 +1155,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE <span class=\"todo\">[DA SOCAF: numero di licenza]</span>",
-         1
+         "Ecolabel UE, licenza IT/020/032"
         ],
         [
          "Utilizzo",
-         "[DA SOCAF: campo di impiego del prodotto]<span class=\"todo\"></span>",
-         1
+         "Sgrassante concentrato con azione deodorante, per la manutenzione quotidiana. Senza risciacquo."
         ]
        ]
       }
@@ -1195,7 +1188,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -1207,12 +1200,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE, licenza [DA SOCAF: numero di licenza di questo prodotto] <span class=\"todo\"></span>",
-         1
+         "Ecolabel UE, licenza IT/020/032"
         ],
         [
-         "Composizione e dati tecnici",
-         "<span class=\"todo\">[DA FORNIRE]</span>"
+         "Utilizzo",
+         "Per tutte le superfici. Elimina sporco ostinato, grassi, oli e residui di cibo."
         ]
        ]
       }
@@ -1241,7 +1233,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -1253,12 +1245,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE, licenza [DA SOCAF: numero di licenza di questo prodotto] <span class=\"todo\"></span>",
-         1
+         "Ecolabel UE, licenza IT/019/024"
         ],
         [
-         "Composizione e dati tecnici",
-         "<span class=\"todo\">[DA FORNIRE]</span>"
+         "Utilizzo",
+         "Concentrato a pH neutro per il lavaggio manuale di piatti e stoviglie. Sgrassa incrostazioni e residui di cibo."
         ]
        ]
       }
@@ -1287,7 +1278,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -1299,12 +1290,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE, licenza [DA SOCAF: numero di licenza di questo prodotto] <span class=\"todo\"></span>",
-         1
+         "Ecolabel UE, licenza IT/038/014"
         ],
         [
-         "Composizione e dati tecnici",
-         "<span class=\"todo\">[DA FORNIRE]</span>"
+         "Utilizzo",
+         "A base di idrossido di potassio, per il lavaggio a macchina con acque dure, oltre i 25-30 gradi francesi."
         ]
        ]
       }
@@ -1333,7 +1323,7 @@ window.SOCAF_BCLEAN = {
        "tabella": [
         [
          "Marchio",
-         "BClean"
+         "Bclean"
         ],
         [
          "Linea",
@@ -1345,12 +1335,11 @@ window.SOCAF_BCLEAN = {
         ],
         [
          "Certificazione",
-         "Ecolabel UE, licenza [DA SOCAF: numero di licenza di questo prodotto] <span class=\"todo\"></span>",
-         1
+         "Ecolabel UE, licenza IT/038/014"
         ],
         [
          "Composizione e dati tecnici",
-         "<span class=\"todo\">[DA FORNIRE]</span>"
+         "A pH acido, per lavastoviglie professionali. Adatto ad acque dure o con molti sali: elimina le incrostazioni calcaree."
         ]
        ]
       }
