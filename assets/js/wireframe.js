@@ -1273,7 +1273,10 @@
      e in basso; nella galleria il riquadro prende il formato 5:4 della foto (.foto-5x4): niente bande ai lati, niente tagli */
   var FOTO_MODELLI = { 'mini': 'macchine/mini.webp', 'i-mop-xl': 'macchine/i-mop-xl.webp', 'la-511-40-bt': 'macchine/la-511-40-bt.webp',
     'la-560-67-b': 'macchine/la-560-67-b.webp', 'sw-3000': 'macchine/sw-3000.webp', 'af-inox-200-15-200-21-250-15': 'macchine/af-inox-200-15.webp',
-    'hot-modus-2015-tst-2021-tst': 'macchine/hot-modus.webp', 'psl': 'macchine/psl-200.webp' };   /* PSL: foto della serie PSL 200, non della PSL HOT */
+    'hot-modus-2015-tst-2021-tst': 'macchine/hot-modus.webp', 'psl': 'macchine/psl-200.webp',   /* PSL: foto della serie PSL 200, non della PSL HOT */
+    /* 22/12/2026 (Sara, foto inviate per le righe « Variante da confermare » della checklist) */
+    'magna-base-magna-plus-magna-cylindrical': 'macchine/magna.webp', 'sp-1000': 'macchine/sp-1000.webp', 'pb-115-e': 'macchine/pb-115-e.webp',
+    'pb-200d': 'macchine/pb-200-d.webp', 'spl-200-201-tsi': 'macchine/spl-200-tsi.webp', 'hc-pro-13-l-hc-pro-13-h': 'macchine/hc-pro-13.webp' };
   /* galleria della serie LA 651/751/851: copertina = master LA751 già approvato (la stessa foto della copertina Uomo a bordo), poi LA851 */
   var GALLERIE_MODELLI = { 'la-651-110-b-la-751-110-b-la-851-110-b': ['lavapavimenti/sub-lavapavimenti-uomo-bordo-la751.webp', 'macchine/la-851-110-b.webp'] };
   /* card con foto approvate solo nelle pagine indicate dalla checklist: chiave della pagina → chiave del nome della card */
