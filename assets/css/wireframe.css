@@ -10757,3 +10757,14 @@ body.pagina-interna:is([data-slug="/azienda/chi-siamo/"],[data-slug="/azienda/la
 .rd-foto.rd-foto-ph{background:#d5d9de}
 /* 23/12/2026 · battitappeto SEBO BS 360 (foto verticale su fondo bianco): intera anche nelle miniature della scheda, soggetto mai tagliato */
 .thumb img[src*="sub-battitappeti-sebo-bs360"]{object-fit:contain !important;object-position:center !important;background:#fff !important}
+/* 23/12/2026 (Sara: « sistema queste cose ») · consenso privacy: resta su una riga quando c'è spazio (182.2), altrimenti va a capo
+   dentro il modulo; prima (nowrap) tra circa 1000 e 1150 px usciva dal riquadro. Vale per tutti i moduli, home compresa. */
+body .form .consent:not(.consent-lungo),
+body[data-pagina="home"] .row-form .form .consent{white-space:normal !important;min-width:0}
+body .form .consent > :last-child{min-width:0;flex:1 1 auto}
+/* 23/12/2026 · percorso di navigazione: mai puntini (regola « mai troncare »). Se la riga non basta, l'ultima voce
+   va sotto e le parole vanno a capo intere (sostituisce 92.1 per l'ultima voce). */
+body > .wrap > .crumbs{flex-wrap:wrap;row-gap:2px;overflow:visible}
+body > .wrap > .crumbs > :last-child{white-space:normal;overflow:visible;text-overflow:clip;flex:0 1 auto;min-width:0;overflow-wrap:normal;hyphens:manual}
+/* quando va a capo, le due righe si bilanciano: niente parola sola sulla seconda riga */
+body .form .consent:not(.consent-lungo),body .form .consent:not(.consent-lungo) > :last-child{text-wrap:balance}
