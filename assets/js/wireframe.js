@@ -1895,11 +1895,11 @@
       'lavamoquette': { nome: 'Lavamoquette', h1: 'Noleggio lavamoquette e lavatappezzeria', plur: 'lavamoquette', sing: 'una lavamoquette', famcat: 'altri-macchinari', usato: 'altri-macchinari-usati',
         subs: ['altri-macchinari/lavatappezzeria'] },
       /* 22/12/2026 (Sara): pagina Noleggio aspiratori. Testi del copywriter in NOL_COPY.aspiratori e in testi-pagine.js ("/noleggio/aspiratori/").
-         Il copy non ha il riquadro « usato »: al suo posto il segno « da aggiungere dal copywriter » (daCopy), diverso dal giallo DA SOCAF.
+         Il riquadro « usato » è arrivato dal copywriter il 23/12/2026 (prima: segno « da aggiungere dal copywriter », daCopy).
          h1 qui sotto = nome della card di /noleggio/; dal 23/12/2026 (Sara) è anche l'H1 della pagina.
          Le, nuovaH, usatoNome: accordo al maschile delle etichette del modello (come per « I 25 aspiratori del catalogo »). */
       'aspiratori': { nome: 'Aspiratori', h1: 'Noleggio aspiratori', plur: 'aspiratori', sing: 'un aspiratore', famcat: 'aspiratori', usato: 'aspiratori-usati',
-        Le: 'Gli', nuovaH: 'Preferisci acquistarlo nuovo?', usatoNome: 'Aspiratori usati', daCopy: { usaH: 'Titolo', usaP: 'Testo' } },   /* 23/12/2026 (Sara): « come h1 metti "Noleggio aspiratori" » → H1 = h1 qui sopra */
+        Le: 'Gli', nuovaH: 'Preferisci acquistarlo nuovo?', usatoNome: 'Aspiratori usati' },   /* 23/12/2026: riquadro « usato » scritto dal copywriter (usaH in NOL_COPY.aspiratori, usatoTesto in testi-pagine.js): via il segno « da aggiungere » */   /* 23/12/2026 (Sara): « come h1 metti "Noleggio aspiratori" » → H1 = h1 qui sopra */
       /* 10/12/2026 (punto 8.4): pagine nuove, stessa impostazione delle altre famiglie a noleggio; testi da scrivere (copywriter) */
       'lavatrici': { nome: 'Lavatrici', h1: 'Noleggio lavatrici professionali', plur: 'lavatrici', sing: 'una lavatrice', famcat: 'lavatrici', nuovo: '8.4', usato: 'lavatrici-usate' },
       'lavastoviglie': { nome: 'Lavastoviglie', h1: 'Noleggio lavastoviglie professionali', plur: 'lavastoviglie', sing: 'una lavastoviglie', famcat: 'lavastoviglie', nuovo: '8.4', usato: 'lavastoviglie-usate' }
@@ -2018,6 +2018,7 @@
     var NOL_COPY = {
       /* 22/12/2026 (copy) */
       aspiratori: {
+        usaH: 'Oppure usato e garantito',   /* 23/12/2026: copywriter, « Testi_mancanti_MIRA_MARVEL_aspiratori_2026-12-23.docx » (« come nelle altre pagine di noleggio, al maschile ») */
         "title": "Noleggio aspiratori industriali e professionali | Socaf",
         "meta": "Noleggio aspiratori Socaf: professionali, industriali, per olio e trucioli e certificati ATEX, da 1 giorno a 6 mesi o da 24 a 60 mesi. Richiedi un preventivo.",
         "lede": "Con il noleggio Socaf hai l'aspiratore adatto al lavoro: professionale, industriale, per olio e trucioli o certificato ATEX. Lo noleggi a breve termine, da 1 giorno a 6 mesi, o a lungo termine, da 24 a 60 mesi. Formazione all'uso e assistenza tecnica, con i materiali di consumo, sono incluse in entrambe le formule; nel noleggio a lungo termine anche consegna e manutenzione.",

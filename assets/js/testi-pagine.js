@@ -1452,6 +1452,7 @@ window.SOCAF_TESTI_PAGINE = {
   "/noleggio/aspiratori/": {
     /* 22/12/2026 (copy) */
     senzaApprofondimenti: true,
+    usatoTesto: "Gli aspiratori usati sono controllati, ricondizionati e garantiti da 3 a 12 mesi.",   /* 23/12/2026: copywriter, « Testi_mancanti_MIRA_MARVEL_aspiratori_2026-12-23.docx » */
     faq: [
       ["Posso provare un aspiratore prima di comprarlo?", "Sì: l'aspiratore si prova gratis nel tuo ambiente di lavoro, senza obbligo d'acquisto, e il trasferimento è a carico di Socaf. Con il noleggio lo provi prima di impegnarti in un acquisto. È utile quando non hai esperienza con una macchina o una tecnologia."],
       ["Da cosa dipende il canone di noleggio?", "Dipende dal tipo di macchina, dalle sue dimensioni e dalla durata del noleggio. Un consulente Socaf valuta le tue esigenze e ti prepara un preventivo personalizzato."],

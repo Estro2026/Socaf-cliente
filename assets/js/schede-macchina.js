@@ -10298,6 +10298,179 @@
    "I robot Socaf: la pulizia ai tempi dell’industria 4.0"
   ]
  },
+ "/robot/robot-lavapavimenti/robot-lavapavimenti-mira/": {
+  "paragrafo": "MIRA spazza e lava in un'unica passata, senza una fase preliminare di raccolta dello sporco. La struttura compatta si muove anche tra corsie strette e spazi ridotti, in negozi, supermercati e altri ambienti con layout densi. L'avvio automatico e il serbatoio di recupero autopulente riducono i tempi di preparazione e la manutenzione ordinaria.",
+  "punti": [
+   [
+    "Unica passata",
+    "La spazzola a rullo anteriore raccoglie polvere e detriti, le doppie spazzole a disco con pressione fino a 25 kg rimuovono sporco e macchie ostinate. I tempi di intervento si riducono fino al 50%."
+   ],
+   [
+    "Spazi ristretti",
+    "Passa in 660 mm e si muove tra corsie strette, corridoi e aree sotto gli scaffali."
+   ],
+   [
+    "Mappatura automatica",
+    "Con l'intelligenza artificiale e il LiDAR 3D crea mappe e attività di pulizia e riconosce tappeti, superfici vetrate, scale mobili, persone e ostacoli temporanei."
+   ],
+   [
+    "Configurazione rapida",
+    "Un supermercato di 3.000 m² si configura in circa 20 minuti. Se il layout cambia, la mappa si aggiorna in tempo reale."
+   ],
+   [
+    "Sistema autopulente",
+    "Il serbatoio delle acque reflue e il circuito di aspirazione si lavano automaticamente. Il sistema previene accumuli di sporco e cattivi odori e riduce la manutenzione."
+   ]
+  ],
+  "specifiche": [
+   [
+    "Dimensioni (Lu × La × A) mm",
+    "680 × 550 × 900"
+   ],
+   [
+    "Larghezza di lavaggio mm",
+    "400"
+   ],
+   [
+    "Larghezza di spazzamento mm",
+    "750"
+   ],
+   [
+    "Serbatoio acqua pulita l",
+    "22"
+   ],
+   [
+    "Serbatoio acqua di recupero l",
+    "20"
+   ],
+   [
+    "Produttività teorica m²/h",
+    "2.016"
+   ],
+   [
+    "Pressione massima della spazzola kg",
+    "25"
+   ],
+   [
+    "Larghezza minima di passaggio mm",
+    "660"
+   ],
+   [
+    "Diametro minimo di inversione a U mm",
+    "950"
+   ],
+   [
+    "Pendenza massima superabile °",
+    "6"
+   ],
+   [
+    "Accessori (optional)",
+    "Stazione WS-05: ricarica la batteria, riempie il serbatoio dell'acqua pulita e scarica le acque reflue"
+   ]
+  ],
+  "settori": [
+   {
+    "nome": "Retail",
+    "url": "/settori/retail/",
+    "s": "retail"
+   }
+  ]
+ },
+ "/robot/robot-lavapavimenti/robot-lavapavimenti-marvel/": {
+  "paragrafo": "Con le spazzole laterali doppie e le spazzole a disco posteriori, MARVEL spazza e lava in un'unica passata. Ha una batteria da 120 Ah e serbatoi maggiorati per acqua pulita e di recupero: lavora più a lungo e copre superfici più estese, con meno tempi di fermo.",
+  "punti": [
+   [
+    "Navigazione",
+    "Con il LiDAR 3D e la visione a 360° rileva persone, veicoli e ostacoli, per una navigazione precisa e sicura anche in ambienti dinamici."
+   ],
+   [
+    "Gestione da remoto",
+    "La localizzazione SLAM mappa gli spazi e pianifica percorsi efficienti. Configurazione e gestione si fanno da remoto."
+   ],
+   [
+    "Pressione di lavaggio",
+    "La pressione fino a 55 kg rimuove anche lo sporco più ostinato e i residui incrostati."
+   ],
+   [
+    "Unica passata",
+    "Le doppie spazzole laterali anteriori portano polvere fine e detriti nella vaschetta di raccolta, le spazzole a disco posteriori rimuovono macchie e sporco."
+   ],
+   [
+    "Sistema autopulente",
+    "L'autopulizia del serbatoio delle acque reflue riduce gli interventi manuali di manutenzione e limita l'accumulo di residui."
+   ]
+  ],
+  "specifiche": [
+   [
+    "Dimensioni (Lu × La × A) mm",
+    "1.250 × 820 × 1.150"
+   ],
+   [
+    "Larghezza di lavaggio mm",
+    "600"
+   ],
+   [
+    "Velocità massima m/s",
+    "1,4"
+   ],
+   [
+    "Produttività teorica m²/h",
+    "3.024"
+   ],
+   [
+    "Serbatoio acqua pulita l",
+    "80"
+   ],
+   [
+    "Serbatoio acqua di recupero l",
+    "70"
+   ],
+   [
+    "Larghezza minima di passaggio mm",
+    "900"
+   ],
+   [
+    "Diametro minimo di inversione a U mm",
+    "1.300"
+   ],
+   [
+    "Pendenza superabile %",
+    "15"
+   ],
+   [
+    "Pressione di lavaggio kg",
+    "fino a 55"
+   ],
+   [
+    "Batteria LFP Ah",
+    "120"
+   ],
+   [
+    "Autonomia in modalità lavaggio h",
+    "3-5"
+   ],
+   [
+    "Autonomia della batteria h",
+    "5-10"
+   ],
+   [
+    "Accessori (optional)",
+    "Stazione WS-05: ricarica la batteria, riempie il serbatoio dell'acqua pulita e scarica le acque reflue"
+   ]
+  ],
+  "settori": [
+   {
+    "nome": "Industria",
+    "url": "/settori/industria/",
+    "s": "industria"
+   },
+   {
+    "nome": "Logistica",
+    "url": "/settori/logistica/",
+    "s": "logistica"
+   }
+  ]
+ },
  "/robot/robot-spazzatrici/robot-spazzatrice-beetle/": {
   "paragrafo": "Il motore di aspirazione ad alta potenza raccoglie polvere fine, sabbia e materiali più grandi come scarti di carta, bottiglie e trucioli di legno. Il filtraggio HEPA, con pulizia automatica dopo ogni attività, trattiene le polveri sottili nel cestino. Beetle lavora anche con scarsa illuminazione, in aree con attività frequenti o in vasti spazi aperti.",
   "punti": [
