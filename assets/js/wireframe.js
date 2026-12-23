@@ -51,10 +51,10 @@
     { label: 'Noleggio', type: 'flat', href: '/noleggio/' },
     /* settori in ordine alfabetico; 10/12/2026 (punto 9): Officine ed Edilizia escono, sono comprese in Industria */
     { label: 'Settori', type: 'drop', note: 'Nessuna pagina nel menu', items: [
-      ['Sanità', '/settori/assistenza-sociosanitaria/'], ['Ho.Re.Ca.', '/settori/horeca/'],
+      ['Ho.Re.Ca.', '/settori/horeca/'],
       ['Imprese di pulizia', '/settori/imprese-di-pulizia/'], ['Industria', '/settori/industria/'],
       ['Logistica', '/settori/logistica/'], ['Pubblica Amministrazione', '/settori/pubblica-amministrazione/'],
-      ['Retail', '/settori/retail/']
+      ['Retail', '/settori/retail/'], ['Sanità', '/settori/assistenza-sociosanitaria/']
     ]},
     { label: 'Detergenti, attrezzature e consumabili', type: 'flat', href: '/prodotti-per-la-pulizia/' },
     { label: 'Servizi', type: 'drop', note: 'Nessuna pagina propria', items: [
@@ -5902,9 +5902,10 @@
 
 /* 10/12/2026 (Sara, APPROVATO): i settori in ordine alfabetico ovunque (icone, « Dove si usano », menu, footer, elenchi),
    come chiesto dal cliente in « modifiche sito 2.0 » (OP-20). Ordine per il nome che si legge sul sito:
-   Assistenza sociosanitaria, Ho.Re.Ca., Imprese di pulizia, Industria, Logistica, Pubblica Amministrazione, Retail. 12/12/2026: il nome del cliente « Assistenza sociosanitaria » (modifiche sito 1) sostituisce « Sanità » del copywriter e va in testa all'ordine alfabetico. 22/12/2026 (copy): il nome è di nuovo « Sanità » (REWORK SITO 3 del cliente). */
+   Assistenza sociosanitaria, Ho.Re.Ca., Imprese di pulizia, Industria, Logistica, Pubblica Amministrazione, Retail. 12/12/2026: il nome del cliente « Assistenza sociosanitaria » (modifiche sito 1) sostituisce « Sanità » del copywriter e va in testa all'ordine alfabetico. 22/12/2026 (copy): il nome è di nuovo « Sanità » (REWORK SITO 3 del cliente).
+   23/12/2026 (Sara): l'ordine segue il nome attuale, quindi « Sanità » va in fondo. */
 (function ordineSettori() {
-  var ORD = ['assistenza-sociosanitaria', 'horeca', 'imprese-di-pulizia', 'industria', 'logistica', 'pubblica-amministrazione', 'retail'];
+  var ORD = ['horeca', 'imprese-di-pulizia', 'industria', 'logistica', 'pubblica-amministrazione', 'retail', 'assistenza-sociosanitaria'];
   function slug(a) { var u = a.getAttribute('data-url') || a.getAttribute('href') || '', m = u.match(/\/settori\/([a-z-]+)\/?$/); return m ? m[1] : null; }
   function f() {
     var gruppi = new Map();
