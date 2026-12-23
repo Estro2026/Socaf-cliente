@@ -1796,7 +1796,7 @@
       l.forEach(function (x, i) {
         if (!bb[i]) return;
         if (mie && (x === null || x === '')) return;   /* titolo del modello */
-        if (x === null) { bb[i].remove(); pp[i].remove(); return; }
+        if (x === null || x === '') {   /* voce senza titolo: esce dall'elenco (23/12/2026, Sara) */ bb[i].remove(); pp[i].remove(); return; }
         var t = typeof x === 'string' ? [x, x] : x, h = pp[i].querySelector(':scope > h3');
         var num = bb[i].querySelector('.t-num');
         if (num) bb[i].lastChild.nodeValue = t[0].slice(num.textContent.length); else bb[i].textContent = t[0];
