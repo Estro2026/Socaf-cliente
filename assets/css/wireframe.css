@@ -10755,3 +10755,5 @@ body.pagina-interna:is([data-slug="/azienda/chi-siamo/"],[data-slug="/azienda/la
     background:linear-gradient(180deg,rgba(0,30,42,.6) 0%,rgba(163,16,0,.6) 30%,rgba(163,16,0,.7) 55%,rgba(163,16,0,.9) 100%) !important}}
 /* 22/12/2026 · segnaposto grigi: un solo grigio per tutti i riquadri foto vuoti (vedi segnapostoGrigi in wireframe.js) */
 .rd-foto.rd-foto-ph{background:#d5d9de}
+/* 23/12/2026 · battitappeto SEBO BS 360 (foto verticale su fondo bianco): intera anche nelle miniature della scheda, soggetto mai tagliato */
+.thumb img[src*="sub-battitappeti-sebo-bs360"]{object-fit:contain !important;object-position:center !important;background:#fff !important}

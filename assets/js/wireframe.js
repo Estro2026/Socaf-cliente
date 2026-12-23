@@ -267,7 +267,8 @@
     var mod = m.daApprovare || m.nuovo;
     return '<article class="card"' + (mod ? ' data-modifica="' + mod + '"' : '') + '>' + img + '<div class="card-body">' +
       '<span class="card-name"' + gialloM(m, 'nome') + '>' + esc(testoM(m, 'nome')) + '</span>' +
-      (testoM(m, 'desc') != null ? '<p class="card-desc"' + gialloM(m, 'desc') + '>' + esc(testoM(m, 'desc')) + '</p>' : '') + tags +
+      (m.daCopy ? '<p class="card-desc"><span class="da-copy">Testo da aggiungere dal copywriter</span></p>' :   /* 23/12/2026: card senza testo (MIRA, MARVEL) */
+      testoM(m, 'desc') != null ? '<p class="card-desc"' + gialloM(m, 'desc') + '>' + esc(testoM(m, 'desc')) + '</p>' : '') + tags +
       '<a class="card-link" href="' + route(m.url) + '" data-url="' + m.url + '" title="' + m.url + '">Vedi</a>' +
       '</div></article>';
   }
@@ -1066,7 +1067,7 @@
     "spazzatrici": ["/spazzatrici/spazzatrici-uomo-terra/spazzatrice-socaf-tk-506/", "/spazzatrici/spazzatrici-uomo-bordo/spazzatrice-socaf-sp-1000/", "/spazzatrici/spazzatrici-uomo-bordo/spazzatrice-socaf-sp-1500-e-sp-1500-sa/", "/spazzatrici/spazzatrici-uomo-bordo/spazzatrice-sw-3000/", "/spazzatrici/spazzatrici-uomo-bordo/spazzatrice-pb-115e/", "/spazzatrici/spazzatrici-uomo-bordo/spazzatrice-pb-200d/"],
     "idropulitrici": ["/idropulitrici/idropulitrici-ad-acqua-fredda/idropulitrice-af-inox-200-15-200-21-250-15/", "/idropulitrici/idropulitrici-ad-acqua-calda/idropulitrici-spl-180-tsi-spl-200-tsi-spl-201-tsi/", "/idropulitrici/idropulitrici-ad-acqua-calda/idropulitrice-serie-srl-super-200-201-250/", "/idropulitrici/idropulitrici-impianti-fissi/idropulitrici-serie-hot-modus-2015-tst-2021-tst/", "/idropulitrici/idropulitrici-impianti-fissi/idropulitrici-industriali-a-parete-psl/", "/idropulitrici/idropulitrici-autonome/idropulitrice-hc-pro-13-l-h/"],
     "aspiratori": ["/aspiratori/aspiratori-professionali/aspiratore-professionale-as-130-270-370/", "/aspiratori/aspiratori-industriali/aspiratore-industriale-mistral-202-ds/", "/aspiratori/aspiratori-industriali/aspiratore-industriale-dg-50-export-dg-70-export/", "/aspiratori/elettroventilatori/aspiratore-zefiro-ev-ap-560/", "/aspiratori/aspiratori-per-olio-e-trucioli/serie-tecnoil-tc-400-if-tc-400-t43/"],   /* da aggiungere quando c'è la card: DM 3 AIREX (4ª, da chiarire con Socaf) */
-    "robot": ["/robot/robot-lavapavimenti/robot-lavapavimenti-phantas/", "/robot/robot-spazzatrici/robot-spazzatrice-beetle/"],   /* da aggiungere quando c'è la card: MIRA (2ª) e MARVEL (3ª) */
+    "robot": ["/robot/robot-lavapavimenti/robot-lavapavimenti-phantas/", "/robot/robot-lavapavimenti/robot-lavapavimenti-mira/", "/robot/robot-lavapavimenti/robot-lavapavimenti-marvel/", "/robot/robot-spazzatrici/robot-spazzatrice-beetle/"],   /* 23/12/2026: MIRA (2ª) e MARVEL (3ª), come nell'Excel di Socaf */
     "lavastoviglie": ["/lavastoviglie/lavabicchieri/aristarco-as40-30-epi-prs-sd/", "/lavastoviglie/lavabicchieri/meiko-m-iclean-us/", "/lavastoviglie/lavapiatti/meiko-upster-u-500/", "/lavastoviglie/lavapiatti/dihr-ht12-electron-plus/", "/lavastoviglie/lavaoggetti/dihr-lp1-800/", "/lavastoviglie/lavaoggetti/dihr-lp1-s5-plus/"],
     "lavatrici": ["/lavatrici/lavatrici-professionali/sp-10/", "/lavatrici/lavacentrifughe/gwh-105/", "/lavatrici/lavacentrifughe/gwh-135/", "/lavatrici/lavacentrifughe/fx-105/", "/lavatrici/essiccatoi/gd450/", "/lavatrici/essiccatoi/gdz-275/"]   /* 22/12/2026: aggiunte SP 10 (1ª), GWH 105 (2ª) e GWH 135 (3ª), come da nota del copywriter */
   };
@@ -1201,6 +1202,7 @@
     set('[data-m-nome]', esc(testoM(m, 'nome', 'scheda')));
     set('[data-m-desc]', esc(testoM(m, 'desc', 'scheda') || ''));
     document.querySelectorAll('[data-m-desc]').forEach(function (e) { if (gialloM(m, 'desc', 'scheda')) segnaGiallo(e); });
+    if (m.daCopy) document.body.dataset.mDaCopy = '1';   /* 23/12/2026: scheda senza testi (MIRA, MARVEL): i blocchi vuoti dicono « da aggiungere dal copywriter » */
     /* titolo senza ripetizioni (« Altre robot robot … », « Altre altri macchinari … ») */
     var famMin = f.nome.toLowerCase(), subMin = s.nome.toLowerCase();
     set('[data-m-correlate-title]', tp('correlateTitolo') !== undefined ? esc(tp('correlateTitolo')) : (f.nuova || m.fam === 'altri-macchinari') ? 'Altri modelli in ' + esc(s.nome)
@@ -1291,7 +1293,24 @@
     'magna-base-magna-plus-magna-cylindrical': 'macchine/magna.webp', 'sp-1000': 'macchine/sp-1000.webp', 'pb-115-e': 'macchine/pb-115-v2.webp',
     'pb-200d': 'macchine/pb-200-v2.webp', 'spl-200-201-tsi': 'macchine/spl-200-tsi.webp', 'hc-pro-13-l-hc-pro-13-h': 'macchine/hc-pro-13.webp',
     /* 22/12/2026 sera (Sara): foto nuove di PSL 200-15 / 200-21, PB 115, PB 200 (sopra) e SP 1300, in tutto il sito */
-    'sp-1300': 'macchine/sp-1300.webp' };
+    'sp-1300': 'macchine/sp-1300.webp',
+    /* 23/12/2026 (Sara: « la viva c'è fai attenzione »): foto OK in checklist che ritraggono proprio questo modello (copertine approvate),
+       usate anche per la sua card e la sua scheda. Abbinamento controllato a vista e sui nomi: solo modelli unici, non serie */
+    'viva': 'lavapavimenti/sub-lavapavimenti-piccole-viva.webp', 'gmg-combinata': 'lavapavimenti/sub-lavapavimenti-combinate-gmg.webp',
+    'tk-506': 'spazzatrici/sub-spazzatrici-uomo-terra-tk506.webp', 'electra-2-0': 'spazzatrici/sub-spazzatrici-stradali-electra-2-0.webp',
+    'mistral-452-ds': 'aspiratori/sub-aspiratori-industriali-452-ds.webp', 'dm-airex-1-2d': 'aspiratori/sub-aspiratori-atex-dm-airex-1-2d.webp',
+    'zefiro-ev-420': 'aspiratori/sub-elettroventilatori-zefiro-ev420.webp', 'vapor-9000-a': 'altri-macchinari/sub-generatori-di-vapore-vapor-9000-a.webp',
+    'sabrina': 'altri-macchinari/sub-lavatappezzeria-sabrina.webp', 'm-iclean-us': 'lavastoviglie/sub-lavastoviglie-lavabicchieri-meiko-m-iclean-us.webp',
+    'as50-35-epi-prs-sd-s-tf': 'lavastoviglie/sub-lavastoviglie-lavapiatti-aristarco-as50-35.webp', 'fx-135': 'lavatrici/sub-lavatrici-lavacentrifughe-primus-fx135.webp',
+    /* 23/12/2026 (Sara, risposta « A »): schede di serie, la foto OK mostra uno dei modelli → si usa per tutta la card, come AF INOX e MAGNA */
+    'la-430-30-la-500-30': 'lavapavimenti/sub-lavapavimenti-uomo-terra-la500-30.webp', 'sp-1500-sp-1500-sa': 'spazzatrici/sub-spazzatrici-uomo-bordo-sp1500.webp',
+    'serie-srl-super-200-201-250': 'home/fam-idropulitrici-srl-super-200.webp', 'tecnoil-tc-400-if-tc-400-t43': 'aspiratori/sub-aspiratori-olio-e-trucioli-tc400-t43.webp',
+    'af-serie-pro-ind': 'idropulitrici/sub-idropulitrici-alte-prestazioni-af-pro-ind.webp', 'as-130-270-370': 'aspiratori/sub-aspiratori-professionali-as130-inox-v08.webp',
+    'top-cleaner-1200-1200-power': 'altri-macchinari/sub-vasche-lavapezzi-top-cleaner-1200-v13.webp',
+    /* 23/12/2026 (Sara: « sì »): nebulizzatori 24-50-100 lt, unico prodotto della tipologia, con la copertina approvata « Nebulizzatori » */
+    '24lt-50lt-100lt': 'altri-macchinari/sub-nebulizzatori.webp',
+    /* 23/12/2026 (Sara: « si, usa l'immagine »): battitappeto BS 360 - BS 460 con la copertina approvata SEBO BS 360, intera su fondo bianco */
+    'bs-360-bs-460': 'aspiratori/sub-battitappeti-sebo-bs360.webp' };
   /* galleria della serie LA 651/751/851: copertina = master LA751 già approvato (la stessa foto della copertina Uomo a bordo), poi LA851 */
   var GALLERIE_MODELLI = { 'la-651-110-b-la-751-110-b-la-851-110-b': ['lavapavimenti/sub-lavapavimenti-uomo-bordo-la751.webp', 'macchine/la-851-110-b.webp'] };
   /* card con foto approvate solo nelle pagine indicate dalla checklist: chiave della pagina → chiave del nome della card */
@@ -1528,7 +1547,8 @@
         return;
       }
       var ul = el.closest('.strengths');
-      if (ul) { if (!ul.dataset.fatto) { ul.dataset.fatto = '1'; ul.outerHTML = serveInfo('Punti di forza della macchina: da fornire (scheda tecnica del produttore).'); } return; }
+      var daCopy = document.body.dataset.mDaCopy ? '<p><span class="da-copy">Testo da aggiungere dal copywriter</span></p>' : '';
+      if (ul) { if (!ul.dataset.fatto) { ul.dataset.fatto = '1'; ul.outerHTML = daCopy || serveInfo('Punti di forza della macchina: da fornire (scheda tecnica del produttore).'); } return; }
       var h = el.previousElementSibling;
       if (h && !/^H[2-4]$/.test(h.tagName)) h = null;
       var s = secs.shift();
@@ -1546,7 +1566,7 @@
            le linguette in più si tolgono, non restano come segnaposto */
         if (h) h.remove(); el.remove();
       } else {
-        el.outerHTML = serveInfo(h ? 'Su socaf.it non c\'è un testo per « ' + h.textContent.trim() + ' ».'
+        el.outerHTML = daCopy || serveInfo(h ? 'Su socaf.it non c\'è un testo per « ' + h.textContent.trim() + ' ».'
                                    : 'Su socaf.it non c\'è un testo per questo blocco.');
       }
     });
@@ -4358,9 +4378,11 @@
       var chiave = nome.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       /* 22/12/2026 (Sara, checklist immagini « OK »): foto master del modello, o foto approvata per questa card in questa pagina */
       var pagF = (document.body.dataset.slug || URL_PAGINA).replace('[settore]', (location.search.match(/[?&]s=([^&]+)/) || [])[1] || '');
-      var fileF = FOTO_MODELLI[chiave] || (FOTO_CARD[pagF] && FOTO_CARD[pagF][chiave]);
+      /* 23/12/2026: anche la prima foto della galleria approvata (serie LA 651/751/851: master LA751), così card e scheda coincidono */
+      var fileF = FOTO_MODELLI[chiave] || (GALLERIE_MODELLI[chiave] && GALLERIE_MODELLI[chiave][0]) || (FOTO_CARD[pagF] && FOTO_CARD[pagF][chiave]);
       if (fileF) {
-        m.className = 'card-media foto';
+        /* foto di prodotto verticale su fondo bianco (battitappeto): intera, come la copertina della tipologia */
+        m.className = 'card-media foto' + (fileF === 'aspiratori/sub-battitappeti-sebo-bs360.webp' ? ' foto-intera' : '');
         m.innerHTML = '<img src="' + BASE + 'assets/images/' + fileF + '"' + posFoto(fileF) + ' alt="' + (m.hasAttribute('data-alt') ? m.dataset.alt : nome).replace(/"/g, '') + '" loading="lazy">';
         return;
       }
@@ -5106,9 +5128,7 @@
             return d > 0 ? [ICO_SV[i] || 'stella', t.slice(0, d).trim(), esc(r.charAt(0).toUpperCase() + r.slice(1)) + '.'] : [ICO_SV[i] || 'stella', t, ''];
           })));
         out += riga('rd-split rd-split-inv', '', fotoPh + '<div class="rd-testo"><h2>' + esc(kI) + '</h2>' + pieni(par(kI)).map(html).join('') + '</div>');
-        out += '<div class="row rd-row rd-macchine" data-striscia="1"><section class="block"><h2>' + esc(kQ) + '</h2>' + pieni(par(kQ)).map(html).join('') +
-          '<div class="chips">' + [['Lavapavimenti', '/lavapavimenti/'], ['Spazzatrici', '/spazzatrici/'], ['Aspiratori', '/aspiratori/']].map(function (m) {
-            return '<a class="chip" href="' + route(m[1]) + '" data-url="' + m[1] + '">' + esc(m[0]) + '</a>'; }).join('') + '</div></section></div>';
+        /* 23/12/2026 (Sara): « togli questa sezione "Quali macchine" e adatta l'alternanza tra colori di sfondo ». Il testo resta in testi.js, non si mostra. */
       }
     }
 

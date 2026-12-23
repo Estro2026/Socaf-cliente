@@ -1680,7 +1680,7 @@ window.SOCAF_TESTI_PAGINE = {
     comprende: "La categoria comprende: sacchi in polietilene LDPE, MDPE e HDPE; sacchi neri, neutri e trasparenti; sacchi colorati; sacchi biodegradabili; sacchi in rotolo, stesi o sfusi.",
   },
   "/robot/": {
-    piuRichieste: { giallo: "I robot più richiesti" },
+    piuRichieste: "I robot più richiesti",   /* 23/12/2026: tolto il giallo, ci sono le card di MIRA e MARVEL (rework-4, « Da fare (Sara) » punto 6); stesso testo */
     approfondimento: "Vantaggi dei robot per la pulizia industriale",
     sezioni: [
       { h: "Perché un robot", b: ["In ottica 4.0 i robot Socaf dimostrano l'interesse per l'innovazione tecnologica. Inoltre, per chi si affaccia sul mercato della pulizia con macchine nuove, i vantaggi fiscali sono sempre più una realtà di cui approfittare.", "Sia per aziende manifatturiere che per imprese di servizi, la pulizia robotizzata diventa più veloce e più precisa: riduce i margini di errore e si può effettuare in orari in cui il personale non è presente, senza interrompere la fase produttiva."] },
