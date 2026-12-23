@@ -1899,7 +1899,7 @@
          h1 qui sotto = nome della card di /noleggio/, usato solo per il titolo della scheda del browser e il campo nascosto del modulo.
          Le, nuovaH, usatoNome: accordo al maschile delle etichette del modello (come per « I 25 aspiratori del catalogo »). */
       'aspiratori': { nome: 'Aspiratori', h1: 'Noleggio aspiratori', plur: 'aspiratori', sing: 'un aspiratore', famcat: 'aspiratori', usato: 'aspiratori-usati',
-        Le: 'Gli', nuovaH: 'Preferisci acquistarlo nuovo?', usatoNome: 'Aspiratori usati', daCopy: { h1: 'H1', usaH: 'Titolo', usaP: 'Testo' } },
+        Le: 'Gli', nuovaH: 'Preferisci acquistarlo nuovo?', usatoNome: 'Aspiratori usati', daCopy: { usaH: 'Titolo', usaP: 'Testo' } },   /* 23/12/2026 (Sara): « come h1 metti "Noleggio aspiratori" » → H1 = h1 qui sopra */
       /* 10/12/2026 (punto 8.4): pagine nuove, stessa impostazione delle altre famiglie a noleggio; testi da scrivere (copywriter) */
       'lavatrici': { nome: 'Lavatrici', h1: 'Noleggio lavatrici professionali', plur: 'lavatrici', sing: 'una lavatrice', famcat: 'lavatrici', nuovo: '8.4', usato: 'lavatrici-usate' },
       'lavastoviglie': { nome: 'Lavastoviglie', h1: 'Noleggio lavastoviglie professionali', plur: 'lavastoviglie', sing: 'una lavastoviglie', famcat: 'lavastoviglie', nuovo: '8.4', usato: 'lavastoviglie-usate' }
