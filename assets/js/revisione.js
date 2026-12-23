@@ -82,6 +82,9 @@
     'C.6': { t: 'Consegna del copywriter: tolte le parti che aveva tolto (sezioni Approfondimenti, card, domande, linguette, riquadri, paragrafi ed etichette)', f: 'COPYWRITER', d: 'Rimesse il 09/12, tolte di nuovo il 10/12 su indicazione di Sara: « attieniti alle modifiche del copywriter ». Elenco in docs/modifiche-struttura-2026-12-10-stato.md.' }
   };
   window.SOCAF_MODIFICHE = MOD;
+  /* 23/12/2026 (Sara: « togli la feature "commenta" »): con SOCAF_SENZA_REVISIONE = true (config-cliente.js) la barra di revisione
+     non compare (niente Commenta, Modifiche, Pennino) e non si contatta l'archivio online. Per riaverla: false o riga tolta. */
+  if (window.SOCAF_SENZA_REVISIONE) return;
 
   /* versione per il cliente (assets/js/config-cliente.js): solo « Commenta », archivio a parte */
   var CLIENTE = !!window.SOCAF_CLIENTE;

@@ -1895,8 +1895,8 @@
       'lavamoquette': { nome: 'Lavamoquette', h1: 'Noleggio lavamoquette e lavatappezzeria', plur: 'lavamoquette', sing: 'una lavamoquette', famcat: 'altri-macchinari', usato: 'altri-macchinari-usati',
         subs: ['altri-macchinari/lavatappezzeria'] },
       /* 22/12/2026 (Sara): pagina Noleggio aspiratori. Testi del copywriter in NOL_COPY.aspiratori e in testi-pagine.js ("/noleggio/aspiratori/").
-         Il copy non ha l'H1 né il riquadro « usato »: al loro posto il segno « da aggiungere dal copywriter » (daCopy), diverso dal giallo DA SOCAF.
-         h1 qui sotto = nome della card di /noleggio/, usato solo per il titolo della scheda del browser e il campo nascosto del modulo.
+         Il copy non ha il riquadro « usato »: al suo posto il segno « da aggiungere dal copywriter » (daCopy), diverso dal giallo DA SOCAF.
+         h1 qui sotto = nome della card di /noleggio/; dal 23/12/2026 (Sara) è anche l'H1 della pagina.
          Le, nuovaH, usatoNome: accordo al maschile delle etichette del modello (come per « I 25 aspiratori del catalogo »). */
       'aspiratori': { nome: 'Aspiratori', h1: 'Noleggio aspiratori', plur: 'aspiratori', sing: 'un aspiratore', famcat: 'aspiratori', usato: 'aspiratori-usati',
         Le: 'Gli', nuovaH: 'Preferisci acquistarlo nuovo?', usatoNome: 'Aspiratori usati', daCopy: { usaH: 'Titolo', usaP: 'Testo' } },   /* 23/12/2026 (Sara): « come h1 metti "Noleggio aspiratori" » → H1 = h1 qui sopra */
